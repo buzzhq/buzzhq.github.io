@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-11-29",
+    "date": "Domingo, 29 de noviembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Victoria",
+        "title": "Jess Wilson será la nueva premier de Victoria",
+        "paragraphs": [
+          "El sábado hubo elecciones en Victoria. La Coalición, del Partido Liberal, ganó con mucha diferencia. Después de 12 años, el Partido Laborista ya no va a gobernar el estado. El premier laborista, Ben Carroll, perdió incluso su propio asiento.",
+          "Jess Wilson, la líder liberal, va a ser la premier número 51 de Victoria. Es la primera mujer elegida premier en unas elecciones del estado. En su discurso dijo: «No podemos arreglar Victoria en una noche. El trabajo empieza mañana»."
+        ],
+        "source": {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Se cae un trozo de acantilado en Herzliya",
+        "paragraphs": [
+          "El sábado por la mañana, una parte grande de un acantilado se cayó en la playa Sidna Ali, en Herzliya, debajo del Parque Nacional Apolonia. Por suerte, nadie se hizo daño. Es la tercera vez en tres años que pasa algo así en esta playa.",
+          "En la costa de Israel hay 45 kilómetros de acantilados. El mar y los edificios los rompen poco a poco. El alcalde de Herzliya, Yariv Fisher, pide al gobierno proteger la costa. Si vas a la playa, no entres nunca en las zonas cerradas."
+        ],
+        "source": {
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/large-section-of-cliff-collapses-at-herzliya-beach-none-injured/"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Un tribunal no para el petróleo cerca de las Malvinas",
+        "paragraphs": [
+          "Argentina y el Reino Unido no están de acuerdo sobre quién es el dueño de las islas Malvinas (en inglés, Falkland Islands). El Reino Unido controla las islas, pero Argentina dice que son suyas. Cerca de las islas hay un proyecto de petróleo que se llama Sea Lion.",
+          "Argentina pidió a un tribunal internacional del mar, en Hamburgo, parar el proyecto. El sábado, los jueces dijeron que no, por 18 votos a 3. Las empresas quieren sacar el primer petróleo a principios de 2028."
+        ],
+        "source": {
+          "name": "UN News",
+          "url": "https://news.un.org/en/story/2026/11/1168895"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Más escuelas de IA en Corea del Sur",
+        "paragraphs": [
+          "Corea del Sur tiene 1.141 escuelas especiales de inteligencia artificial. Quiere tener 1.500 el próximo año y 2.000 en 2028. En estas escuelas los niños estudian más informática: en primaria, por lo menos 68 horas al año, el doble que en una escuela normal.",
+          "En una escuela de primaria, los niños de quinto curso aprenden sobre granjas inteligentes y juegan al fútbol con robots que usan IA. En otra escuela, 15 alumnos enseñaron lo que aprendieron a 353 compañeros."
+        ],
+        "source": {
+          "name": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2026/11/27/ai-focused-schools-ai-education/7211795791782/"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Domingo, 29 de noviembre",
+      "place": "Bentleigh East",
+      "summary": "Nublado, con chubascos muy probables. Viento del oeste y suroeste, bastante fuerte (25 a 35 km/h). Más fresco que ayer. Lleva paraguas y una chaqueta. Si sale el sol, ponte crema: el índice UV es muy alto.",
+      "min": 13,
+      "max": 20,
+      "rainChance": 90,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-11-28",
     "date": "Sábado, 28 de noviembre de 2026",
     "items": [
