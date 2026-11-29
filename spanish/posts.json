@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-11-30",
+    "date": "Lunes, 30 de noviembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Australia",
+        "title": "Una sola licencia para los electricistas de Australia",
+        "paragraphs": [
+          "Ahora, un electricista que trabaja en un estado de Australia necesita otra licencia especial para trabajar en otro estado. En todo el país hay hasta 126 licencias diferentes. Las licencias pueden costar miles de dólares y tardar meses.",
+          "El martes, los tesoreros de todos los estados van a hablar de un plan para tener una sola licencia nacional, quizás en 2028. Australia necesita más electricistas para construir casas nuevas y centros de datos para la inteligencia artificial."
+        ],
+        "source": {
+          "name": "The Age",
+          "url": "https://www.theage.com.au/politics/federal/new-plan-to-scrap-stupid-over-regulation-and-free-up-billions-in-productivity-20261130-p61hus.html"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Netanyahu y Eisenkot hablan, pero no se ponen de acuerdo",
+        "paragraphs": [
+          "En octubre hubo elecciones en Israel, pero ningún grupo ganó la mayoría de los 120 asientos de la Knéset. El domingo, Benjamín Netanyahu y Gadi Eisenkot hablaron sobre un gobierno de unidad nacional, con los dos partidos juntos.",
+          "Según la prensa, todavía hay grandes diferencias y no van a tener más reuniones por ahora. Eisenkot va a seguir hablando con los partidos de su grupo. Tiene hasta el 6 de diciembre para formar un gobierno."
+        ],
+        "source": {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/c862pnqlx73wo"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Un terremoto sacude Los Ángeles",
+        "paragraphs": [
+          "El sábado por la mañana hubo un terremoto de magnitud 5 cerca de la costa de Los Ángeles, en California. Fue el terremoto más fuerte en esa zona en 12 años. Después hubo varias réplicas, una de magnitud 4,5.",
+          "En el aeropuerto de Los Ángeles se cayeron cosas de las estanterías y se rompieron algunos cristales. Una chimenea se cayó en Manhattan Beach. Por suerte, no hubo heridos ni daños graves."
+        ],
+        "source": {
+          "name": "Los Angeles Times",
+          "url": "https://www.latimes.com/california/story/2026-11-28/la-me-quake-so-cal"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Japón prueba un robot para buscar agua en la Luna",
+        "paragraphs": [
+          "La agencia espacial de Japón, JAXA, enseñó un modelo de prueba de su nuevo vehículo para la Luna. Tiene cuatro patas con orugas, como un tanque, para no hundirse en el suelo suelto. En la prueba cruzó rocas y un cráter falso, muy despacio: unos 3 centímetros por segundo.",
+          "El robot va a buscar hielo en el polo sur de la Luna. Con el agua se puede hacer combustible para cohetes. La misión es con la India y debe salir entre 2028 y 2029."
+        ],
+        "source": {
+          "name": "New Atlas",
+          "url": "https://newatlas.com/space-systems/jaxa-lupex-moon-rover-water-ice-rocket-fuel/"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Lunes, 30 de noviembre",
+      "place": "Bentleigh East",
+      "summary": "Nublado. Puede caer algún chubasco por la mañana, pero poco. Viento del suroeste (15 a 25 km/h), más tranquilo por la noche. Un día fresco: lleva una chaqueta. El índice UV es extremo, así que si sale el sol, ponte crema.",
+      "min": 11,
+      "max": 17,
+      "rainChance": 30,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-11-29",
     "date": "Domingo, 29 de noviembre de 2026",
     "items": [
