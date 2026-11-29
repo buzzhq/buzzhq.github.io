@@ -591,6 +591,14 @@
       "emoji": "🍪",
       "setup": "Why do basketball players love cookies?",
       "punchline": "Because they can dunk them!"
+    },
+    {
+      "date": "2026-11-29",
+      "slot": "pm",
+      "topic": "Space",
+      "emoji": "🚀",
+      "setup": "What is an astronaut's favourite part of a computer?",
+      "punchline": "The space bar!"
     }
   ]
 }

@@ -4660,6 +4660,96 @@
       "title": "Read aloud",
       "text": "On Saturday night, Franklin and Dad made a giant pizza at home. Before it went in the oven, Franklin sprinkled cheese all over the top. While it was cooking, they shot hoops in the backyard. Afterwards, they ate every slice, and Franklin said it tasted even better than winning a race!",
       "points": 10
+    },
+    {
+      "date": "2026-11-29",
+      "id": "tt1",
+      "type": "timestables",
+      "title": "Times-tables warm-up",
+      "tables": [
+        6,
+        7
+      ],
+      "n": 8,
+      "prompt": "Quick times-tables warm-up with pictures: tap the answer, then send Buzz your finish code!",
+      "key": "068419ac9373fc28",
+      "points": 10
+    },
+    {
+      "date": "2026-11-29",
+      "id": "mg1",
+      "type": "stepgame",
+      "title": "Maths Garage: long multiplication",
+      "mode": "mult",
+      "a": 2413,
+      "b": 4,
+      "sum": "2413 × 4",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "5ccbb69480c89519",
+      "points": 10
+    },
+    {
+      "date": "2026-11-29",
+      "id": "mg2",
+      "type": "stepgame",
+      "title": "Maths Garage: long division",
+      "mode": "div",
+      "a": 3648,
+      "b": 3,
+      "sum": "3648 ÷ 3",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "1cb05efbaa72c193",
+      "points": 10
+    },
+    {
+      "date": "2026-11-29",
+      "id": "hb1",
+      "type": "hebword",
+      "title": "Hebrew word rally",
+      "word": "גלגל",
+      "prompt": "Sound out this Hebrew word letter by letter (right to left!), then find out what it means.",
+      "key": "c99fbd832a8fe82d",
+      "points": 10
+    },
+    {
+      "date": "2026-11-29",
+      "id": "hs1",
+      "type": "hebsentence",
+      "title": "Hebrew sentence rally",
+      "sentence": "הדגל שלי גדול",
+      "prompt": "Read this Hebrew sentence word by word, letter by letter (right to left!), then work out what it means.",
+      "key": "44a3685c6b43e54a",
+      "points": 15
+    },
+    {
+      "date": "2026-11-29",
+      "id": "gr1",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g26",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "1595dbe7aedadd3e",
+      "points": 5
+    },
+    {
+      "date": "2026-11-29",
+      "id": "gr2",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g15",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "9b15fc709414775c",
+      "points": 5
+    },
+    {
+      "date": "2026-11-29",
+      "id": "dc5",
+      "type": "reading",
+      "title": "Read aloud",
+      "text": "On Sunday night, Franklin and Dad drove the red GT up a hill to look at the stars. As soon as it got dark, Dad set up his telescope on the grass. A moment later, Franklin spotted a tiny planet with beautiful rings. It was Saturn! Finally, they drove home at the speed limit, and Franklin dreamed about racing around those rings.",
+      "points": 10
     }
   ],
   "notes": [
@@ -5077,6 +5167,15 @@
         "name": "Daily 10 (Topmarks)",
         "url": "https://www.topmarks.co.uk/maths-games/daily10",
         "why": "Pick Multiplication, then the 4s, to warm up for today's 4× run and 1425 × 13 race! 🔟",
+        "ads": true
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game": {
+        "name": "Math Trainer – Multiplication (Maths is Fun)",
+        "url": "https://www.mathsisfun.com/numbers/math-trainer-multiply.html",
+        "why": "Pick the 6s and 7s to warm up your times tables, then today's 2413 × 4 race will zoom by! 🚀",
         "ads": true
       }
     }
