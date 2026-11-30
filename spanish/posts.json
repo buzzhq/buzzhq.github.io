@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-01",
+    "date": "Martes, 1 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Victoria",
+        "title": "Jess Wilson ya es la premier de Victoria",
+        "paragraphs": [
+          "El lunes por la mañana, Jess Wilson firmó los documentos oficiales y se convirtió en la premier número 51 de Victoria. Es la primera mujer elegida premier en el estado. Dijo que casi lloró en ese momento: «Es un gran honor».",
+          "Wilson espera ser una inspiración para las chicas jóvenes de todo el país. El parlamento va a volver a reunirse antes de Navidad. Ahora, otros partidos importantes de Victoria, como los Verdes y One Nation, también tienen mujeres como líderes."
+        ],
+        "source": {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-30/victorian-election-premier-jess-wilson-sworn-in/107442778"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Israel aprueba una fuerza internacional para Gaza",
+        "paragraphs": [
+          "El domingo, el gobierno de Israel aprobó un plan para enviar a Gaza una fuerza internacional, con soldados de varios países. Su trabajo es mantener el orden y quitar las armas a Hamás. Según el ministro de Exteriores, Guideón Saar, habrá soldados de Marruecos y Uganda.",
+          "Según la prensa israelí, los soldados no van a llegar antes del principio de 2027. Todavía no está claro si el plan de paz va a avanzar."
+        ],
+        "source": {
+          "name": "NHK World",
+          "url": "https://www3.nhk.or.jp/nhkworld/news/20261201de84040/"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "España vota y cambia de gobierno",
+        "paragraphs": [
+          "El domingo hubo elecciones en España. El Partido Popular (PP) ganó con 134 asientos en el Congreso. Con el partido Vox (52 asientos) y un pequeño partido de Navarra, tienen 187 asientos, más de los 176 necesarios para la mayoría.",
+          "El Partido Socialista del presidente Pedro Sánchez consiguió 115 asientos y va a dejar el gobierno. El líder del PP, Alberto Núñez Feijóo, probablemente será el nuevo presidente del Gobierno."
+        ],
+        "source": {
+          "name": "EFE",
+          "url": "https://efe.com/english/latest-news/2026-11-29/spanish-conservatives-far-right-win-absolute-majority-in-snap-election/"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Siri va a dar noticias de periódicos de verdad",
+        "paragraphs": [
+          "Apple firmó acuerdos con más de 20 medios de noticias, como AP, la BBC, CNN y The Guardian. Así, cuando alguien le pregunta algo a Siri, la inteligencia artificial puede responder con información de estos periódicos.",
+          "Las respuestas de Siri van a tener enlaces a la página del periódico. Apple va a pagar a los medios según las veces que Siri usa sus noticias."
+        ],
+        "source": {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Martes, 1 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Soleado todo el día. Por la mañana hace fresco, pero por la tarde hace calor. Viento suave, y a mediodía del norte (15 a 25 km/h). No va a llover. El índice UV es extremo: ponte crema, gorra y gafas de sol.",
+      "min": 10,
+      "max": 27,
+      "rainChance": 0,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-11-30",
     "date": "Lunes, 30 de noviembre de 2026",
     "items": [
