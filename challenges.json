@@ -4750,6 +4750,96 @@
       "title": "Read aloud",
       "text": "On Sunday night, Franklin and Dad drove the red GT up a hill to look at the stars. As soon as it got dark, Dad set up his telescope on the grass. A moment later, Franklin spotted a tiny planet with beautiful rings. It was Saturn! Finally, they drove home at the speed limit, and Franklin dreamed about racing around those rings.",
       "points": 10
+    },
+    {
+      "date": "2026-11-30",
+      "id": "tt1",
+      "type": "timestables",
+      "title": "Times-tables warm-up",
+      "tables": [
+        6,
+        7
+      ],
+      "n": 8,
+      "prompt": "Quick times-tables warm-up with pictures: tap the answer, then send Buzz your finish code!",
+      "key": "3307b3ff6b4d0d62",
+      "points": 10
+    },
+    {
+      "date": "2026-11-30",
+      "id": "mg1",
+      "type": "stepgame",
+      "title": "Maths Garage: long multiplication",
+      "mode": "mult",
+      "a": 324,
+      "b": 23,
+      "sum": "324 × 23",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "792ed52907e4877d",
+      "points": 10
+    },
+    {
+      "date": "2026-11-30",
+      "id": "mg2",
+      "type": "stepgame",
+      "title": "Maths Garage: long division",
+      "mode": "div",
+      "a": 739,
+      "b": 3,
+      "sum": "739 ÷ 3",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "606837f33abd1eca",
+      "points": 10
+    },
+    {
+      "date": "2026-11-30",
+      "id": "hb1",
+      "type": "hebword",
+      "title": "Hebrew word rally",
+      "word": "חם",
+      "prompt": "Sound out this Hebrew word letter by letter (right to left!), then find out what it means.",
+      "key": "fd265c13f81d0d19",
+      "points": 10
+    },
+    {
+      "date": "2026-11-30",
+      "id": "hs1",
+      "type": "hebsentence",
+      "title": "Hebrew sentence rally",
+      "sentence": "החול חם בשמש",
+      "prompt": "Read this Hebrew sentence word by word, letter by letter (right to left!), then work out what it means.",
+      "key": "1f2a6c58f27e9aab",
+      "points": 15
+    },
+    {
+      "date": "2026-11-30",
+      "id": "gr1",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g23",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "cfaf4c30ae50695a",
+      "points": 5
+    },
+    {
+      "date": "2026-11-30",
+      "id": "gr2",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g18",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "2f5b7abbd15f056a",
+      "points": 5
+    },
+    {
+      "date": "2026-11-30",
+      "id": "dc5",
+      "type": "reading",
+      "title": "Read aloud",
+      "text": "On Monday after school, Franklin and Dad drove the red GT to see an old, sleeping volcano. First, they climbed a long path up to the edge of the crater. Although the volcano has been asleep for thousands of years, Franklin pretended the ground was rumbling! Then a big, friendly emu wandered right past them. As a result, Franklin laughed all the way back to the car, and they drove home at the speed limit.",
+      "points": 10
     }
   ],
   "notes": [

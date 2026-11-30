@@ -599,6 +599,14 @@
       "emoji": "🚀",
       "setup": "What is an astronaut's favourite part of a computer?",
       "punchline": "The space bar!"
+    },
+    {
+      "date": "2026-11-30",
+      "slot": "pm",
+      "topic": "Science",
+      "emoji": "🌋",
+      "setup": "What did the volcano say to its sweetheart?",
+      "punchline": "I lava you!"
     }
   ]
 }
