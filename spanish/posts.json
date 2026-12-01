@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-02",
+    "date": "Miércoles, 2 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Australia",
+        "title": "Una gran ola de calor llega a Australia",
+        "paragraphs": [
+          "El verano acaba de empezar y ya hace muchísimo calor en gran parte de Australia. Esta semana, todos los estados del continente van a tener días de 40 grados, y en el centro del país hasta 46 grados. Los meteorólogos lo llaman una «cúpula de calor»: el aire caliente se queda atrapado sobre el centro de Australia.",
+          "En Sídney, el viernes puede llegar a 37 grados. En Melbourne va a hacer 31 grados el miércoles y el jueves, pero el viernes llega un viento más fresco. Es importante beber mucha agua y buscar la sombra."
+        ],
+        "source": {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-02/severe-summer-heatwave-hot-weather-hits-australia/107447628"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Eisenkot está más cerca de formar un nuevo gobierno",
+        "paragraphs": [
+          "Gadi Eisenkot, antiguo jefe del ejército, firmó el martes acuerdos con varios partidos, como el de Naftali Bennett y el de Yair Lapid. Quiere formar el gobierno número 38 de Israel y dice que va a «moverse rápido».",
+          "Para gobernar necesita 61 de los 120 asientos de la Knéset, pero su grupo tiene 48. Tiene hasta el 6 de diciembre, y puede pedir dos semanas más. El primer ministro Benjamín Netanyahu quiere seguir en el poder."
+        ],
+        "source": {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Kim Jong Un visita China",
+        "paragraphs": [
+          "El líder de Corea del Norte, Kim Jong Un, se reunió el martes en Pekín con el presidente de China, Xi Jinping. Es la primera visita de Estado de un líder norcoreano a China en 44 años. La última fue en 1982, con su abuelo, Kim Il Sung.",
+          "Los dos líderes hablaron de su «amistad tradicional». Quieren más comercio entre los dos países y más cooperación en turismo y en construcción de carreteras y puentes."
+        ],
+        "source": {
+          "name": "Kyodo News",
+          "url": "https://english.kyodonews.net/articles/-/93064"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Google te deja decir «no» al entrenamiento de su IA",
+        "paragraphs": [
+          "Google guarda lo que buscas en Google, en Maps y en Shopping. Ahora tiene una nueva opción: puedes guardar tu historial, pero no permitir que Google lo use para entrenar su inteligencia artificial.",
+          "La opción está en la página del historial de búsqueda. Todavía está llegando poco a poco a todos los países, así que quizás no la ves todavía."
+        ],
+        "source": {
+          "name": "Google",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Miércoles, 2 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Casi todo el día soleado y caluroso. Viento fuerte del norte (30 a 45 km/h) por la mañana, y del noroeste a mediodía. Por la noche el viento es suave. Casi seguro que no va a llover. El índice UV es muy alto: ponte crema, gorra y gafas de sol, y bebe mucha agua.",
+      "min": 17,
+      "max": 31,
+      "rainChance": 5,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-01",
     "date": "Martes, 1 de diciembre de 2026",
     "items": [
