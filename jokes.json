@@ -607,6 +607,14 @@
       "emoji": "🌋",
       "setup": "What did the volcano say to its sweetheart?",
       "punchline": "I lava you!"
+    },
+    {
+      "date": "2026-12-01",
+      "slot": "pm",
+      "topic": "Animals",
+      "emoji": "🐟",
+      "setup": "Why do fish live in salt water?",
+      "punchline": "Because pepper makes them sneeze!"
     }
   ]
 }
