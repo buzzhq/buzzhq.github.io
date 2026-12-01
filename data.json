@@ -1000,6 +1000,55 @@
       "category": "challenge",
       "points": 5,
       "text": "Sentence Detective gr2 ✅ happily = adverb"
+    },
+    {
+      "date": "2026-12-01",
+      "emoji": "✖️",
+      "category": "challenge",
+      "points": 10,
+      "text": "Times-tables warm-up tt1 ✅ 6× + 7× tables"
+    },
+    {
+      "date": "2026-12-01",
+      "emoji": "🏎️",
+      "category": "challenge",
+      "points": 10,
+      "text": "Maths Garage mg1 ✅ 267 × 34 = 9078"
+    },
+    {
+      "date": "2026-12-01",
+      "emoji": "🏎️",
+      "category": "challenge",
+      "points": 10,
+      "text": "Maths Garage mg2 ✅ 586 ÷ 4 = 146 r 2"
+    },
+    {
+      "date": "2026-12-01",
+      "emoji": "🔤",
+      "category": "challenge",
+      "points": 10,
+      "text": "Hebrew word hb1 ✅ חול (chol = sand)"
+    },
+    {
+      "date": "2026-12-01",
+      "emoji": "💬",
+      "category": "challenge",
+      "points": 15,
+      "text": "Hebrew sentence hs1 ✅ הגל גדול מאוד (ha-gal gadol meod = The wave is very big)"
+    },
+    {
+      "date": "2026-12-01",
+      "emoji": "🕵️",
+      "category": "challenge",
+      "points": 5,
+      "text": "Sentence Detective gr1 ✅ beach = noun"
+    },
+    {
+      "date": "2026-12-01",
+      "emoji": "🕵️",
+      "category": "challenge",
+      "points": 5,
+      "text": "Sentence Detective gr2 ✅ gently = adverb"
     }
   ],
   "cashout": {
