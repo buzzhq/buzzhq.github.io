@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-03",
+    "date": "Jueves, 3 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Victoria",
+        "title": "Melbourne prepara una Nochevieja «a todo color»",
+        "paragraphs": [
+          "La ciudad de Melbourne presentó el miércoles su programa para Nochevieja. El tema de este año es «In Full Colour» (a todo color). Unas 500.000 personas van a celebrar la llegada de 2027.",
+          "A medianoche, 31 edificios van a ser parte del espectáculo de fuegos artificiales y láseres más grande de la historia de Melbourne. Para las familias con niños pequeños hay fuegos más temprano, a las 9:30 de la noche, en Kings Domain, Flagstaff Gardens y Docklands. También va a haber más trenes y tranvías esa noche."
+        ],
+        "source": {
+          "name": "The Melburnian",
+          "url": "https://themelburnian.au/melbourne-launches-in-full-colour-new-years-eve-celebrations/"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Astrónomos de Tel Aviv ayudan a encontrar 23 agujeros negros",
+        "paragraphs": [
+          "La Agencia Espacial Europea y científicos de la Universidad de Tel Aviv publicaron nuevos datos del telescopio espacial Gaia. Encontraron 23 agujeros negros «dormidos» y pruebas de unos 3.000 planetas nuevos.",
+          "Uno de los agujeros negros es el más cercano a la Tierra que conocemos: está a unos 650 años luz. Otro tiene 37 veces la masa del Sol. ¡Y hay un planeta con dos soles, como Tatooine en La guerra de las galaxias!"
+        ],
+        "source": {
+          "name": "WireIsrael",
+          "url": "https://www.wireisrael.com/news/gaia-dormant-black-holes-02"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Ya hay más de 1.000 iguanas libres en Jamaica",
+        "paragraphs": [
+          "La iguana de Jamaica es un animal que solo vive en esa isla del Caribe. Durante muchos años la gente pensó que ya no existía, pero en 1990 encontraron un pequeño grupo vivo.",
+          "Desde entonces, un zoológico de Kingston cuida a las iguanas bebés hasta que son grandes y fuertes. El 14 de noviembre soltaron 33 iguanas más en el bosque, y ahora ya son más de 1.000 en total. Las iguanas comen frutas y ayudan a plantar semillas en su bosque."
+        ],
+        "source": {
+          "name": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Una IA de Google ayuda a buscar nuevos medicamentos",
+        "paragraphs": [
+          "Google DeepMind presentó CellGemma, una inteligencia artificial que predice cómo responden las células a los medicamentos y a cambios en los genes. Así, los científicos pueden probar muchas ideas en el ordenador antes de hacer experimentos.",
+          "Según Google, CellGemma ya ayudó a encontrar medicamentos que hacen más fuerte un tratamiento contra el cáncer, y los resultados se comprobaron en el laboratorio. Es un modelo abierto: cualquier investigador lo puede descargar y usar."
+        ],
+        "source": {
+          "name": "Metarix",
+          "url": "https://metarix.io/news/2026-12-02"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Jueves, 3 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Casi todo el día soleado. Puede haber niebla temprano por la mañana. Al mediodía sopla viento del noroeste (25 a 35 km/h) y por la tarde cambia a viento del sur, más fresco. Casi seguro que no va a llover. El índice UV es extremo: ponte crema, gorra y gafas de sol.",
+      "min": 14,
+      "max": 28,
+      "rainChance": 5,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-02",
     "date": "Miércoles, 2 de diciembre de 2026",
     "items": [
