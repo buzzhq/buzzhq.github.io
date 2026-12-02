@@ -615,6 +615,14 @@
       "emoji": "🐟",
       "setup": "Why do fish live in salt water?",
       "punchline": "Because pepper makes them sneeze!"
+    },
+    {
+      "date": "2026-12-02",
+      "slot": "pm",
+      "topic": "Racing",
+      "emoji": "🏎️",
+      "setup": "What do you call a grandpa who races cars?",
+      "punchline": "A Grand Prix!"
     }
   ]
 }

@@ -4930,6 +4930,95 @@
       "title": "Read aloud",
       "text": "On Tuesday, the first day of summer, Franklin and Dad drove the red GT to the beach after school. To begin with, they shot hoops on the little court next to the sand. Then the waves started getting bigger and bigger. Before long, Franklin was splashing in the shallow water and racing the waves back to the shore! They drove home at the speed limit, with sandy toes and big smiles.",
       "points": 10
+    },
+    {
+      "date": "2026-12-02",
+      "id": "tt1",
+      "type": "timestables",
+      "title": "Times-tables warm-up",
+      "tables": [
+        8
+      ],
+      "n": 8,
+      "prompt": "Quick times-tables warm-up with pictures: tap the answer, then send Buzz your finish code!",
+      "key": "89e49aca089d9bd9",
+      "points": 10
+    },
+    {
+      "date": "2026-12-02",
+      "id": "mg1",
+      "type": "stepgame",
+      "title": "Maths Garage: long multiplication",
+      "mode": "mult",
+      "a": 358,
+      "b": 26,
+      "sum": "358 × 26",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "2cfd5b872bf304de",
+      "points": 10
+    },
+    {
+      "date": "2026-12-02",
+      "id": "mg2",
+      "type": "stepgame",
+      "title": "Maths Garage: long division",
+      "mode": "div",
+      "a": 735,
+      "b": 5,
+      "sum": "735 ÷ 5",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "3fa7cbd8528d2ff6",
+      "points": 10
+    },
+    {
+      "date": "2026-12-02",
+      "id": "hs1",
+      "type": "hebsentence",
+      "title": "Hebrew sentence rally",
+      "sentence": "זה הסוס שלי",
+      "prompt": "Read this Hebrew sentence word by word, letter by letter (right to left!), then work out what it means.",
+      "key": "88015b986467b5b7",
+      "points": 15
+    },
+    {
+      "date": "2026-12-02",
+      "id": "gr1",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g41",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "63c2f9ffb5342bb2",
+      "points": 5
+    },
+    {
+      "date": "2026-12-02",
+      "id": "gr2",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g54",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "5122f3d847425e4a",
+      "points": 5
+    },
+    {
+      "date": "2026-12-02",
+      "id": "hb1",
+      "type": "hebword",
+      "title": "Hebrew word rally",
+      "word": "סבא",
+      "prompt": "Sound out this Hebrew word letter by letter (right to left!), then find out what it means.",
+      "key": "2edb445e62251ad7",
+      "points": 10
+    },
+    {
+      "date": "2026-12-02",
+      "id": "dc5",
+      "type": "reading",
+      "title": "Read aloud",
+      "text": "On Wednesday, Franklin and Grandpa went to watch a car race. While the cars warmed up their engines, they ate hot chips in the stands. Meanwhile, down in the pit lane, the crew checked every tyre. When the red car zoomed past the finish line first, Franklin and Grandpa jumped up and cheered so loudly that they both lost their chips!",
+      "points": 10
     }
   ],
   "notes": [
