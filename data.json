@@ -1049,6 +1049,55 @@
       "category": "challenge",
       "points": 5,
       "text": "Sentence Detective gr2 ✅ gently = adverb"
+    },
+    {
+      "date": "2026-12-02",
+      "emoji": "✖️",
+      "category": "challenge",
+      "points": 10,
+      "text": "Times-tables warm-up tt1 ✅ 8× table"
+    },
+    {
+      "date": "2026-12-02",
+      "emoji": "🏎️",
+      "category": "challenge",
+      "points": 10,
+      "text": "Maths Garage mg1 ✅ 358 × 26 = 9308"
+    },
+    {
+      "date": "2026-12-02",
+      "emoji": "🏎️",
+      "category": "challenge",
+      "points": 10,
+      "text": "Maths Garage mg2 ✅ 735 ÷ 5 = 147"
+    },
+    {
+      "date": "2026-12-02",
+      "emoji": "🔤",
+      "category": "challenge",
+      "points": 10,
+      "text": "Hebrew word hb1 ✅ סבא (saba = grandpa)"
+    },
+    {
+      "date": "2026-12-02",
+      "emoji": "💬",
+      "category": "challenge",
+      "points": 15,
+      "text": "Hebrew sentence hs1 ✅ זה הסוס שלי (ze ha-sus sheli = This is my horse)"
+    },
+    {
+      "date": "2026-12-02",
+      "emoji": "🕵️",
+      "category": "challenge",
+      "points": 5,
+      "text": "Sentence Detective gr1 ✅ We = pronoun"
+    },
+    {
+      "date": "2026-12-02",
+      "emoji": "🕵️",
+      "category": "challenge",
+      "points": 5,
+      "text": "Sentence Detective gr2 ✅ or = conjunction"
     }
   ],
   "cashout": {
