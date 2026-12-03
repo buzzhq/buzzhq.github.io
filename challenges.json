@@ -5019,6 +5019,95 @@
       "title": "Read aloud",
       "text": "On Wednesday, Franklin and Grandpa went to watch a car race. While the cars warmed up their engines, they ate hot chips in the stands. Meanwhile, down in the pit lane, the crew checked every tyre. When the red car zoomed past the finish line first, Franklin and Grandpa jumped up and cheered so loudly that they both lost their chips!",
       "points": 10
+    },
+    {
+      "date": "2026-12-03",
+      "id": "tt1",
+      "type": "timestables",
+      "title": "Times-tables warm-up",
+      "tables": [
+        8
+      ],
+      "n": 8,
+      "prompt": "Quick times-tables warm-up with pictures: tap the answer, then send Buzz your finish code!",
+      "key": "85643d2743d63f59",
+      "points": 10
+    },
+    {
+      "date": "2026-12-03",
+      "id": "mg1",
+      "type": "stepgame",
+      "title": "Maths Garage: long multiplication",
+      "mode": "mult",
+      "a": 476,
+      "b": 28,
+      "sum": "476 × 28",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "46a3c8d163ee58e8",
+      "points": 10
+    },
+    {
+      "date": "2026-12-03",
+      "id": "mg2",
+      "type": "stepgame",
+      "title": "Maths Garage: long division",
+      "mode": "div",
+      "a": 853,
+      "b": 6,
+      "sum": "853 ÷ 6",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "f48a100c94932d09",
+      "points": 10
+    },
+    {
+      "date": "2026-12-03",
+      "id": "hb1",
+      "type": "hebword",
+      "title": "Hebrew word rally",
+      "word": "שלג",
+      "prompt": "Sound out this Hebrew word letter by letter (right to left!), then find out what it means.",
+      "key": "bc0b2895335568a2",
+      "points": 10
+    },
+    {
+      "date": "2026-12-03",
+      "id": "hs1",
+      "type": "hebsentence",
+      "title": "Hebrew sentence rally",
+      "sentence": "יש לי דג",
+      "prompt": "Read this Hebrew sentence word by word, letter by letter (right to left!), then work out what it means.",
+      "key": "5271a8bc05733a76",
+      "points": 15
+    },
+    {
+      "date": "2026-12-03",
+      "id": "gr1",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g43",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "8d9f7e8acfd9316b",
+      "points": 5
+    },
+    {
+      "date": "2026-12-03",
+      "id": "gr2",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g47",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "a3e940621b7638e6",
+      "points": 5
+    },
+    {
+      "date": "2026-12-03",
+      "id": "dc5",
+      "type": "reading",
+      "title": "Read aloud",
+      "text": "On Thursday evening, Franklin and Dad drove the red GT to Phillip Island to watch the penguin parade. As the sun went down, tiny penguins waddled out of the waves and up the sand. Unlike the huge emperor penguins on TV, these little penguins were only about as tall as a school ruler. In fact, they are the smallest penguins in the world! Franklin stayed super quiet so he would not scare them. Then they drove home at the speed limit.",
+      "points": 10
     }
   ],
   "notes": [

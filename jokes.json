@@ -623,6 +623,14 @@
       "emoji": "🏎️",
       "setup": "What do you call a grandpa who races cars?",
       "punchline": "A Grand Prix!"
+    },
+    {
+      "date": "2026-12-03",
+      "slot": "pm",
+      "topic": "Animals",
+      "emoji": "🐧",
+      "setup": "What do you call a penguin in the desert?",
+      "punchline": "Lost!"
     }
   ]
 }
