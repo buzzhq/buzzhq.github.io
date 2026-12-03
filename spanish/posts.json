@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-04",
+    "date": "Viernes, 4 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Australia",
+        "title": "Un «perfume» para atrapar estrellas de mar en la Gran Barrera de Coral",
+        "paragraphs": [
+          "La estrella de mar corona de espinas come coral. Una estrella adulta puede comer hasta 10 metros cuadrados de coral en un año. Cuando hay muchas, hacen mucho daño a la Gran Barrera de Coral.",
+          "Científicos australianos hicieron un «perfume» con las señales químicas que usan estas estrellas para comunicarse. En una prueba cerca de la isla One Tree, una estrella salvaje fue directa hacia el perfume. Es la primera vez en el mundo. «La estrella vino a nosotros, y no tuvimos que buscarla», dijo la científica Cherie Motti."
+        ],
+        "source": {
+          "name": "Australian Institute of Marine Science (AIMS)",
+          "url": "https://www.aims.gov.au/sites/default/files/2026-12/Media%20release%20COTS%20lure%20Dec%202026_FINAL.pdf"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Tubos diminutos para hacer hidrógeno limpio",
+        "paragraphs": [
+          "El hidrógeno es un combustible limpio. Se puede hacer con electricidad y agua, pero normalmente se necesita platino, un metal muy raro y caro.",
+          "Científicos del Instituto de Tecnología de Holon y de la Universidad de Ariel probaron otro material: tubos muy, muy pequeños de disulfuro de tungsteno. Los cubrieron con una capa de carbono muy fina y así necesitan menos de la mitad de la energía extra. Todavía falta investigar más antes de usarlo en fábricas."
+        ],
+        "source": {
+          "name": "All Israel News",
+          "url": "https://allisraelnews.com/israeli-scientists-develop-material-to-improve-clean-hydrogen-production"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Nace un pingüino especial en un zoológico de Japón",
+        "paragraphs": [
+          "El pingüino saltarrocas del norte tiene cejas amarillas y plumas negras de punta en la cabeza. No camina como otros pingüinos: salta por las rocas. Está en peligro de extinción.",
+          "En el zoológico Adventure World, en Japón, nació un pollito el 28 de octubre. Ahora el zoológico confirmó que nació gracias a una técnica especial de los veterinarios. ¡Es la primera vez en el mundo que pasa con esta especie!"
+        ],
+        "source": {
+          "name": "Science Japan",
+          "url": "https://sj.jst.go.jp/news/202612/n1203-02n.html"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Gemini traduce conversaciones casi al instante",
+        "paragraphs": [
+          "Google presentó Gemini 4 Live y Gemini 4 Live Translate. Con ellos puedes hablar con la IA y recibir la respuesta mucho más rápido: más de tres veces más rápido que antes.",
+          "Live Translate traduce lo que dice una persona en más de 70 idiomas, casi en el mismo momento. Va a estar en la app de Gemini, en Google Translate, en Google Meet y en unas gafas inteligentes nuevas. ¡Quizás un día puedas hablar español con alguien de Japón sin problemas!"
+        ],
+        "source": {
+          "name": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Viernes, 4 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Día nublado. Temprano por la mañana puede haber niebla en las colinas cercanas. Hay una pequeña posibilidad de lluvia, sobre todo por la tarde y al principio de la noche. Viento del oeste y noroeste (20 a 30 km/h) que por la tarde cambia a viento del sur. El índice UV es extremo: ponte crema, gorra y gafas de sol.",
+      "min": 15,
+      "max": 24,
+      "rainChance": 20,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-03",
     "date": "Jueves, 3 de diciembre de 2026",
     "items": [
