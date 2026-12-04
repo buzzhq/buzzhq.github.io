@@ -639,6 +639,14 @@
       "emoji": "🏀",
       "setup": "Why is Cinderella so bad at basketball?",
       "punchline": "Because she runs away from the ball!"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "am",
+      "topic": "Animals",
+      "emoji": "🦙",
+      "setup": "What did the llama say when it got kicked out of the zoo?",
+      "punchline": "Alpaca my bags!"
     }
   ]
 }
