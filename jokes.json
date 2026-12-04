@@ -631,6 +631,14 @@
       "emoji": "🐧",
       "setup": "What do you call a penguin in the desert?",
       "punchline": "Lost!"
+    },
+    {
+      "date": "2026-12-04",
+      "slot": "pm",
+      "topic": "Basketball",
+      "emoji": "🏀",
+      "setup": "Why is Cinderella so bad at basketball?",
+      "punchline": "Because she runs away from the ball!"
     }
   ]
 }
