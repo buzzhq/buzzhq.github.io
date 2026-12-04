@@ -1,5 +1,82 @@
 [
   {
+    "id": "2026-12-05",
+    "date": "Sábado, 5 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Victoria",
+        "title": "Jóvenes cineastas en el cine Astor de Melbourne",
+        "paragraphs": [
+          "Trop Jr es un festival de cortometrajes para chicos de 15 años o menos. Volvió después de siete años. La gran final fue el 4 de diciembre en el cine Astor, en Melbourne. Había 16 finalistas de 7 a 15 años, elegidos entre más de 100 películas.",
+          "Cada película debía durar cinco minutos o menos y mostrar un mapa. Ganó Sunny Lill, de 13 años, con «Moon Bound», la historia de un perro que sueña con llegar a la Luna. Josie Merkenich, de Victoria, quedó en tercer lugar con «Bluestone»."
+        ],
+        "source": {
+          "name": "TV Central",
+          "url": "https://www.tvcentral.com.au/cinema/cinema-releases/trop-jr-2026-grand-final-winners-sunny-lill-moon-bound/"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "La luz que vuelve por su mismo camino",
+        "paragraphs": [
+          "Cuando la luz toca un espejo, rebota. Pero científicos del Technion, en Israel, hicieron algo diferente: la luz volvió atrás por el mismo camino, sin ningún espejo. Es como si el tiempo fuera hacia atrás. Era una idea de hace casi 70 años, pero nadie lo había logrado con luz.",
+          "Usaron una capa de material muy, muy fina y un láser muy rápido que cambia el material en menos de una billonésima de segundo. Trabajaron seis años, muchas veces de noche. En el futuro, esto puede ayudar a crear nuevos láseres."
+        ],
+        "source": {
+          "name": "WireIsrael",
+          "url": "https://www.wireisrael.com/news/technion-light-wave-reversal-04"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Nacen tres ositos polares en Dinamarca",
+        "paragraphs": [
+          "En un parque de animales de Dinamarca nacieron trillizos de oso polar el 28 de noviembre. Su mamá se llama Nuno. Normalmente las osas polares tienen uno o dos cachorros, así que tres es muy raro.",
+          "Al nacer, un osito pesa solo entre 500 y 700 gramos. Las cámaras muestran a los cachorros tomando leche. El parque está feliz, porque el año pasado no nació ningún oso polar en Europa, pero los primeros días son muy importantes."
+        ],
+        "source": {
+          "name": "DW",
+          "url": "https://www.dw.com/en/polar-bear-triplets-born-at-danish-wildlife-park/a-80144391"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Un robot que busca la bota marrón",
+        "paragraphs": [
+          "Tres estudiantes de la Universidad Penn State, en Estados Unidos, construyeron un pequeño robot con ruedas, cámaras y una computadora. Usa un tipo de IA que mira con las cámaras y entiende frases normales.",
+          "Si le dices «Encuentra la bota marrón», el robot mira la habitación, elige la bota correcta y va hacia ella. En el futuro, una idea así podría ayudar a personas ciegas a encontrar cosas en casa, o ayudar en rescates."
+        ],
+        "source": {
+          "name": "Penn State",
+          "url": "https://www.psu.edu/news/world-campus/story/bringing-vision-language-action-models-student-built-robot"
+        }
+      },
+      {
+        "section": "Parashá de la semana",
+        "title": "Vayeshev",
+        "paragraphs": [
+          "Esta semana la parashá es Vayeshev. Lee la historia en Parsha Stories."
+        ],
+        "source": {
+          "name": "Parsha Stories",
+          "url": "https://buzzhq.github.io/parsha-stories/parsha/vayeshev.html"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Sábado",
+      "place": "Bentleigh East",
+      "summary": "Parcialmente nublado y sin lluvia. Viento suave por la mañana y más fuerte por la tarde. El sol es muy fuerte: ¡usa protector solar y sombrero!",
+      "min": 13,
+      "max": 25,
+      "rainChance": 0,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-04",
     "date": "Viernes, 4 de diciembre de 2026",
     "items": [
