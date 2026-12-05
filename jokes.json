@@ -647,6 +647,14 @@
       "emoji": "🦙",
       "setup": "What did the llama say when it got kicked out of the zoo?",
       "punchline": "Alpaca my bags!"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "pm",
+      "topic": "Space",
+      "emoji": "🐄",
+      "setup": "Why did the cow go to outer space?",
+      "punchline": "To visit the Milky Way!"
     }
   ]
 }

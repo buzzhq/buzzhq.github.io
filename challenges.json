@@ -5197,6 +5197,95 @@
       "title": "Read aloud",
       "text": "On Friday after school, Franklin and Dad drove the red GT to the basketball court at the park. First, they warmed up with some easy shots close to the hoop. After that, Franklin tried a tricky shot from the corner, and it swished right in! However, a magpie landed on the backboard and stared at them like a referee. Franklin and Dad laughed so hard that they missed the next five shots. Then they drove home at the speed limit.",
       "points": 10
+    },
+    {
+      "date": "2026-12-05",
+      "id": "tt1",
+      "type": "timestables",
+      "title": "Times-tables warm-up",
+      "tables": [
+        9
+      ],
+      "n": 8,
+      "prompt": "Quick times-tables warm-up with pictures: tap the answer, then send Buzz your finish code!",
+      "key": "b6e5a92f3836e956",
+      "points": 10
+    },
+    {
+      "date": "2026-12-05",
+      "id": "mg1",
+      "type": "stepgame",
+      "title": "Maths Garage: long multiplication",
+      "mode": "mult",
+      "a": 627,
+      "b": 23,
+      "sum": "627 × 23",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "3094944a3090cadf",
+      "points": 10
+    },
+    {
+      "date": "2026-12-05",
+      "id": "mg2",
+      "type": "stepgame",
+      "title": "Maths Garage: long division",
+      "mode": "div",
+      "a": 846,
+      "b": 7,
+      "sum": "846 ÷ 7",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "8c302a2ebec74214",
+      "points": 10
+    },
+    {
+      "date": "2026-12-05",
+      "id": "hs1",
+      "type": "hebsentence",
+      "title": "Hebrew sentence rally",
+      "sentence": "הדב אוהב דבש",
+      "prompt": "Read this Hebrew sentence word by word, letter by letter (right to left!), then work out what it means.",
+      "key": "a98ad132f700be76",
+      "points": 15
+    },
+    {
+      "date": "2026-12-05",
+      "id": "gr1",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g40",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "ffdb56344a319a1e",
+      "points": 5
+    },
+    {
+      "date": "2026-12-05",
+      "id": "gr2",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g46",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "61bc822c4a6c6841",
+      "points": 5
+    },
+    {
+      "date": "2026-12-05",
+      "id": "hb1",
+      "type": "hebword",
+      "title": "Hebrew word rally",
+      "word": "דב",
+      "prompt": "Sound out this Hebrew word letter by letter (right to left!), then find out what it means.",
+      "key": "750f695ab39f417c",
+      "points": 10
+    },
+    {
+      "date": "2026-12-05",
+      "id": "dc5",
+      "type": "reading",
+      "title": "Read aloud",
+      "text": "On Saturday, Franklin and Dad parked the red GT near the beach and went for a walk on the sand. Because the sand was wet, their footprints were super clear. Later, Franklin made giant zigzag footprints so it looked like a dinosaur had been there! Eventually, a big wave rolled in and washed every footprint away. \"The ocean deleted our mission!\" laughed Franklin, and they drove home at the speed limit.",
+      "points": 10
     }
   ],
   "notes": [
