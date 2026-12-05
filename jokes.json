@@ -655,6 +655,14 @@
       "emoji": "🐄",
       "setup": "Why did the cow go to outer space?",
       "punchline": "To visit the Milky Way!"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "am",
+      "topic": "Animals",
+      "emoji": "🦖",
+      "setup": "What do you call a dinosaur with a really big vocabulary?",
+      "punchline": "A thesaurus!"
     }
   ]
 }
