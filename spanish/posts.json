@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-06",
+    "date": "Domingo, 6 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Australia",
+        "title": "Las Sixers ganan el título con la última carrera",
+        "paragraphs": [
+          "El sábado por la noche, las Sydney Sixers ganaron la final de la liga de críquet femenino WBBL contra las Perth Scorchers, en el North Sydney Oval. Las Scorchers hicieron 123 carreras. Las Sixers necesitaban 124 y casi pierden: ganaron con solo un wicket y una bola de sobra.",
+          "La capitana Ashleigh Gardner fue la estrella: hizo 40 carreras y tomó tres wickets. Ahora las Sixers son el primer equipo con tres títulos de la WBBL, y las tres finales fueron contra las Scorchers."
+        ],
+        "source": {
+          "name": "cricket.com.au",
+          "url": "https://www.cricket.com.au/news/4619259"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Agujeros negros escondidos en nuestra galaxia",
+        "paragraphs": [
+          "El telescopio espacial europeo Gaia encontró 23 agujeros negros «dormidos» en la Vía Láctea. Uno está a unos 650 años luz de la Tierra: es el agujero negro más cercano que conocemos. En el trabajo participaron científicos de la Universidad de Tel Aviv.",
+          "Estos agujeros negros no se ven, pero Gaia mira cómo se mueven las estrellas a su lado. Los datos también muestran unos 3.000 planetas nuevos, y uno de ellos tiene dos soles en su cielo."
+        ],
+        "source": {
+          "name": "i24NEWS",
+          "url": "https://www.i24news.tv/en/news/israel/technology-science/artc-israeli-researchers-help-find-closest-black-hole-to-earth-and-22-more-as-telescope-reveals-3-000-new-planets"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Vuelven la ballena sei y el órice árabe",
+        "paragraphs": [
+          "Hay buenas noticias para dos animales. La ballena sei, una de las ballenas más grandes del mundo, ya no está «en peligro». Hace 50 años quedaban unas 15.000 ballenas adultas; hoy hay unas 45.000, porque ahora casi no se cazan.",
+          "El órice árabe es un antílope del desierto. En los años 70 desapareció de la naturaleza, pero se criaron órices en zoológicos y después se liberaron. Hoy viven más de 1.200 en libertad, en países como Arabia Saudita, Omán, los Emiratos e Israel."
+        ],
+        "source": {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/04/conservation-works-how-the-sei-whale-and-arabian-oryx-have-bounced-back"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Un nuevo cerebro para los robots de Amazon",
+        "paragraphs": [
+          "Amazon presentó FAR-1, una inteligencia artificial que ayuda a los robots a entender el mundo que ven. Con la cámara, el robot reconoce objetos, sabe a qué distancia están y sigue cómo se mueven las cosas.",
+          "Es muy rápida: responde en menos de 0,2 segundos. Ya funciona en unos 500 robots, y Amazon quiere usarla en diez veces más robots el próximo año."
+        ],
+        "source": {
+          "name": "The AI Insider",
+          "url": "https://theaiinsider.tech/2026/12/05/amazon-introduces-far-1-robotics-ai-model-already-running-on-500-robots/"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Domingo",
+      "place": "Bentleigh East",
+      "summary": "Día soleado y caluroso. Puede haber niebla temprano por la mañana. Por la tarde el viento cambia al sur, y por la noche es muy probable que llueva. El sol es extremo: ¡usa protector solar y sombrero!",
+      "min": 14,
+      "max": 32,
+      "rainChance": 90,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-05",
     "date": "Sábado, 5 de diciembre de 2026",
     "items": [
