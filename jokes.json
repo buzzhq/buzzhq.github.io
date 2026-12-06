@@ -663,6 +663,14 @@
       "emoji": "🦖",
       "setup": "What do you call a dinosaur with a really big vocabulary?",
       "punchline": "A thesaurus!"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "pm",
+      "topic": "Cars",
+      "emoji": "🏎️",
+      "setup": "Why did the race car go to the doctor?",
+      "punchline": "Because it was feeling exhausted!"
     }
   ]
 }

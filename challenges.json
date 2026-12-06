@@ -5286,6 +5286,95 @@
       "title": "Read aloud",
       "text": "On Saturday, Franklin and Dad parked the red GT near the beach and went for a walk on the sand. Because the sand was wet, their footprints were super clear. Later, Franklin made giant zigzag footprints so it looked like a dinosaur had been there! Eventually, a big wave rolled in and washed every footprint away. \"The ocean deleted our mission!\" laughed Franklin, and they drove home at the speed limit.",
       "points": 10
+    },
+    {
+      "date": "2026-12-06",
+      "id": "tt1",
+      "type": "timestables",
+      "title": "Times-tables warm-up",
+      "tables": [
+        9
+      ],
+      "n": 8,
+      "prompt": "Quick times-tables warm-up with pictures: tap the answer, then send Buzz your finish code!",
+      "key": "0906e5c839badf4e",
+      "points": 10
+    },
+    {
+      "date": "2026-12-06",
+      "id": "mg1",
+      "type": "stepgame",
+      "title": "Maths Garage: long multiplication",
+      "mode": "mult",
+      "a": 532,
+      "b": 24,
+      "sum": "532 × 24",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "aa4956e9ddae4421",
+      "points": 10
+    },
+    {
+      "date": "2026-12-06",
+      "id": "mg2",
+      "type": "stepgame",
+      "title": "Maths Garage: long division",
+      "mode": "div",
+      "a": 694,
+      "b": 5,
+      "sum": "694 ÷ 5",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "0cf7d48058c8abef",
+      "points": 10
+    },
+    {
+      "date": "2026-12-06",
+      "id": "hb1",
+      "type": "hebword",
+      "title": "Hebrew word rally",
+      "word": "זהב",
+      "prompt": "Sound out this Hebrew word letter by letter (right to left!), then find out what it means.",
+      "key": "462db39042f03bea",
+      "points": 10
+    },
+    {
+      "date": "2026-12-06",
+      "id": "hs1",
+      "type": "hebsentence",
+      "title": "Hebrew sentence rally",
+      "sentence": "זה הדגל שלי",
+      "prompt": "Read this Hebrew sentence word by word, letter by letter (right to left!), then work out what it means.",
+      "key": "2b80d542cde6eddd",
+      "points": 15
+    },
+    {
+      "date": "2026-12-06",
+      "id": "gr1",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g47",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "70afd514c365f7a4",
+      "points": 5
+    },
+    {
+      "date": "2026-12-06",
+      "id": "gr2",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g56",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "cd11483ab8736dd8",
+      "points": 5
+    },
+    {
+      "date": "2026-12-06",
+      "id": "dc5",
+      "type": "reading",
+      "title": "Read aloud",
+      "text": "On Sunday afternoon, Franklin and Dad drove the red GT to the go-kart track. Before the race, Franklin checked his helmet and his seatbelt twice. While the other karts zoomed into the first corner, he stayed calm and braked early. Lap by lap, he passed one kart after another. Finally, the chequered flag waved and Franklin crossed the line in second place! He shook hands with every driver, and then they drove home at the speed limit.",
+      "points": 10
     }
   ],
   "notes": [
