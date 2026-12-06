@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-07",
+    "date": "Lunes, 7 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Victoria",
+        "title": "Un chileno gana el Abierto de Australia de golf",
+        "paragraphs": [
+          "El domingo terminó el Abierto de Australia de golf en Kingston Heath, un campo muy cerca de Bentleigh East. Ganó Joaquín Niemann, un jugador de Chile de 28 años. Es su segundo título en este torneo: el primero fue en 2023.",
+          "Al final hubo un empate con el japonés Ryo Hisatsune, y jugaron un hoyo extra. Niemann metió la bola desde unos tres metros y ganó. El australiano Min Woo Lee terminó tercero."
+        ],
+        "source": {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-06/australian-open-golf-joaquin-niemann-ryo-hisatsune-play-off/107466952"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Una moneda antigua con un elefante, justo para Janucá",
+        "paragraphs": [
+          "Cerca de la ciudad de Ness Ziona, arqueólogos encontraron una moneda de bronce de hace unos 2.200 años. En un lado tiene un elefante de guerra y el nombre del rey Antíoco IV. En el otro lado está la reina Laodice.",
+          "Antíoco IV es el rey malo de la historia de Janucá: los macabeos lucharon contra él. La Autoridad de Antigüedades de Israel presentó la moneda ahora, porque esta semana celebramos Janucá, del 4 al 12 de diciembre."
+        ],
+        "source": {
+          "name": "Live Science",
+          "url": "https://www.livescience.com/archaeology/middle-east/2-200-year-old-coin-of-evil-kings-war-elephant-discovered-in-israel-and-it-has-a-connection-to-the-first-hanukkah"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "¿Un planeta nuevo junto a la estrella más cercana?",
+        "paragraphs": [
+          "Próxima Centauri es la estrella más cercana a nuestro Sol: está a 4,25 años luz. Ya sabemos que tiene dos planetas. Muchos científicos pensaban que un tercer planeta, «Próxima c», no existía.",
+          "Ahora, con los datos del satélite europeo Gaia, un equipo vio que la estrella se mueve un poco, como si un planeta tirara de ella. Todavía no es seguro, pero varios astrónomos dicen que el planeta probablemente es real."
+        ],
+        "source": {
+          "name": "The New York Times (West Hawaii Today)",
+          "url": "https://www.westhawaiitoday.com/2026/12/05/nation-world-news/a-dead-telescope-may-have-spotted-a-hotly-debated-planet/"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Amazon quita juguetes con IA de su tienda",
+        "paragraphs": [
+          "Algunos juguetes nuevos, como robots y peluches, tienen dentro un chatbot de IA que habla con los niños. Grupos de seguridad descubrieron que a veces dicen cosas peligrosas o no apropiadas para niños.",
+          "Por eso Amazon empezó a quitar muchos de estos juguetes de su tienda. Además, desde el 1 de enero California no va a permitir vender juguetes con chatbot para menores de 16 años."
+        ],
+        "source": {
+          "name": "LAist / KQED",
+          "url": "https://laist.com/news/education/early-childhood-education-pre-k/amazon-unlists-most-ai-chatbot-toys-over-child-safety-concerns"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Lunes",
+      "place": "Bentleigh East",
+      "summary": "Día nublado y con viento del suroeste, más suave por la noche. Puede llover un poco. El sol es muy fuerte: ¡usa protector solar y sombrero!",
+      "min": 11,
+      "max": 18,
+      "rainChance": 40,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-06",
     "date": "Domingo, 6 de diciembre de 2026",
     "items": [
