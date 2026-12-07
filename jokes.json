@@ -671,6 +671,14 @@
       "emoji": "🏎️",
       "setup": "Why did the race car go to the doctor?",
       "punchline": "Because it was feeling exhausted!"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "pm",
+      "topic": "Animals",
+      "emoji": "🦈",
+      "setup": "What kind of shark is the best at building things?",
+      "punchline": "A hammerhead shark! 🔨"
     }
   ]
 }
