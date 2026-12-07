@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-08",
+    "date": "Martes, 8 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Australia",
+        "title": "Las chicas de Australia ganan la plata en Ciudad del Cabo",
+        "paragraphs": [
+          "El fin de semana hubo un torneo de rugby a siete en Ciudad del Cabo, en Sudáfrica. El equipo femenino de Australia llegó a la final, pero perdió 41 a 10 contra Nueva Zelanda. Así, Australia ganó la medalla de plata.",
+          "La australiana Maddison Levi marcó un try en la final. Fue su try número 280 en la Serie Mundial, y el récord es 287. El equipo masculino terminó sexto. En febrero, el torneo viene a Australia: a Perth, el 6 y 7 de febrero."
+        ],
+        "source": {
+          "name": "rugby.com.au",
+          "url": "https://www.rugby.com.au/news/australia-sevens-denied-cape-town-repeat-after-new-zealand-final-defeat-2026126"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Eisenkot dice que tiene un nuevo gobierno",
+        "paragraphs": [
+          "El domingo por la noche, pocas horas antes del límite, Gadi Eisenkot le dijo al presidente Isaac Herzog que tiene los votos para formar un nuevo gobierno. Si lo consigue, va a reemplazar al primer ministro Benjamín Netanyahu.",
+          "Pero todavía no es seguro. La Knéset, el parlamento de Israel, tiene 120 miembros, y ahora tiene que votar. El grupo de Eisenkot tiene solo 47, así que necesita más apoyo. La votación va a ser en los próximos días."
+        ],
+        "source": {
+          "name": "Jewish Telegraphic Agency",
+          "url": "https://www.jta.org/2026/12/07/israel/eisenkot-says-he-has-a-government-but-is-it-a-done-deal-what-happens-now"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Una sorpresa en la montaña: ¡nueve marmotas!",
+        "paragraphs": [
+          "La marmota de la isla de Vancouver, en Canadá, es un animal en peligro crítico. En 2003 solo quedaban unas 30 en la naturaleza. Ahora hay unas 427.",
+          "Este año, dos investigadores visitaron un lugar donde pensaban que no vivían marmotas. ¡Pero encontraron una colonia nueva, con cuatro adultos y cinco bebés! Los científicos están muy contentos: dicen que el trabajo para salvar a este animal está funcionando."
+        ],
+        "source": {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/marmot-vancouver-island-colony-9.7448407"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Un robot gigante de 2,05 metros",
+        "paragraphs": [
+          "En Chengdu, en China, presentaron a Honghu-2, un robot con forma de persona que camina sobre dos piernas. Mide 2,05 metros y pesa 100 kilos. Sus creadores dicen que es el robot humanoide más alto del mundo.",
+          "Tiene un «supercerebro» de IA: entiende instrucciones, decide qué hacer y trabaja solo en fábricas y almacenes. Puede levantar más de 50 kilos, y sus manos tienen una piel electrónica tan sensible que siente el toque de una pluma."
+        ],
+        "source": {
+          "name": "Global Times",
+          "url": "https://www.globaltimes.cn/page/202612/1375819.shtml"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Martes",
+      "place": "Bentleigh East",
+      "summary": "Día parcialmente nublado y casi sin lluvia. Poco viento, pero por la tarde llega viento del sur. El sol es muy fuerte: ¡usa protector solar y sombrero!",
+      "min": 10,
+      "max": 20,
+      "rainChance": 5,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-07",
     "date": "Lunes, 7 de diciembre de 2026",
     "items": [
