@@ -5464,6 +5464,95 @@
       "title": "Read aloud",
       "text": "On Monday after school, Franklin and Dad drove the red GT to the aquarium. As soon as they walked into the glass tunnel, a huge shark glided right over their heads! Surprisingly, it looked calm and a little bit sleepy. Franklin wanted to watch it for hours, and he even waved goodbye to it. Therefore, Dad bought him a shark poster for his bedroom wall, and they drove home at the speed limit.",
       "points": 10
+    },
+    {
+      "date": "2026-12-08",
+      "id": "tt1",
+      "type": "timestables",
+      "title": "Times-tables warm-up",
+      "tables": [
+        9
+      ],
+      "n": 8,
+      "prompt": "Quick times-tables warm-up with pictures: tap the answer, then send Buzz your finish code!",
+      "key": "e3637247609870b6",
+      "points": 10
+    },
+    {
+      "date": "2026-12-08",
+      "id": "mg1",
+      "type": "stepgame",
+      "title": "Maths Garage: long multiplication",
+      "mode": "mult",
+      "a": 584,
+      "b": 26,
+      "sum": "584 × 26",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "1d99d67b1a1573e4",
+      "points": 10
+    },
+    {
+      "date": "2026-12-08",
+      "id": "mg2",
+      "type": "stepgame",
+      "title": "Maths Garage: long division",
+      "mode": "div",
+      "a": 739,
+      "b": 6,
+      "sum": "739 ÷ 6",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "bdaed0ec07f17f9c",
+      "points": 10
+    },
+    {
+      "date": "2026-12-08",
+      "id": "hs1",
+      "type": "hebsentence",
+      "title": "Hebrew sentence rally",
+      "sentence": "הסוס גדול מאוד",
+      "prompt": "Read this Hebrew sentence word by word, letter by letter (right to left!), then work out what it means.",
+      "key": "d47b004b6b5dac61",
+      "points": 15
+    },
+    {
+      "date": "2026-12-08",
+      "id": "gr1",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g40",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "3faf331fa00928d0",
+      "points": 5
+    },
+    {
+      "date": "2026-12-08",
+      "id": "gr2",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g54",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "94baa3b31120c2c8",
+      "points": 5
+    },
+    {
+      "date": "2026-12-08",
+      "id": "hb1",
+      "type": "hebword",
+      "title": "Hebrew word rally",
+      "word": "חמש",
+      "prompt": "Sound out this Hebrew word letter by letter (right to left!), then find out what it means.",
+      "key": "79a3b2bcade935bf",
+      "points": 10
+    },
+    {
+      "date": "2026-12-08",
+      "id": "dc5",
+      "type": "reading",
+      "title": "Read aloud",
+      "text": "On Tuesday after school, Franklin and Dad drove the red GT to the space museum. First, they stood next to a real rocket engine that was taller than a bus! Meanwhile, a guide showed the kids how astronauts sleep strapped to the wall. Although Franklin wanted to try the rocket simulator ten times, he let his little cousin have a turn. Then they drove home at the speed limit, counting stars out the window.",
+      "points": 10
     }
   ],
   "notes": [

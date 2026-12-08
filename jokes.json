@@ -679,6 +679,14 @@
       "emoji": "🦈",
       "setup": "What kind of shark is the best at building things?",
       "punchline": "A hammerhead shark! 🔨"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "pm",
+      "topic": "Space",
+      "emoji": "🚀",
+      "setup": "What do astronauts pack their lunch in?",
+      "punchline": "A launch box!"
     }
   ]
 }
