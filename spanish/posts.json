@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-09",
+    "date": "Miércoles, 9 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Victoria",
+        "title": "Las Copas de Melbourne robadas",
+        "paragraphs": [
+          "Makybe Diva fue una yegua campeona: ganó la Copa de Melbourne tres años seguidos. En noviembre, alguien entró en el hipódromo de Flemington y robó sus tres copas de oro. También robaron otras copas famosas, como la Copa de Caulfield de 1948.",
+          "La policía cree que dos hombres las robaron y las derritieron para hacer barras de oro. Encontró unos 2 kilos de oro derretido. El martes, un juez decidió que uno de los hombres, Sama Mirzaagha, de 36 años, se queda en la cárcel. Va a volver al tribunal en febrero."
+        ],
+        "source": {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-08/melbourne-cup-gold-alleged-thief-court-bail/107475282"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Una lámpara muy antigua bajo el Muro",
+        "paragraphs": [
+          "Debajo de la plaza del Muro Occidental, en Jerusalén, los arqueólogos encontraron una lámpara de aceite de barro. ¡Es de la época del Primer Templo! Es una lámpara sencilla, doblada a mano.",
+          "La noticia llegó justo para Janucá, la fiesta de las luces. Durante la fiesta, la gente puede visitar el lugar de las excavaciones por primera vez y ver la lámpara y otras más."
+        ],
+        "source": {
+          "name": "The Jerusalem Post",
+          "url": "https://www.jpost.com/archaeology/article-917377"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Un bosque gigante debajo del mar",
+        "paragraphs": [
+          "Científicos de Brasil hicieron un mapa del bosque marino tropical más grande del mundo. Está debajo del mar, frente a la costa de Bahía y Espírito Santo. Mide por lo menos 14.500 kilómetros cuadrados: ¡unas 19 veces más grande que la ciudad de Nueva York!",
+          "Los investigadores trabajaron casi diez años para hacer el mapa. Dicen que el bosque puede ser aún más grande. Estas plantas del mar son importantes porque ayudan a limpiar el aire de carbono."
+        ],
+        "source": {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Cada vez hay más robots humanoides",
+        "paragraphs": [
+          "Este año, las empresas ya enviaron más de 38.000 robots con forma de persona. Solo entre julio y septiembre enviaron más de 16.000. Muchos trabajan en tiendas, parques temáticos y transporte público.",
+          "Las cinco empresas que más venden son de China. Pero los expertos dicen que estos robots todavía no trabajan muy bien: muchos se usan para investigar o para divertirse."
+        ],
+        "source": {
+          "name": "TechTarget",
+          "url": "https://www.techtarget.com/news/humanoid-robot-shipments-top-38000-with-service-driving-growth/876695/"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Miércoles",
+      "place": "Bentleigh East",
+      "summary": "Día nublado. Hay una posibilidad media de chubascos en los suburbios del sureste, como Bentleigh East. Viento del oeste y suroeste, bastante fuerte. El sol es extremo: ¡usa protector solar y sombrero!",
+      "min": 11,
+      "max": 20,
+      "rainChance": 30,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-08",
     "date": "Martes, 8 de diciembre de 2026",
     "items": [
