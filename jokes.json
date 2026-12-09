@@ -687,6 +687,14 @@
       "emoji": "🚀",
       "setup": "What do astronauts pack their lunch in?",
       "punchline": "A launch box!"
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "pm",
+      "topic": "Gaming",
+      "emoji": "🤖",
+      "setup": "Why was the robot so tired after school?",
+      "punchline": "It had a hard drive!"
     }
   ]
 }
