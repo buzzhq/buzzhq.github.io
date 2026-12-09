@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-10",
+    "date": "Jueves, 10 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Australia",
+        "title": "Los guerreros de barro llegan a Canberra",
+        "paragraphs": [
+          "Hace más de 2.000 años, el primer emperador de China hizo un ejército de soldados de barro para su tumba. Los encontraron en los años 70, y son uno de los descubrimientos más importantes de la historia.",
+          "Desde el 9 de diciembre, el Museo Nacional de Australia, en Canberra, muestra ocho guerreros de tamaño real: un general, dos arqueros, oficiales y un conductor de carro. Hay más de 170 objetos, como armas y joyas de jade. La exposición sigue abierta hasta el 2 de mayo."
+        ],
+        "source": {
+          "name": "National Museum of Australia",
+          "url": "https://www.nma.gov.au/about/media/media-releases-listing-by-year/media-releases-2026/summer-blockbuster-terracotta-warriors-national-museum-canberra"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Mirar el cerebro de un pez bajo presión",
+        "paragraphs": [
+          "Los buzos que bajan muy hondo en el mar sienten mucha presión. Científicos de la Universidad Bar-Ilan y de la Marina de Israel construyeron una cámara muy pequeña para estudiar qué pasa en el cerebro con esa presión.",
+          "Usan peces cebra, que son transparentes. Así pueden ver las neuronas y los vasos de sangre en directo, mientras el pez está bajo presión. Antes solo podían mirar el cerebro después. Esto puede ayudar a proteger a los buzos y a los pacientes."
+        ],
+        "source": {
+          "name": "World Israel News",
+          "url": "https://worldisraelnews.com/new-israeli-device-could-reveal-how-brain-cells-respond-to-extreme-pressure/"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Un murciélago nuevo con cara de perro",
+        "paragraphs": [
+          "En el Bosque Atlántico de Brasil, Paraguay y Argentina, los científicos describieron una nueva especie de murciélago. Se llama Molossops olrogi y tiene cara de perro: bigotes largos, orejas puntiagudas y un hocico blandito.",
+          "Antes pensaban que era igual a otro murciélago del Amazonas. Pero estudiaron el ADN de 54 murciélagos y vieron que son diferentes: el nuevo es más pequeño y tiene el pelo de color canela. Come polillas y escarabajos por la noche."
+        ],
+        "source": {
+          "name": "Discover Wildlife",
+          "url": "https://www.discoverwildlife.com/animal-facts/mammals/molossops-olrogi"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Una IA ayuda a encontrar un planeta enano",
+        "paragraphs": [
+          "Nolan Koblischke, un estudiante de la Universidad de Toronto, le pidió a la IA Claude buscar en fotos públicas de telescopios un planeta escondido más allá de Neptuno. Después de cinco horas, Claude encontró un objeto brillante que se movía alrededor del Sol.",
+          "No era el famoso \"Planeta Nueve\", pero mide entre 700 y 900 kilómetros: ¡puede ser un planeta enano, como Plutón! Otros astrónomos lo vieron también en fotos antiguas, así que es real. Un equipo del MIT lo había encontrado casi al mismo tiempo."
+        ],
+        "source": {
+          "name": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Jueves",
+      "place": "Bentleigh East",
+      "summary": "Día nublado y templado. Hay poca posibilidad de lluvia. Viento suave a moderado. El sol es muy fuerte: ¡usa protector solar y sombrero!",
+      "min": 13,
+      "max": 20,
+      "rainChance": 14,
+      "source": {
+        "name": "Open-Meteo (Bureau of Meteorology)",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-09",
     "date": "Miércoles, 9 de diciembre de 2026",
     "items": [
