@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-11",
+    "date": "Viernes, 11 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Victoria",
+        "title": "Vuelven los vuelos entre Mildura y Adelaida",
+        "paragraphs": [
+          "Mildura es una ciudad en el noroeste de Victoria, cerca del río Murray. Desde 2023 no hay vuelos directos entre Mildura y Adelaida.",
+          "Ahora la aerolínea regional Sharp Airlines dice que los vuelos directos van a volver a principios de 2027. El gobierno de Victoria ayuda con el proyecto. Así va a ser más fácil viajar para ver a la familia, ir al médico o hacer turismo."
+        ],
+        "source": {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-10/adelaide-mildura-flights-return-sharp-airlines-regional-tourism/107483370"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Un día importante en la Knéset",
+        "paragraphs": [
+          "El jueves, la Knéset, el parlamento de Israel, se reunió para votar un nuevo gobierno. El líder de este gobierno es Gadi Eisenkot, un antiguo jefe del ejército.",
+          "Si la mayoría vota sí, Eisenkot va a ser el nuevo primer ministro. Así termina el largo tiempo de Benjamín Netanyahu en ese puesto. Eisenkot prometió trabajar para unir y curar al país."
+        ],
+        "source": {
+          "name": "AP News",
+          "url": "https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-3660bfb5a382129737304048e7d66a1b"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "¿Las primeras lunas fuera del sistema solar?",
+        "paragraphs": [
+          "Los astrónomos conocen más de 6.400 planetas fuera de nuestro sistema solar, pero nunca encontraron una luna segura alrededor de ellos.",
+          "Con el telescopio espacial James Webb, un equipo miró la nebulosa de Orión durante 36 horas. Vieron un planeta gigante que flota solo, sin estrella, y tal vez tiene tres lunas. Los científicos dicen que son las mejores candidatas hasta ahora, pero todavía hay que confirmarlo."
+        ],
+        "source": {
+          "name": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/exomoons-at-last-astronomers-spy-three-candidates-around-a-single-world/"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Google presenta una IA que escribe lo que oye",
+        "paragraphs": [
+          "Google lanzó dos nuevos modelos de inteligencia artificial: Gemini Transcribe 1 y Gemini Transcribe Live 1. Escuchan la voz de las personas y la convierten en texto escrito.",
+          "Uno funciona en directo en 88 idiomas, incluso con mucho ruido. El otro puede escribir grabaciones de hasta ocho horas y sabe quién habla en cada momento. Pronto va a ayudar con los subtítulos en YouTube."
+        ],
+        "source": {
+          "name": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Viernes",
+      "place": "Bentleigh East",
+      "summary": "Día nublado y templado. No se espera lluvia. El sol de diciembre es fuerte: ¡usa protector solar y sombrero!",
+      "min": 15,
+      "max": 20,
+      "rainChance": 0,
+      "source": {
+        "name": "Open-Meteo (Bureau of Meteorology)",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-10",
     "date": "Jueves, 10 de diciembre de 2026",
     "items": [
