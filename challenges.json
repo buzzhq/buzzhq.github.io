@@ -5642,6 +5642,95 @@
       "title": "Read aloud",
       "text": "On Wednesday after school, Franklin and Dad drove the red GT to the science centre to see a robot show. At first, a little silver robot rolled up to Franklin and beeped, \"Shalom!\" Unfortunately, when it tried to shoot a basketball, it spun in a circle and threw the ball at the wall! Franklin helped the robot's driver steer it a bit closer to the hoop. In the end, the robot scored a perfect swish, and they drove home at the speed limit.",
       "points": 10
+    },
+    {
+      "date": "2026-12-10",
+      "id": "tt1",
+      "type": "timestables",
+      "title": "Times-tables warm-up",
+      "tables": [
+        9
+      ],
+      "n": 8,
+      "prompt": "Quick times-tables warm-up with pictures: tap the answer, then send Buzz your finish code!",
+      "key": "cca0f4e1a0919e9d",
+      "points": 10
+    },
+    {
+      "date": "2026-12-10",
+      "id": "mg1",
+      "type": "stepgame",
+      "title": "Maths Garage: long multiplication",
+      "mode": "mult",
+      "a": 726,
+      "b": 24,
+      "sum": "726 × 24",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "d5f20eb60bf76a4c",
+      "points": 10
+    },
+    {
+      "date": "2026-12-10",
+      "id": "mg2",
+      "type": "stepgame",
+      "title": "Maths Garage: long division",
+      "mode": "div",
+      "a": 865,
+      "b": 7,
+      "sum": "865 ÷ 7",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "b81018fe9e59e908",
+      "points": 10
+    },
+    {
+      "date": "2026-12-10",
+      "id": "hb1",
+      "type": "hebword",
+      "title": "Hebrew word rally",
+      "word": "חלב",
+      "prompt": "Sound out this Hebrew word letter by letter (right to left!), then find out what it means.",
+      "key": "74a464ff2b2303d1",
+      "points": 10
+    },
+    {
+      "date": "2026-12-10",
+      "id": "hs1",
+      "type": "hebsentence",
+      "title": "Hebrew sentence rally",
+      "sentence": "הגמל אוהב חול",
+      "prompt": "Read this Hebrew sentence word by word, letter by letter (right to left!), then work out what it means.",
+      "key": "3fb1dbb58fe645a7",
+      "points": 15
+    },
+    {
+      "date": "2026-12-10",
+      "id": "gr1",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g42",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "edb1a9b32197458c",
+      "points": 5
+    },
+    {
+      "date": "2026-12-10",
+      "id": "gr2",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g52",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "d7f2e9d9a3be5db3",
+      "points": 5
+    },
+    {
+      "date": "2026-12-10",
+      "id": "dc5",
+      "type": "reading",
+      "title": "Read aloud",
+      "text": "On Thursday after school, Franklin and Dad drove the red GT to the zoo to see the elephants. To start with, a baby elephant tried to copy its mum, but it tripped over its own trunk! Amazingly, the mum elephant sucked up a trunk full of water and sprayed it high into the air like a giant hose. Because of this, everyone standing nearby got soaked, including Dad! Franklin laughed all the way back to the car, and they drove home at the speed limit with the windows down.",
+      "points": 10
     }
   ],
   "notes": [
