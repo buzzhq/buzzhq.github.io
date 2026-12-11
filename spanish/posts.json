@@ -1,5 +1,82 @@
 [
   {
+    "id": "2026-12-12",
+    "date": "Sábado, 12 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Australia",
+        "title": "Muchos ataques informáticos en Australia",
+        "paragraphs": [
+          "En los últimos días, unos piratas informáticos atacaron los ordenadores de grandes empresas australianas, como Woolworths, Coles, Bunnings, Australia Post y el banco NAB.",
+          "El primer ministro, Anthony Albanese, dice que el país está preparado para responder. Los expertos de seguridad trabajan con las empresas para proteger a los clientes. Albanese también dice que la inteligencia artificial ayuda a que haya más ataques en el mundo."
+        ],
+        "source": {
+          "name": "SBS News",
+          "url": "https://www.sbs.com.au/news/podcast-episode/pm-warns-over-cyber-hacks-evening-news-bulletin-11-december-2026/zyczjiw5d"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "El primer día de Eisenkot",
+        "paragraphs": [
+          "Gadi Eisenkot es el nuevo primer ministro de Israel. El viernes fue su primer día completo en el trabajo.",
+          "Ese día fue a un acto en memoria de su hijo, que murió en Gaza, y se reunió con Benjamín Netanyahu, que ahora es el jefe de la oposición. Eisenkot dice que quiere abrir «una nueva página» para el país."
+        ],
+        "source": {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/5f374b32b07b/world/israels-eisenkot-vows-boost-military-meets-netanyahu-first-day-power-2026-12-11/"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Llega la lluvia de estrellas Gemínidas",
+        "paragraphs": [
+          "La lluvia de meteoros más fuerte del año, las Gemínidas, tiene su mejor noche del domingo 13 al lunes 14 de diciembre. La mejor hora para mirar es cerca de las 3 de la mañana.",
+          "No necesitas telescopio, solo un cielo oscuro y paciencia. Estos meteoros vienen de un asteroide misterioso, no de un cometa como casi todas las otras lluvias de estrellas."
+        ],
+        "source": {
+          "name": "ScienceDaily (NASA)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Un récord de energía de fusión en China",
+        "paragraphs": [
+          "La empresa china Energy Singularity dice que su reactor de fusión HH70 funcionó sin parar durante 3 horas y 9 minutos. Es un nuevo récord, si los científicos lo confirman.",
+          "La fusión junta átomos pequeños para hacer energía, como pasa en el Sol. Algún día puede dar mucha energía limpia, pero todavía no hay una central de fusión que funcione."
+        ],
+        "source": {
+          "name": "New Scientist",
+          "url": "https://www.newscientist.com/article/2603880-fusion-reactor-in-china-smashes-duration-power-record/"
+        }
+      },
+      {
+        "section": "Parashá de la semana",
+        "title": "Miketz",
+        "paragraphs": [
+          "Esta semana la parashá es Miketz. Lee la historia en Parsha Stories."
+        ],
+        "source": {
+          "name": "Parsha Stories",
+          "url": "https://buzzhq.github.io/parsha-stories/"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Sábado, 12 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Las nubes se van y hace mucho sol y calor. Puede haber niebla temprano por la mañana. Casi seguro no va a llover. El sol es muy fuerte: usa protector solar, sombrero y bebe mucha agua.",
+      "min": 13,
+      "max": 33,
+      "rainChance": 5,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-11",
     "date": "Viernes, 11 de diciembre de 2026",
     "items": [
