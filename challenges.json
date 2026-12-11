@@ -5731,6 +5731,63 @@
       "title": "Read aloud",
       "text": "On Thursday after school, Franklin and Dad drove the red GT to the zoo to see the elephants. To start with, a baby elephant tried to copy its mum, but it tripped over its own trunk! Amazingly, the mum elephant sucked up a trunk full of water and sprayed it high into the air like a giant hose. Because of this, everyone standing nearby got soaked, including Dad! Franklin laughed all the way back to the car, and they drove home at the speed limit with the windows down.",
       "points": 10
+    },
+    {
+      "date": "2026-12-11",
+      "id": "tt1",
+      "type": "timestables",
+      "title": "Times-tables warm-up",
+      "tables": [
+        9
+      ],
+      "n": 8,
+      "prompt": "Quick times-tables warm-up with pictures: tap the answer, then send Buzz your finish code!",
+      "key": "eb8d326a6bae2745",
+      "points": 10
+    },
+    {
+      "date": "2026-12-11",
+      "id": "mg1",
+      "type": "stepgame",
+      "title": "Maths Garage: long multiplication",
+      "mode": "mult",
+      "a": 538,
+      "b": 29,
+      "sum": "538 × 29",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "cde677ef5b88d45c",
+      "points": 10
+    },
+    {
+      "date": "2026-12-11",
+      "id": "mg2",
+      "type": "stepgame",
+      "title": "Maths Garage: long division",
+      "mode": "div",
+      "a": 947,
+      "b": 8,
+      "sum": "947 ÷ 8",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "7e7e1f0f0f61bd5c",
+      "points": 10
+    },
+    {
+      "date": "2026-12-11",
+      "id": "hs1",
+      "type": "hebsentence",
+      "title": "Hebrew sentence rally",
+      "sentence": "הנחש גדול מאוד",
+      "prompt": "Read this Hebrew sentence word by word, letter by letter (right to left!), then work out what it means.",
+      "key": "090e908d20890445",
+      "points": 15
+    },
+    {
+      "date": "2026-12-11",
+      "id": "dc5",
+      "type": "reading",
+      "title": "Read aloud",
+      "text": "On Friday after school, Franklin and Dad drove the red GT to the racetrack to watch the go-karts. Before long, a little yellow kart zoomed past and spun around on the wet corner! Luckily, the driver was fine, and he gave Franklin a big thumbs up. After that, Franklin timed every lap on Dad's phone and cheered for the yellow kart. Finally, the yellow kart crossed the finish line first, and they drove home at the speed limit, waving the chequered flag out the window.",
+      "points": 10
     }
   ],
   "notes": [

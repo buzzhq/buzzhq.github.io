@@ -703,6 +703,14 @@
       "emoji": "🐘",
       "setup": "What do you call an elephant that doesn't matter?",
       "punchline": "An irrelephant!"
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "pm",
+      "topic": "Racing",
+      "emoji": "🍩",
+      "setup": "Why did the race car get a job at the bakery?",
+      "punchline": "It was great at making doughnuts!"
     }
   ]
 }
