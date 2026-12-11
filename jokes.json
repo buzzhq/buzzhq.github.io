@@ -711,6 +711,14 @@
       "emoji": "🍩",
       "setup": "Why did the race car get a job at the bakery?",
       "punchline": "It was great at making doughnuts!"
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "am",
+      "topic": "Racing",
+      "emoji": "🥞",
+      "setup": "What does a race car eat in the morning?",
+      "punchline": "Brake-fast!"
     }
   ]
 }
