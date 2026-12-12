@@ -719,6 +719,14 @@
       "emoji": "🥞",
       "setup": "What does a race car eat in the morning?",
       "punchline": "Brake-fast!"
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "pm",
+      "topic": "Basketball",
+      "emoji": "🐔",
+      "setup": "Why did the chicken get sent off the basketball court?",
+      "punchline": "Too many FOWLS!"
     }
   ]
 }

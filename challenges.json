@@ -5820,6 +5820,95 @@
       "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
       "key": "742542f616ca18fe",
       "points": 5
+    },
+    {
+      "date": "2026-12-12",
+      "id": "tt1",
+      "type": "timestables",
+      "title": "Times-tables warm-up",
+      "tables": [
+        9
+      ],
+      "n": 8,
+      "prompt": "Quick times-tables warm-up with pictures: tap the answer, then send Buzz your finish code!",
+      "key": "5da3a01b97c80514",
+      "points": 10
+    },
+    {
+      "date": "2026-12-12",
+      "id": "mg1",
+      "type": "stepgame",
+      "title": "Maths Garage: long multiplication",
+      "mode": "mult",
+      "a": 674,
+      "b": 25,
+      "sum": "674 × 25",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "f2a04b570100f594",
+      "points": 10
+    },
+    {
+      "date": "2026-12-12",
+      "id": "mg2",
+      "type": "stepgame",
+      "title": "Maths Garage: long division",
+      "mode": "div",
+      "a": 758,
+      "b": 3,
+      "sum": "758 ÷ 3",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "50e36e20c51ab174",
+      "points": 10
+    },
+    {
+      "date": "2026-12-12",
+      "id": "hb1",
+      "type": "hebword",
+      "title": "Hebrew word rally",
+      "word": "מזל",
+      "prompt": "Sound out this Hebrew word letter by letter (right to left!), then find out what it means.",
+      "key": "a4c368bc80057918",
+      "points": 10
+    },
+    {
+      "date": "2026-12-12",
+      "id": "hs1",
+      "type": "hebsentence",
+      "title": "Hebrew sentence rally",
+      "sentence": "השמש חמה מאוד",
+      "prompt": "Read this Hebrew sentence word by word, letter by letter (right to left!), then work out what it means.",
+      "key": "fe5f7c642d357af0",
+      "points": 15
+    },
+    {
+      "date": "2026-12-12",
+      "id": "gr1",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g48",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "fafc454784b86ea8",
+      "points": 5
+    },
+    {
+      "date": "2026-12-12",
+      "id": "gr2",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g36",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "35d4c812fc42f9ea",
+      "points": 5
+    },
+    {
+      "date": "2026-12-12",
+      "id": "dc5",
+      "type": "reading",
+      "title": "Read aloud",
+      "text": "On Saturday afternoon, Franklin and Dad drove the red GT to the outdoor court. The sun was very hot, so they packed two big bottles of icy water. Just then, a gust of wind blew Franklin's lucky cap off his head and right into the hoop! Instead of climbing up the pole, Franklin threw the ball and knocked the cap down on his very first try. \"Mazal!\" laughed Dad, which means luck in Hebrew. Finally, after fifty free throws, they drove home at the speed limit with the air conditioning on full blast.",
+      "points": 10
     }
   ],
   "notes": [
