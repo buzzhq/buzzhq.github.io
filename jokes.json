@@ -727,6 +727,14 @@
       "emoji": "🐔",
       "setup": "Why did the chicken get sent off the basketball court?",
       "punchline": "Too many FOWLS!"
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "am",
+      "topic": "Sports",
+      "emoji": "⛳",
+      "setup": "Why did the golfer wear two pairs of pants?",
+      "punchline": "In case he got a hole in one!"
     }
   ]
 }
