@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-13",
+    "date": "Domingo, 13 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Victoria",
+        "title": "Una gran fiesta por el primer año del Tratado",
+        "paragraphs": [
+          "Hace un año, Victoria firmó el primer Tratado moderno de Australia con sus Primeros Pueblos, los aborígenes. El sábado, miles de personas celebraron el aniversario en una fiesta en Thornbury, en Melbourne.",
+          "La nueva primera ministra de Victoria, Jess Wilson, quiere quitar el Tratado. Pero los organizadores dicen que van a celebrar el aniversario todos los años."
+        ],
+        "source": {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-12/victoria-treaty-anniversary-overshadowed-by-wilson-tear-up/107489196"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Dos manifestaciones en Tel Aviv",
+        "paragraphs": [
+          "El sábado por la noche hubo dos manifestaciones en el centro de Tel Aviv. En la Plaza de los Rehenes, cientos de personas apoyaron al nuevo gobierno de Gadi Eisenkot, con pantallas grandes y tambores.",
+          "Muy cerca, en la calle Kaplan, otras personas protestaron contra el nuevo gobierno. En Israel, la gente puede decir lo que piensa en la calle."
+        ],
+        "source": {
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Propuesta de pausas en la guerra de Ucrania",
+        "paragraphs": [
+          "El presidente de Rusia, Vladímir Putin, habló por teléfono con Donald Trump. Putin propuso dos pausas en la guerra de Ucrania: una para Año Nuevo y otra para la Navidad ortodoxa, en enero. Ucrania dice que apoya estas pausas.",
+          "Trump también dijo que Rusia y Ucrania van a intercambiar 3.404 prisioneros: 1.702 de cada país. Así, muchas personas van a volver a casa."
+        ],
+        "source": {
+          "name": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/world/morning-briefing-dec-12-2026/4156447"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Las gafas inteligentes de Google ya están a la venta",
+        "paragraphs": [
+          "Google ya vende sus gafas inteligentes, hechas con Samsung. Las gafas tienen una cámara y usan Gemini, la inteligencia artificial de Google.",
+          "Pueden traducir conversaciones en más de 70 idiomas y dar direcciones de Google Maps sin usar las manos. Algunas funciones de Gemini son solo para personas mayores de 18 años."
+        ],
+        "source": {
+          "name": "Metarix (Google Blog)",
+          "url": "https://metarix.io/news/2026-12-12"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Domingo, 13 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Por la mañana hay sol y está templado. Por la tarde hace calor y puede haber uno o dos chubascos. ¡Lleva un paraguas pequeño y usa protector solar!",
+      "min": 20,
+      "max": 29,
+      "rainChance": 50,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-12",
     "date": "Sábado, 12 de diciembre de 2026",
     "items": [
