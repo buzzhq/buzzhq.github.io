@@ -735,6 +735,14 @@
       "emoji": "⛳",
       "setup": "Why did the golfer wear two pairs of pants?",
       "punchline": "In case he got a hole in one!"
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "pm",
+      "topic": "Racing",
+      "emoji": "💨",
+      "setup": "Why was the race car so sleepy after the big race?",
+      "punchline": "It was totally EXHAUSTED! (Get it? Exhaust!)"
     }
   ]
 }

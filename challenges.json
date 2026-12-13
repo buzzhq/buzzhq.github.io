@@ -5909,6 +5909,95 @@
       "title": "Read aloud",
       "text": "On Saturday afternoon, Franklin and Dad drove the red GT to the outdoor court. The sun was very hot, so they packed two big bottles of icy water. Just then, a gust of wind blew Franklin's lucky cap off his head and right into the hoop! Instead of climbing up the pole, Franklin threw the ball and knocked the cap down on his very first try. \"Mazal!\" laughed Dad, which means luck in Hebrew. Finally, after fifty free throws, they drove home at the speed limit with the air conditioning on full blast.",
       "points": 10
+    },
+    {
+      "date": "2026-12-13",
+      "id": "tt1",
+      "type": "timestables",
+      "title": "Times-tables warm-up",
+      "tables": [
+        9
+      ],
+      "n": 8,
+      "prompt": "Quick times-tables warm-up with pictures: tap the answer, then send Buzz your finish code!",
+      "key": "f537292c8e17d125",
+      "points": 10
+    },
+    {
+      "date": "2026-12-13",
+      "id": "mg1",
+      "type": "stepgame",
+      "title": "Maths Garage: long multiplication",
+      "mode": "mult",
+      "a": 586,
+      "b": 27,
+      "sum": "586 × 27",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "e203eef40c23d870",
+      "points": 10
+    },
+    {
+      "date": "2026-12-13",
+      "id": "mg2",
+      "type": "stepgame",
+      "title": "Maths Garage: long division",
+      "mode": "div",
+      "a": 863,
+      "b": 7,
+      "sum": "863 ÷ 7",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "b4febc82d5f60b46",
+      "points": 10
+    },
+    {
+      "date": "2026-12-13",
+      "id": "hs1",
+      "type": "hebsentence",
+      "title": "Hebrew sentence rally",
+      "sentence": "יש לי סוס",
+      "prompt": "Read this Hebrew sentence word by word, letter by letter (right to left!), then work out what it means.",
+      "key": "6c954b6b46b2eb53",
+      "points": 15
+    },
+    {
+      "date": "2026-12-13",
+      "id": "gr1",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g50",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "6cdacb5b546e75ca",
+      "points": 5
+    },
+    {
+      "date": "2026-12-13",
+      "id": "gr2",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g41",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "8d926c9f0425c085",
+      "points": 5
+    },
+    {
+      "date": "2026-12-13",
+      "id": "hb1",
+      "type": "hebword",
+      "title": "Hebrew word rally",
+      "word": "דוד",
+      "prompt": "Sound out this Hebrew word letter by letter (right to left!), then find out what it means.",
+      "key": "44baa8dfcfda45da",
+      "points": 10
+    },
+    {
+      "date": "2026-12-13",
+      "id": "dc5",
+      "type": "reading",
+      "title": "Read aloud",
+      "text": "On Sunday afternoon, Franklin, Dad and Franklin's uncle went go-karting at the indoor track. At first, Franklin was stuck in third place behind a slow blue kart. Then, on the long straight, he zoomed past the kart in second place! For a moment he shouted \"I'm winning!\", but his uncle pointed out that he was only in second. Eventually, Franklin overtook Dad too and crossed the finish line first, while his uncle waved the chequered flag.",
+      "points": 10
     }
   ],
   "notes": [
