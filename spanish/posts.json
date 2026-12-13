@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-14",
+    "date": "Lunes, 14 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Australia",
+        "title": "¿Filas para cargar los coches eléctricos este verano?",
+        "paragraphs": [
+          "En Australia hay muchos más coches eléctricos que el verano pasado: unos 200.000 más. Es un aumento de más del 50 por ciento.",
+          "Hay más cargadores rápidos en las carreteras, pero no suficientes para tantos coches. Por eso, los expertos dicen que en los días de vacaciones con mucho tráfico puede haber filas para cargar."
+        ],
+        "source": {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/science/2026-12-14/the-forecast-this-summer-is-ev-charging-queues/107462600"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Israel quiere ser amigo otra vez de otros países",
+        "paragraphs": [
+          "Yair Lapid es el nuevo ministro de Asuntos Exteriores de Israel. Dice que Israel quiere hablar mejor con sus amigos de Europa, aunque no siempre piensen igual.",
+          "También anunció que los diplomáticos israelíes van a volver a España e Irlanda."
+        ],
+        "source": {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/world/israel/israel-seeks-diplomatic-reset-west-eisenkot-continues-gaza-strikes-rcna614297"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Canadá e India firman un acuerdo de comercio",
+        "paragraphs": [
+          "El primer ministro de la India, Narendra Modi, visitó Canadá. Allí, él y el primer ministro canadiense, Mark Carney, anunciaron un gran acuerdo de comercio libre.",
+          "Con este acuerdo, los dos países van a quitar o bajar los impuestos en el 95 por ciento de su comercio. Así es más fácil comprar y vender productos."
+        ],
+        "source": {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Gemini 4 llega a Gemini Notebook",
+        "paragraphs": [
+          "Google empezó a poner su nuevo modelo de IA, Gemini 4, en Gemini Notebook, que antes se llamaba NotebookLM. Es una herramienta para estudiar y organizar documentos.",
+          "Google dice que ahora las respuestas son más rápidas y más correctas, y que es mejor en matemáticas. ¡Y sigue trabajando aunque cierres la pestaña!"
+        ],
+        "source": {
+          "name": "The Independent AI",
+          "url": "https://theindependentai.com/news/2026-12-13"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Lunes, 14 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Hoy está parcialmente nublado y templado. Casi no hay posibilidad de lluvia. ¡Un buen día para jugar afuera!",
+      "min": 17,
+      "max": 25,
+      "rainChance": 19,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-13",
     "date": "Domingo, 13 de diciembre de 2026",
     "items": [
