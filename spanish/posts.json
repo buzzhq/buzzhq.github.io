@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-15",
+    "date": "Martes, 15 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Victoria",
+        "title": "Más policías para evitar incendios este verano",
+        "paragraphs": [
+          "La policía de Victoria empezó una operación especial que se llama Operación Escudo. Más policías y bomberos van a patrullar en tres zonas del oeste del estado: Moorabool, Hepburn y Golden Plains.",
+          "Quieren evitar los incendios que algunas personas provocan a propósito. Este verano va a hacer mucho calor y hay más plantas, por eso hay más riesgo de incendios forestales."
+        ],
+        "source": {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-14/fire-danger-period-crackdown-on-offenders-victoria/107495752"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Trump quiere que Arabia Saudita sea amiga de Israel",
+        "paragraphs": [
+          "El presidente de Estados Unidos, Donald Trump, pidió otra vez a Arabia Saudita que firme los Acuerdos de Abraham y tenga relaciones normales con Israel.",
+          "Trump dice que con el nuevo gobierno de Gadi Eisenkot hay más posibilidades de un acuerdo. Cree que Arabia Saudita va a entrar «pronto»."
+        ],
+        "source": {
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/trump-says-eisenkot-government-boosts-chances-of-saudis-joining-abraham-accords/"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Los líderes del mundo se reúnen en Miami",
+        "paragraphs": [
+          "Empezó la cumbre del G20 en Miami, en Estados Unidos. El G20 es un grupo de países grandes que hablan de economía, energía y tecnología. La reunión dura dos días.",
+          "Donald Trump dijo que quiere acuerdos de paz para Irán y Ucrania. Algunos líderes, como Xi Jinping de China y Vladímir Putin de Rusia, hablaron por video."
+        ],
+        "source": {
+          "name": "DW",
+          "url": "https://www.dw.com/en/trump-opens-g20-summit-urges-peace-deals-in-iran-ukraine/live-80214236"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Una IA intenta resolver grandes problemas de matemáticas",
+        "paragraphs": [
+          "La empresa OpenAI publicó 12 trabajos de matemáticas hechos con ayuda de su inteligencia artificial. Proponen soluciones a problemas muy famosos, como la hipótesis de Riemann extendida, que habla de los números primos.",
+          "Un matemático de Canadá revisó una de las pruebas con programas de ordenador y todo funcionó. Pero los expertos todavía tienen que estudiar bien si las soluciones son correctas."
+        ],
+        "source": {
+          "name": "The Neuron",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Martes, 15 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Hoy está parcialmente nublado y templado, con viento suave del sur. Casi no hay posibilidad de lluvia. El sol es muy fuerte: ¡usa gorra y protector solar!",
+      "min": 14,
+      "max": 23,
+      "rainChance": 5,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-14",
     "date": "Lunes, 14 de diciembre de 2026",
     "items": [
