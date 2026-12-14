@@ -5998,6 +5998,95 @@
       "title": "Read aloud",
       "text": "On Sunday afternoon, Franklin, Dad and Franklin's uncle went go-karting at the indoor track. At first, Franklin was stuck in third place behind a slow blue kart. Then, on the long straight, he zoomed past the kart in second place! For a moment he shouted \"I'm winning!\", but his uncle pointed out that he was only in second. Eventually, Franklin overtook Dad too and crossed the finish line first, while his uncle waved the chequered flag.",
       "points": 10
+    },
+    {
+      "date": "2026-12-14",
+      "id": "tt1",
+      "type": "timestables",
+      "title": "Times-tables warm-up",
+      "tables": [
+        9
+      ],
+      "n": 8,
+      "prompt": "Quick times-tables warm-up with pictures: tap the answer, then send Buzz your finish code!",
+      "key": "6e572122093f83e5",
+      "points": 10
+    },
+    {
+      "date": "2026-12-14",
+      "id": "mg1",
+      "type": "stepgame",
+      "title": "Maths Garage: long multiplication",
+      "mode": "mult",
+      "a": 748,
+      "b": 26,
+      "sum": "748 × 26",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "1d90f4c8453167e7",
+      "points": 10
+    },
+    {
+      "date": "2026-12-14",
+      "id": "mg2",
+      "type": "stepgame",
+      "title": "Maths Garage: long division",
+      "mode": "div",
+      "a": 917,
+      "b": 6,
+      "sum": "917 ÷ 6",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "662690fea3b819d6",
+      "points": 10
+    },
+    {
+      "date": "2026-12-14",
+      "id": "hb1",
+      "type": "hebword",
+      "title": "Hebrew word rally",
+      "word": "מגדל",
+      "prompt": "Sound out this Hebrew word letter by letter (right to left!), then find out what it means.",
+      "key": "6161eec34b246202",
+      "points": 10
+    },
+    {
+      "date": "2026-12-14",
+      "id": "hs1",
+      "type": "hebsentence",
+      "title": "Hebrew sentence rally",
+      "sentence": "זה מגדל גדול",
+      "prompt": "Read this Hebrew sentence word by word, letter by letter (right to left!), then work out what it means.",
+      "key": "888d1432e02c7849",
+      "points": 15
+    },
+    {
+      "date": "2026-12-14",
+      "id": "gr1",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g43",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "2f2b4d6310900e6c",
+      "points": 5
+    },
+    {
+      "date": "2026-12-14",
+      "id": "gr2",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g49",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "9504af82fd01db6b",
+      "points": 5
+    },
+    {
+      "date": "2026-12-14",
+      "id": "dc5",
+      "type": "reading",
+      "title": "Read aloud",
+      "text": "On Monday after school, Franklin and Dad drove the red GT to a monster truck show. First, a giant green truck rolled onto the dirt with tyres taller than Dad! Suddenly, its engine roared so loudly that Franklin covered his ears. The driver zoomed up a ramp and flew right over a row of old cars. Finally, the truck spun around in a huge circle and the whole crowd cheered, before Franklin and Dad drove home at the speed limit.",
+      "points": 10
     }
   ],
   "notes": [

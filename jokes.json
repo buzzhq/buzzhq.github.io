@@ -743,6 +743,14 @@
       "emoji": "💨",
       "setup": "Why was the race car so sleepy after the big race?",
       "punchline": "It was totally EXHAUSTED! (Get it? Exhaust!)"
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "pm",
+      "topic": "Cars",
+      "emoji": "🛻",
+      "setup": "Why was the monster truck so good at school?",
+      "punchline": "It always CRUSHED its tests!"
     }
   ]
 }
