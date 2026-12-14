@@ -1106,6 +1106,70 @@
       "points": -240,
       "text": "Cashed in: Fortnite V-Bucks ($12)",
       "dollars": 12
+    },
+    {
+      "date": "2026-12-14",
+      "emoji": "✖️",
+      "category": "challenge",
+      "points": 10,
+      "text": "Times-tables warm-up tt1 ✅ 9× table"
+    },
+    {
+      "date": "2026-12-14",
+      "emoji": "🏎️",
+      "category": "challenge",
+      "points": 10,
+      "text": "Maths Garage mg1 ✅ 748 × 26"
+    },
+    {
+      "date": "2026-12-14",
+      "emoji": "🏎️",
+      "category": "challenge",
+      "points": 10,
+      "text": "Maths Garage mg2 ✅ 917 ÷ 6"
+    },
+    {
+      "date": "2026-12-14",
+      "emoji": "🔤",
+      "category": "challenge",
+      "points": 10,
+      "text": "Hebrew word hb1 ✅ מגדל (migdal = tower)"
+    },
+    {
+      "date": "2026-12-14",
+      "emoji": "💬",
+      "category": "challenge",
+      "points": 15,
+      "text": "Hebrew sentence hs1 ✅ זה מגדל גדול (ze migdal gadol = This is a big tower)"
+    },
+    {
+      "date": "2026-12-14",
+      "emoji": "🕵️",
+      "category": "challenge",
+      "points": 5,
+      "text": "Sentence Detective gr1 ✅ it = pronoun"
+    },
+    {
+      "date": "2026-12-14",
+      "emoji": "🕵️",
+      "category": "challenge",
+      "points": 5,
+      "text": "Sentence Detective gr2 ✅ on = preposition"
+    },
+    {
+      "date": "2026-12-14",
+      "emoji": "🧠",
+      "category": "challenge",
+      "points": 10,
+      "text": "Read aloud dc5 🎤 Franklin monster truck show"
+    },
+    {
+      "date": "2026-12-14",
+      "emoji": "💸",
+      "category": "cashout",
+      "points": -180,
+      "text": "Cashed in: Roblox Robux ($9)",
+      "dollars": 9
     }
   ],
   "cashout": {
