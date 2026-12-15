@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-16",
+    "date": "Miércoles, 16 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Australia",
+        "title": "Los australianos viajan más, aunque los vuelos son caros",
+        "paragraphs": [
+          "Nuevos datos muestran que en 2026 los australianos viajaron más que en 2025, dentro de Australia y a otros países.",
+          "Los billetes de avión subieron de precio, pero muchas personas igual quieren viajar. Los expertos creen que va a pasar lo mismo a principios de 2027."
+        ],
+        "source": {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-16/how-australians-travelled-domestically-and-internationally/107495650"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Israel y Europa quieren ser amigos otra vez",
+        "paragraphs": [
+          "Kaja Kallas, la jefa de relaciones exteriores de la Unión Europea, visitó Jerusalén. Es la primera visita importante después de la llegada del nuevo gobierno.",
+          "Kallas habló con Yair Lapid, el nuevo ministro de Relaciones Exteriores de Israel. Los dos prometieron mejorar la relación entre Israel y Europa."
+        ],
+        "source": {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/c3x29wgd4rewo"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Descubren un nuevo murciélago con cara de perro",
+        "paragraphs": [
+          "Científicos describieron una nueva especie de murciélago en el Bosque Atlántico, en Brasil y Argentina. Se llama «murciélago cara de perro» por la forma de su cara.",
+          "Antes pensaban que era el mismo murciélago que vive en el Amazonas. Pero estudiaron su cuerpo y sus genes, y vieron que es una especie diferente."
+        ],
+        "source": {
+          "name": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/new-dog-faced-bat-species-adds-to-atlantic-forests-remarkable-biodiversity/"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Skydive: ChatGPT puede usar tu computadora",
+        "paragraphs": [
+          "OpenAI presentó Skydive, una nueva herramienta de ChatGPT para computadoras Mac. Tú hablas o escribes lo que quieres, y la IA lo hace en la pantalla.",
+          "Según OpenAI, es más de diez veces más rápida que antes. Por ahora solo funciona en Mac; la versión para Windows llegará más tarde."
+        ],
+        "source": {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Miércoles, 16 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Hoy está nublado y templado, con poco viento. No va a llover. El sol es muy fuerte: ¡usa gorra y protector solar!",
+      "min": 13,
+      "max": 25,
+      "rainChance": 0,
+      "source": {
+        "name": "Open-Meteo",
+        "url": "https://open-meteo.com/"
+      }
+    }
+  },
+  {
     "id": "2026-12-15",
     "date": "Martes, 15 de diciembre de 2026",
     "items": [
