@@ -6087,6 +6087,96 @@
       "title": "Read aloud",
       "text": "On Monday after school, Franklin and Dad drove the red GT to a monster truck show. First, a giant green truck rolled onto the dirt with tyres taller than Dad! Suddenly, its engine roared so loudly that Franklin covered his ears. The driver zoomed up a ramp and flew right over a row of old cars. Finally, the truck spun around in a huge circle and the whole crowd cheered, before Franklin and Dad drove home at the speed limit.",
       "points": 10
+    },
+    {
+      "date": "2026-12-15",
+      "id": "tt1",
+      "type": "timestables",
+      "title": "Times-tables warm-up",
+      "tables": [
+        8,
+        9
+      ],
+      "n": 8,
+      "prompt": "Quick times-tables warm-up with pictures: tap the answer, then send Buzz your finish code!",
+      "key": "3b20242044826f50",
+      "points": 10
+    },
+    {
+      "date": "2026-12-15",
+      "id": "mg1",
+      "type": "stepgame",
+      "title": "Maths Garage: long multiplication",
+      "mode": "mult",
+      "a": 657,
+      "b": 34,
+      "sum": "657 × 34",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "7fb85d4474a0c57f",
+      "points": 10
+    },
+    {
+      "date": "2026-12-15",
+      "id": "mg2",
+      "type": "stepgame",
+      "title": "Maths Garage: long division",
+      "mode": "div",
+      "a": 829,
+      "b": 6,
+      "sum": "829 ÷ 6",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "1853bdbf384aeb0f",
+      "points": 10
+    },
+    {
+      "date": "2026-12-15",
+      "id": "hb1",
+      "type": "hebword",
+      "title": "Hebrew word rally",
+      "word": "שמש",
+      "prompt": "Sound out this Hebrew word letter by letter (right to left!), then find out what it means.",
+      "key": "2ea1342869159eec",
+      "points": 10
+    },
+    {
+      "date": "2026-12-15",
+      "id": "hs1",
+      "type": "hebsentence",
+      "title": "Hebrew sentence rally",
+      "sentence": "לדב יש דבש",
+      "prompt": "Read this Hebrew sentence word by word, letter by letter (right to left!), then work out what it means.",
+      "key": "fb24b0ed656b900c",
+      "points": 15
+    },
+    {
+      "date": "2026-12-15",
+      "id": "gr1",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g55",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "8d549a630585cc8b",
+      "points": 5
+    },
+    {
+      "date": "2026-12-15",
+      "id": "gr2",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g45",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "1763acac6751e5cc",
+      "points": 5
+    },
+    {
+      "date": "2026-12-15",
+      "id": "dc5",
+      "type": "reading",
+      "title": "Read aloud",
+      "text": "On Tuesday evening, Franklin and Dad drove the red GT to the planetarium. As soon as the lights went dark, the whole ceiling filled with twinkling stars. Then a guide showed them Uranus, a blue planet that rolls around the Sun on its side like a giant ball. Because it looked so funny, Franklin laughed and pretended to roll like a planet. On the way home, Dad drove at the speed limit while Franklin counted stars out the window.",
+      "points": 10
     }
   ],
   "notes": [

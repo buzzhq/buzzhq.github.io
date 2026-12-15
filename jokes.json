@@ -751,6 +751,14 @@
       "emoji": "🛻",
       "setup": "Why was the monster truck so good at school?",
       "punchline": "It always CRUSHED its tests!"
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "pm",
+      "topic": "Space",
+      "emoji": "🚀",
+      "setup": "What did the astronaut say when he bumped into the Moon?",
+      "punchline": "I Apollo-gise!"
     }
   ]
 }
