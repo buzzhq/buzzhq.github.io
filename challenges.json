@@ -6177,6 +6177,96 @@
       "title": "Read aloud",
       "text": "On Tuesday evening, Franklin and Dad drove the red GT to the planetarium. As soon as the lights went dark, the whole ceiling filled with twinkling stars. Then a guide showed them Uranus, a blue planet that rolls around the Sun on its side like a giant ball. Because it looked so funny, Franklin laughed and pretended to roll like a planet. On the way home, Dad drove at the speed limit while Franklin counted stars out the window.",
       "points": 10
+    },
+    {
+      "date": "2026-12-16",
+      "id": "tt1",
+      "type": "timestables",
+      "title": "Times-tables warm-up",
+      "tables": [
+        8,
+        9
+      ],
+      "n": 8,
+      "prompt": "Quick times-tables warm-up with pictures: tap the answer, then send Buzz your finish code!",
+      "key": "515981d3fd7762f3",
+      "points": 10
+    },
+    {
+      "date": "2026-12-16",
+      "id": "mg1",
+      "type": "stepgame",
+      "title": "Maths Garage: long multiplication",
+      "mode": "mult",
+      "a": 473,
+      "b": 28,
+      "sum": "473 × 28",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "291efa8f1d96bc73",
+      "points": 10
+    },
+    {
+      "date": "2026-12-16",
+      "id": "mg2",
+      "type": "stepgame",
+      "title": "Maths Garage: long division",
+      "mode": "div",
+      "a": 794,
+      "b": 5,
+      "sum": "794 ÷ 5",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "2348310a8b2e99d3",
+      "points": 10
+    },
+    {
+      "date": "2026-12-16",
+      "id": "hb1",
+      "type": "hebword",
+      "title": "Hebrew word rally",
+      "word": "אמא",
+      "prompt": "Sound out this Hebrew word letter by letter (right to left!), then find out what it means.",
+      "key": "7f44fa3977ce5a9d",
+      "points": 10
+    },
+    {
+      "date": "2026-12-16",
+      "id": "hs1",
+      "type": "hebsentence",
+      "title": "Hebrew sentence rally",
+      "sentence": "זה גל גדול",
+      "prompt": "Read this Hebrew sentence word by word, letter by letter (right to left!), then work out what it means.",
+      "key": "ac9578a4ba07afe8",
+      "points": 15
+    },
+    {
+      "date": "2026-12-16",
+      "id": "gr1",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g53",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "9a4594547f00226d",
+      "points": 5
+    },
+    {
+      "date": "2026-12-16",
+      "id": "gr2",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g41",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "58dc989631a50b20",
+      "points": 5
+    },
+    {
+      "date": "2026-12-16",
+      "id": "dc5",
+      "type": "reading",
+      "title": "Read aloud",
+      "text": "On Wednesday after school, Franklin, Mum and Dad drove the red GT to the beach. First, Franklin and Dad shot hoops on the little court next to the sand. Suddenly, the ball bounced away and a big wave carried it out to sea! Luckily, a friendly surfer caught it and paddled it back to Franklin. Later, Mum said, \"That was a big wave!\" and they all drove home at the speed limit.",
+      "points": 10
     }
   ],
   "notes": [

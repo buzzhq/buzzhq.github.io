@@ -759,6 +759,14 @@
       "emoji": "🚀",
       "setup": "What did the astronaut say when he bumped into the Moon?",
       "punchline": "I Apollo-gise!"
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "pm",
+      "topic": "Animals",
+      "emoji": "🐦",
+      "setup": "Why do seagulls fly over the sea?",
+      "punchline": "Because if they flew over the bay, they'd be bagels!"
     }
   ]
 }
