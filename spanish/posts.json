@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-17",
+    "date": "Jueves, 17 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Victoria",
+        "title": "Prohibición total de fuego en el norte de Victoria",
+        "paragraphs": [
+          "Hoy, jueves, hay una prohibición total de fuego (Total Fire Ban) en el norte de Victoria: en Mallee, Wimmera y Northern Country.",
+          "Es la primera vez este verano en Northern Country. Hace mucho calor y hay peligro extremo de incendios, así que nadie puede hacer fuego al aire libre."
+        ],
+        "source": {
+          "name": "VicNews",
+          "url": "https://www.victoriannews.com.au/news/total-fire-ban-12/"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "El nuevo gobierno de Israel recibe al embajador de los Emiratos",
+        "paragraphs": [
+          "El primer ministro Gadi Eisenkot y el ministro de Relaciones Exteriores Yair Lapid recibieron en Jerusalén a Mohamed Al Khaja, el embajador de los Emiratos Árabes Unidos.",
+          "El embajador trajo saludos de los líderes de su país para el nuevo gobierno. Hablaron de cómo hacer más fuerte la amistad entre los dos países."
+        ],
+        "source": {
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/eisenkot-lapid-meet-with-uae-envoy-as-government-continues-diplomatic-blitz/"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Una musaraña pequeñita y nueva en Estados Unidos",
+        "paragraphs": [
+          "Una científica descubrió una nueva especie de musaraña en las montañas de Colorado. Es el primer mamífero terrestre nuevo encontrado en Estados Unidos en más de 80 años.",
+          "Es muy pequeña: mide unos 7 centímetros y pesa menos que una moneda. Su nombre viene de la palabra «diminuto» en el idioma del pueblo indígena ute."
+        ],
+        "source": {
+          "name": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/scientists-discover-first-new-u-s-land-mammal-in-eight-decades/"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "WhatsApp tiene que dejar entrar a otros asistentes de IA",
+        "paragraphs": [
+          "En el Reino Unido, una agencia del gobierno ordenó a Meta, la empresa de WhatsApp, permitir otros asistentes de inteligencia artificial en la app.",
+          "Meta había bloqueado a un asistente llamado Instinct. La orden sigue mientras la agencia investiga si Meta rompió las reglas de competencia."
+        ],
+        "source": {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Jueves, 17 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Hoy está soleado y cálido, con algo de viento por la tarde. Casi no hay posibilidad de lluvia. ¡Usa gorra y protector solar!",
+      "min": 15,
+      "max": 25,
+      "rainChance": 10,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-16",
     "date": "Miércoles, 16 de diciembre de 2026",
     "items": [
