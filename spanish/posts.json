@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-18",
+    "date": "Viernes, 18 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Australia",
+        "title": "Woolworths no vuelve a vender por internet hasta 2027",
+        "paragraphs": [
+          "Woolworths, el supermercado más grande de Australia, no va a abrir sus compras por internet ni sus entregas a domicilio este año. Unos hackers atacaron sus computadoras el 4 y el 8 de diciembre.",
+          "Los hackers vieron los datos de unos 14 millones de clientes, como nombres y direcciones, pero no los datos para pagar. En algunas tiendas hay estantes vacíos."
+        ],
+        "source": {
+          "name": "The Independent",
+          "url": "https://www.independent.co.uk/news/woolworths-australian-new-zealand-wellington-anthony-albanese-b3104242.html"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "De los dinosaurios a los búhos: las plumas en las patas",
+        "paragraphs": [
+          "Científicos de la Universidad de Tel Aviv estudiaron más de 10.500 especies de aves y 44 especies extinguidas, como dinosaurios con plumas. Querían saber la historia de las plumas en las patas.",
+          "Hace millones de años, estas plumas ayudaban a algunos dinosaurios a moverse por el aire. Hoy aves como los búhos las tienen para cazar o para caminar sobre la nieve."
+        ],
+        "source": {
+          "name": "Universidad de Tel Aviv",
+          "url": "https://english.tau.ac.il/research/evolution-of-leg-feathers"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Siete renos en una furgoneta en Dinamarca",
+        "paragraphs": [
+          "La policía de Dinamarca encontró siete renos en una furgoneta que iba a Alemania. Los renos viajaban en jaulas pequeñas y el conductor no tenía los papeles necesarios.",
+          "Ahora los renos están en una granja, donde los cuidan. La policía busca al dueño y dijo con humor: «Esperamos que no sea el señor del traje rojo, la barba blanca y el trineo»."
+        ],
+        "source": {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/17/danish-police-seize-reindeer-search-owner"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Las escuelas podrán usar Google sin inteligencia artificial",
+        "paragraphs": [
+          "Google va a dejar a las escuelas usar su buscador sin funciones de inteligencia artificial. Los padres también pueden quitar Gemini de las cuentas de sus hijos en casa.",
+          "Esto es parte de un acuerdo con una agencia del gobierno de Estados Unidos. Google va a pagar mil millones de dólares porque activó su chatbot Gemini para niños menores de 13 años sin pedir permiso a los padres."
+        ],
+        "source": {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Viernes, 18 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Hoy está parcialmente nublado y templado, con viento del sur bastante fuerte. Casi no hay posibilidad de lluvia. El sol está muy fuerte: ¡usa gorra y protector solar!",
+      "min": 14,
+      "max": 21,
+      "rainChance": 5,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-17",
     "date": "Jueves, 17 de diciembre de 2026",
     "items": [
