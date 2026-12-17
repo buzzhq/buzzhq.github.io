@@ -6267,6 +6267,96 @@
       "title": "Read aloud",
       "text": "On Wednesday after school, Franklin, Mum and Dad drove the red GT to the beach. First, Franklin and Dad shot hoops on the little court next to the sand. Suddenly, the ball bounced away and a big wave carried it out to sea! Luckily, a friendly surfer caught it and paddled it back to Franklin. Later, Mum said, \"That was a big wave!\" and they all drove home at the speed limit.",
       "points": 10
+    },
+    {
+      "date": "2026-12-17",
+      "id": "tt1",
+      "type": "timestables",
+      "title": "Times-tables warm-up",
+      "tables": [
+        8,
+        9
+      ],
+      "n": 8,
+      "prompt": "Quick times-tables warm-up with pictures: tap the answer, then send Buzz your finish code!",
+      "key": "daaaccf4b10f4f22",
+      "points": 10
+    },
+    {
+      "date": "2026-12-17",
+      "id": "mg1",
+      "type": "stepgame",
+      "title": "Maths Garage: long multiplication",
+      "mode": "mult",
+      "a": 386,
+      "b": 37,
+      "sum": "386 × 37",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "52155c40d397a64a",
+      "points": 10
+    },
+    {
+      "date": "2026-12-17",
+      "id": "mg2",
+      "type": "stepgame",
+      "title": "Maths Garage: long division",
+      "mode": "div",
+      "a": 875,
+      "b": 4,
+      "sum": "875 ÷ 4",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "62759c83e57e07d0",
+      "points": 10
+    },
+    {
+      "date": "2026-12-17",
+      "id": "hb1",
+      "type": "hebword",
+      "title": "Hebrew word rally",
+      "word": "נחש",
+      "prompt": "Sound out this Hebrew word letter by letter (right to left!), then find out what it means.",
+      "key": "c01a23c003e3ad83",
+      "points": 10
+    },
+    {
+      "date": "2026-12-17",
+      "id": "hs1",
+      "type": "hebsentence",
+      "title": "Hebrew sentence rally",
+      "sentence": "יש נחש בחול",
+      "prompt": "Read this Hebrew sentence word by word, letter by letter (right to left!), then work out what it means.",
+      "key": "9f7bab2e90bcf399",
+      "points": 15
+    },
+    {
+      "date": "2026-12-17",
+      "id": "gr1",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g39",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "aa1764ee42d9d73d",
+      "points": 5
+    },
+    {
+      "date": "2026-12-17",
+      "id": "gr2",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g46",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "a3d6a1a96dc2b10d",
+      "points": 5
+    },
+    {
+      "date": "2026-12-17",
+      "id": "dc5",
+      "type": "reading",
+      "title": "Read aloud",
+      "text": "On Thursday after school, Franklin and Dad drove the red GT to the reptile park. To begin with, they watched a long green snake slide slowly across the warm sand. Meanwhile, a sleepy lizard sat on a rock and didn't move a single scale! The keeper told them that king cobras are the only snakes that build nests for their eggs. In the end, Franklin decided that snakes are pretty cool, and Dad drove home at the speed limit.",
+      "points": 10
     }
   ],
   "notes": [

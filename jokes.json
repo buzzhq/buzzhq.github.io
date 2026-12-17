@@ -767,6 +767,14 @@
       "emoji": "🐦",
       "setup": "Why do seagulls fly over the sea?",
       "punchline": "Because if they flew over the bay, they'd be bagels!"
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "pm",
+      "topic": "Animals",
+      "emoji": "🐍",
+      "setup": "What's a snake's favourite subject at school?",
+      "punchline": "HISS-tory!"
     }
   ]
 }
