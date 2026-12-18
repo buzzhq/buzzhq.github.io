@@ -6357,6 +6357,96 @@
       "title": "Read aloud",
       "text": "On Thursday after school, Franklin and Dad drove the red GT to the reptile park. To begin with, they watched a long green snake slide slowly across the warm sand. Meanwhile, a sleepy lizard sat on a rock and didn't move a single scale! The keeper told them that king cobras are the only snakes that build nests for their eggs. In the end, Franklin decided that snakes are pretty cool, and Dad drove home at the speed limit.",
       "points": 10
+    },
+    {
+      "date": "2026-12-18",
+      "id": "tt1",
+      "type": "timestables",
+      "title": "Times-tables warm-up",
+      "tables": [
+        8,
+        9
+      ],
+      "n": 8,
+      "prompt": "Quick times-tables warm-up with pictures: tap the answer, then send Buzz your finish code!",
+      "key": "c17ffc76e7302914",
+      "points": 10
+    },
+    {
+      "date": "2026-12-18",
+      "id": "mg1",
+      "type": "stepgame",
+      "title": "Maths Garage: long multiplication",
+      "mode": "mult",
+      "a": 549,
+      "b": 36,
+      "sum": "549 × 36",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "e463f52d40b72a40",
+      "points": 10
+    },
+    {
+      "date": "2026-12-18",
+      "id": "mg2",
+      "type": "stepgame",
+      "title": "Maths Garage: long division",
+      "mode": "div",
+      "a": 763,
+      "b": 5,
+      "sum": "763 ÷ 5",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "57b04800730e440c",
+      "points": 10
+    },
+    {
+      "date": "2026-12-18",
+      "id": "hb1",
+      "type": "hebword",
+      "title": "Hebrew word rally",
+      "word": "אבא",
+      "prompt": "Sound out this Hebrew word letter by letter (right to left!), then find out what it means.",
+      "key": "5218bbaab4a2ca72",
+      "points": 10
+    },
+    {
+      "date": "2026-12-18",
+      "id": "hs1",
+      "type": "hebsentence",
+      "title": "Hebrew sentence rally",
+      "sentence": "אבא אוהב שלג",
+      "prompt": "Read this Hebrew sentence word by word, letter by letter (right to left!), then work out what it means.",
+      "key": "c0f4ff038b52ecaf",
+      "points": 15
+    },
+    {
+      "date": "2026-12-18",
+      "id": "gr1",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g47",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "5fbe9c60df866f5d",
+      "points": 5
+    },
+    {
+      "date": "2026-12-18",
+      "id": "gr2",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g56",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "58f47aef8033c0de",
+      "points": 5
+    },
+    {
+      "date": "2026-12-18",
+      "id": "dc5",
+      "type": "reading",
+      "title": "Read aloud",
+      "text": "On Friday afternoon, the final school bell rang and summer holidays began! First, Franklin tossed his school bag into the boot of the red GT and cheered with Dad. Next, they drove to the park and shot hoops until the sun started to dip. Afterwards, they celebrated the end of the year with cold smoothies and talked about their holiday adventures. Finally, Dad drove home at the speed limit while Franklin planned his summer quests.",
+      "points": 10
     }
   ],
   "notes": [

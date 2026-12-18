@@ -775,6 +775,14 @@
       "emoji": "🐍",
       "setup": "What's a snake's favourite subject at school?",
       "punchline": "HISS-tory!"
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "pm",
+      "topic": "Holidays",
+      "emoji": "🐄",
+      "setup": "Where do cows go on their summer holidays?",
+      "punchline": "Moo-York!"
     }
   ]
 }
