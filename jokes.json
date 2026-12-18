@@ -783,6 +783,14 @@
       "emoji": "🐄",
       "setup": "Where do cows go on their summer holidays?",
       "punchline": "Moo-York!"
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "am",
+      "topic": "Food",
+      "emoji": "🍕",
+      "setup": "Why don't you ever tell jokes about pizza?",
+      "punchline": "Because they're too cheesy!"
     }
   ]
 }
