@@ -1,5 +1,82 @@
 [
   {
+    "id": "2026-12-19",
+    "date": "Sábado, 19 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Victoria",
+        "title": "Tutankamón vuelve a Melbourne con proyecciones gigantes",
+        "paragraphs": [
+          "Quince años después de la famosa exposición de 2011 en el Museo de Melbourne, el joven faraón Tutankamón regresa a la ciudad. La nueva exposición, llamada Treasures of Tutankhamun, se puede visitar en el Melbourne Convention and Exhibition Centre.",
+          "El recorrido incluye proyecciones de seis metros de altura, réplicas de tesoros antiguos y una experiencia de realidad virtual. Los visitantes pueden seguir los pasos del arqueólogo Howard Carter, que descubrió la tumba en 1922."
+        ],
+        "source": {
+          "name": "Secret Melbourne",
+          "url": "https://secretmelbourne.com/treasures-of-tutankhamun-exhibition-mcec/"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Descubren el mapa de un antiguo puerto bajo el mar en Israel",
+        "paragraphs": [
+          "Investigadores de la Universidad de Haifa estudiaron Tel Nami, un antiguo pueblo portuario de la Edad del Bronce que hoy está bajo el agua en la bahía de Neve Yam, frente a la costa de Israel.",
+          "En aguas poco profundas encontraron bases de piedra de casas antiguas, tres tumbas y diez anclas de piedra. Estos restos ayudan a entender cómo estaba organizado el puerto hace miles de años."
+        ],
+        "source": {
+          "name": "IsraFan",
+          "url": "https://israfan.com/p/haifa-researchers-map-a-submerged-bronze-age-town-off"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Un brillo de los océanos de la Tierra ayuda a buscar mares en otros planetas",
+        "paragraphs": [
+          "La nave espacial OSIRIS-APEX de la NASA miró hacia la Tierra desde unos 16 millones de kilómetros de distancia, camino al asteroide Apophis, y detectó un brillo de luz solar reflejado en nuestros océanos.",
+          "Este estudio, publicado en la revista Nature, enseña a los astrónomos cómo se ve un planeta con océanos desde muy lejos. En el futuro, esta señal puede ayudar a encontrar agua en planetas fuera de nuestro sistema solar."
+        ],
+        "source": {
+          "name": "Knowridge",
+          "url": "https://knowridge.com/2026/12/a-flash-from-earths-oceans-could-help-astronomers-find-distant-seas/"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Una inteligencia artificial propone 270 nuevas ideas sobre biología",
+        "paragraphs": [
+          "La empresa Anthropic presentó una lista pública con 270 posibles descubrimientos científicos propuestos por su inteligencia artificial, Claude. Durante dos meses, miles de agentes analizaron datos públicos de ADN y proteínas, y después científicos humanos revisaron las mejores ideas.",
+          "Entre las propuestas hay una pista sobre por qué los tiburones tienen un olfato tan bueno. Ahora Anthropic ofrece hasta 100 millones de dólares para que los científicos prueben estas ideas en laboratorios reales."
+        ],
+        "source": {
+          "name": "The Neuron",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+        }
+      },
+      {
+        "section": "Parashá de la semana",
+        "title": "Vayigash",
+        "paragraphs": [
+          "Esta semana la parashá es Vayigash. Lee la historia en Parsha Stories."
+        ],
+        "source": {
+          "name": "Parsha Stories",
+          "url": "https://buzzhq.github.io/parsha-stories/"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Sábado, 19 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Puede haber niebla temprano por la mañana, pero la tarde será mayormente soleada y agradable, con viento del sur. No hay posibilidad de lluvia. El índice UV es extremo: ¡usa gorra y protector solar!",
+      "min": 13,
+      "max": 23,
+      "rainChance": 0,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-18",
     "date": "Viernes, 18 de diciembre de 2026",
     "items": [
