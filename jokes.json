@@ -799,6 +799,14 @@
       "emoji": "🦈",
       "setup": "Where do sharks go on summer holiday?",
       "punchline": "Finland!"
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "am",
+      "topic": "Cars",
+      "emoji": "🏎️",
+      "setup": "Why did the car apply for a job?",
+      "punchline": "Because it wanted to get a better DRIVE!"
     }
   ]
 }
