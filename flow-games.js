@@ -3,10 +3,12 @@
 // (maths-engine.js, hebrew-engine.js, grammar-engine.js, timestables-engine.js) and EXACTLY the same per-device
 // progress keys + finish-code scheme as the standalone pages, so maths.html / hebrew.html / grammar.html and the
 // reply-check tools see the same codes:
-//   stepgame    -> localStorage "buzz-garage-<date>"  {mgN: {done, code, mistakes, step}}   code = sha256(`${key}|${answer}`)
-//   hebword/hebsentence -> "buzz-hebrew-<date>"       {hbN|hsN: {done, code, mistakes, step}}
-//   grammar     -> "buzz-grammar-<date>"              {grN: {done, code, mistakes}}
-//   timestables -> "buzz-tables-<date>"               {ttN: {done, code, mistakes, step}}
+//   stepgame    -> localStorage "buzz-garage-<date>"  {mgN: {done, code, mistakes, step, tier, earned}}
+//   hebword/hebsentence -> "buzz-hebrew-<date>"       {hbN|hsN: {done, code, mistakes, step, tier, earned}}
+//   grammar     -> "buzz-grammar-<date>"              {grN: {done, code, mistakes, step, tier, earned}}
+//   timestables -> "buzz-tables-<date>"               {ttN: {done, code, mistakes, step, tier, earned}}
+//   code = codeFromHex(sha256(`${key}|${answer}|${tier}`)) where tier is clean|trying|clicking (effort.js).
+//   A code already saved without a tier is left as-is (legacy 100%).
 // API: FlowGames.make(c, hostEl, {onDone(code), onChange()}) -> { done(), code(), status(), rightIdx(), wrongIdx(), destroy() }
 (function (root) {
   "use strict";
@@ -32,11 +34,15 @@
   const saved = c => getLS(KEYS[c.type] + c.date)[c.id] || {};
   function saveStep(c, idx, mistakes) { const k = KEYS[c.type] + c.date, st = getLS(k), cur = st[c.id] || {}; if (!cur.done) { st[c.id] = { ...cur, step: idx, mistakes }; setLS(k, st); } }
   async function finishCode(c, answer, mistakes, steps) {
-    const k = KEYS[c.type] + c.date, st = getLS(k);
-    if (st[c.id] && st[c.id].code) return { code: st[c.id].code, fresh: false };
-    const code = (root.MathsEngine || root.HebrewEngine || root.GrammarEngine || root.TablesEngine).codeFromHex(await sha256(`${c.key}|${answer}`));
-    st[c.id] = steps === undefined ? { done: true, code, mistakes } : { done: true, code, mistakes, step: steps }; setLS(k, st);
-    return { code, fresh: true };
+    const k = KEYS[c.type] + c.date, st = getLS(k), E = root.Effort, n = steps || 1;
+    if (st[c.id] && st[c.id].code) {
+      const cur = st[c.id];
+      return { code: cur.code, fresh: false, tier: cur.tier || null, mistakes: cur.mistakes || 0, earned: cur.earned != null ? cur.earned : null };
+    }
+    const tier = E.tierFor(mistakes, n), earned = E.pointsFor(c.points || 0, tier);
+    const code = E.codeFromHex(await sha256(E.payload(c.key, answer, tier)));
+    st[c.id] = { done: true, code, mistakes, tier, earned, step: n }; setLS(k, st);
+    return { code, fresh: true, tier, earned, mistakes };
   }
   const codeBox = (c, code, extra) => `<p>Your finish code:</p><div class="mg-code">${esc(c.id)} ${esc(code)}</div>${extra || ""}`;
   const track = (pct, car) => `<div class="mg-track"><div class="bar"><div class="fill" style="width:${pct}%"></div></div><span class="mg-car" style="left:calc(${pct}% - ${pct / 100 * 1.6}em)">${car}</span><span class="mg-flag">🏁</span></div>`;
@@ -100,11 +106,11 @@
       if (!done) {
         if (!S.order[S.idx]) S.order[S.idx] = shuffle(step.opts.map((_, i) => i));
         const short = cfg.rowOpts && step.opts.every(o => o.label.length <= 7);
-        h += `<div class="mg-ask"><span class="mg-bot">🤖</span><p>${cfg.ask(step)}</p></div><div class="mg-opts${short ? " row" : ""}">` +
-          S.order[S.idx].map(i => { const o = step.opts[i], w = S.wrong.has(i); return `<button type="button" class="mg-opt${cfg.optCls || ""}${w ? " wrong" : ""}" data-i="${i}"${w ? " disabled" : ""}>${esc(o.label)}</button>`; }).join("") + `</div>` +
+        h += `<div class="mg-ask"><span class="mg-bot">🤖</span><p>${cfg.ask(step)}</p></div><div class="mg-opts${short ? " row" : ""}${S.cooling ? " cooling" : ""}">` +
+          S.order[S.idx].map(i => { const o = step.opts[i], w = S.wrong.has(i), lock = w || S.cooling; return `<button type="button" class="mg-opt${cfg.optCls || ""}${w ? " wrong" : ""}" data-i="${i}"${lock ? " disabled" : ""}>${esc(o.label)}</button>`; }).join("") + `</div>` +
           (step.tool ? `<details class="mg-tool"><summary>🧰 Buzz's toolbox: the ${prob.b} times table</summary><p>${step.tool.map(esc).join("<br>")}</p></details>` : "");
       }
-      h += `<div class="mg-fb" aria-live="polite">${S.fb}</div>${done ? `<div class="fl-fin"></div>` : ""}</div>`;
+      h += `<div class="mg-fb" aria-live="polite">${S.fb}${root.Effort.coolHTML(S)}</div>${done ? `<div class="fl-fin"></div>` : ""}</div>`;
       el.innerHTML = h; S.fresh = new Set();
       if (done) finish();
     }
@@ -112,27 +118,29 @@
       const box = el.querySelector(".fl-fin");
       const r = await finishCode(c, prob.answer, S.mistakes, total);
       S.code = r.code; S.finished = true;
-      box.innerHTML = `<div class="mg-finish">${cfg.result(prob)}` + codeBox(c, r.code, `<p class="rule">+${c.points} pts when Buzz checks your codes!</p>`) +
+      box.innerHTML = `<div class="mg-finish">${cfg.result(prob)}` + codeBox(c, r.code, root.Effort.tierResultHTML(r.tier, r.mistakes, r.earned, c.points)) +
         `<p><button type="button" class="fl-replay">🔁 Play it again</button></p></div>`;
       if (r.fresh) { confetti(box, 28); hooks.onDone && hooks.onDone(r.code); }
     }
     el.addEventListener("click", e => {
-      if (e.target.closest(".fl-replay")) { S.idx = 0; S.order = {}; S.wrong = new Set(); S.fb = ""; replayTo(0); render(); return; }
-      const b = e.target.closest(".mg-opt"); if (!b || S.idx >= total) return;
+      if (e.target.closest(".fl-replay")) { root.Effort.stopCooldown(S); S.idx = 0; S.order = {}; S.wrong = new Set(); S.fb = ""; replayTo(0); render(); return; }
+      const b = e.target.closest(".mg-opt"); if (!b || S.idx >= total || S.cooling || b.disabled) return;
       const step = prob.steps[S.idx], i = Number(b.dataset.i), o = step.opts[i];
       if (o.ok) {
         confetti(b, 10); apply(step, S.fresh);
         S.fb = `<span class="yes pop">${rand(CHEERS)}</span> ${esc(step.say)}`; S.idx++; S.wrong = new Set();
         saveStep(c, S.idx, S.mistakes); render(); hooks.onChange && hooks.onChange();
       } else {
+        if (!root.Effort.beginCooldown(S)) return;
         S.mistakes++; S.wrong.add(i); S.fb = `<span class="no">🤔 Not quite.</span> ${esc(cfg.hint(o))}`;
-        saveStep(c, S.idx, S.mistakes); render(); shake(el.querySelector(".mg-play"));
+        saveStep(c, S.idx, S.mistakes); render(); shake(el.querySelector(".mg-play")); root.Effort.watchCooldown(S, el);
       }
     });
     render();
     const cur = () => prob.steps[S.idx];
     return { done: () => S.finished, code: () => S.code, status: () => S.finished ? "done" : (S.idx ? `Step ${S.idx + 1} of ${total}` : ""),
-      rightIdx: () => cur() ? cur().opts.findIndex(o => o.ok) : -1, wrongIdx: () => cur() ? cur().opts.findIndex((o, i) => !o.ok && !S.wrong.has(i)) : -1 };
+      rightIdx: () => cur() ? cur().opts.findIndex(o => o.ok) : -1, wrongIdx: () => S.cooling || !cur() ? -1 : cur().opts.findIndex((o, i) => !o.ok && !S.wrong.has(i)),
+      destroy: () => root.Effort.stopCooldown(S) };
   }
   function maths(c, host, hooks) {
     const E = root.MathsEngine, fmt = E.fmt;
@@ -175,30 +183,35 @@
   // ---------------- 🕵️ Sentence Detective (same as grammar.html) ----------------
   function grammar(c, host, hooks) {
     const G = root.GrammarEngine, q = G.buildQuestion(c.qid, Math.random, c.level || 1), s0 = saved(c);
-    const S = { done: !!s0.done, finished: !!s0.done, wrong: new Set(), fb: "", mistakes: 0, code: s0.code || null };
+    const S = { done: !!s0.done, finished: !!s0.done, wrong: new Set(), fb: "", mistakes: s0.mistakes || 0, code: s0.code || null };
     const el = document.createElement("div"); host.innerHTML = ""; host.appendChild(el);
     function render() {
       let h = `<div class="mg-play fl-play${S.done ? " mg-done" : ""}"><div class="gd-sent">${esc(q.before)}<span class="gd-hl">${esc(q.target)}</span>${esc(q.after)}</div>` +
         `<div class="mg-ask"><span class="mg-bot">🤖</span><p>${esc(q.ask)}</p></div>`;
-      if (!S.done) h += `<div class="mg-opts">` + q.opts.map((o, i) => `<button type="button" class="mg-opt hw-opt${S.wrong.has(i) ? " wrong" : ""}" data-i="${i}"${S.wrong.has(i) ? " disabled" : ""}>${esc(o.label)}</button>`).join("") + `</div>`;
-      h += `<div class="mg-fb" aria-live="polite">${S.fb}</div><div class="fl-fin"></div></div>`;
+      if (!S.done) h += `<div class="mg-opts${S.cooling ? " cooling" : ""}">` + q.opts.map((o, i) => { const w = S.wrong.has(i), lock = w || S.cooling; return `<button type="button" class="mg-opt hw-opt${w ? " wrong" : ""}" data-i="${i}"${lock ? " disabled" : ""}>${esc(o.label)}</button>`; }).join("") + `</div>`;
+      h += `<div class="mg-fb" aria-live="polite">${S.fb}${root.Effort.coolHTML(S)}</div><div class="fl-fin"></div></div>`;
       el.innerHTML = h; if (S.done) finish();
     }
     async function finish() {
-      const box = el.querySelector(".fl-fin"), r = await finishCode(c, q.answer, S.mistakes);
+      const box = el.querySelector(".fl-fin"), r = await finishCode(c, q.answer, S.mistakes, 1);
       S.code = r.code; S.finished = true;
       box.innerHTML = `<div class="mg-finish"><div class="mg-result">"${esc(q.target)}" = <b>${esc(q.a)}</b> ${G.DEF[q.a].e}</div><p class="hw-fact">🔍 ${esc(q.why)}</p>` +
-        `<div class="gd-def">${G.DEF[q.a].e} ${esc(G.DEF[q.a].short).replace(q.a.toUpperCase(), `<b>${q.a.toUpperCase()}</b>`)}<br><i>e.g. "${esc(G.DEF[q.a].ex)}"</i></div>` + codeBox(c, r.code) + `</div>`;
+        `<div class="gd-def">${G.DEF[q.a].e} ${esc(G.DEF[q.a].short).replace(q.a.toUpperCase(), `<b>${q.a.toUpperCase()}</b>`)}<br><i>e.g. "${esc(G.DEF[q.a].ex)}"</i></div>` + codeBox(c, r.code, root.Effort.tierResultHTML(r.tier, r.mistakes, r.earned, c.points)) + `</div>`;
       if (r.fresh) { confetti(box, 24, ["🎉", "⭐", "✨", "🔍", "💥", "🕵️", "🏆", "🚀"]); hooks.onDone && hooks.onDone(r.code); }
     }
     el.addEventListener("click", e => {
-      const b = e.target.closest(".mg-opt"); if (!b || S.done) return;
+      const b = e.target.closest(".mg-opt"); if (!b || S.done || S.cooling || b.disabled) return;
       const i = Number(b.dataset.i), o = q.opts[i];
       if (o.ok) { confetti(b, 10); S.done = true; S.fb = `<span class="yes pop">${rand(["✅ Case cracked!", "✅ Nailed it!", "✅ Sharp eyes!", "✅ Boom!", "✅ Super sleuth!"])}</span>`; render(); }
-      else { S.mistakes++; S.wrong.add(i); S.fb = `<span class="no">🤔 Not quite.</span> ${esc(o.hint.replace(/^Not quite! /, ""))}`; render(); shake(el.querySelector(".mg-play")); }
+      else {
+        if (!root.Effort.beginCooldown(S)) return;
+        S.mistakes++; S.wrong.add(i); S.fb = `<span class="no">🤔 Not quite.</span> ${esc(o.hint.replace(/^Not quite! /, ""))}`;
+        render(); shake(el.querySelector(".mg-play")); root.Effort.watchCooldown(S, el);
+      }
     });
     render();
-    return { done: () => S.finished, code: () => S.code, status: () => S.finished ? "done" : "", rightIdx: () => S.done ? -1 : q.opts.findIndex(o => o.ok), wrongIdx: () => S.done ? -1 : q.opts.findIndex((o, i) => !o.ok && !S.wrong.has(i)) };
+    return { done: () => S.finished, code: () => S.code, status: () => S.finished ? "done" : "", rightIdx: () => S.done ? -1 : q.opts.findIndex(o => o.ok),
+      wrongIdx: () => S.done || S.cooling ? -1 : q.opts.findIndex((o, i) => !o.ok && !S.wrong.has(i)), destroy: () => root.Effort.stopCooldown(S) };
   }
   // ---------------- ✖️ Times-tables warm-up (new) ----------------
   // visual: ARRAY (a rows of b) or GROUPS (a groups of b); a wrong tap animates skip-counting by rows/groups ("4, 8, 12")
@@ -230,9 +243,9 @@
           `<div class="tt-toggle" role="group" aria-label="Picture"><button type="button" data-view="groups" class="${view === "groups" ? "on" : ""}">🧺 Groups</button><button type="button" data-view="array" class="${view === "array" ? "on" : ""}">🔲 Array</button></div>` +
           `<p class="tt-say">${view === "groups" ? `${q.a} groups of ${q.b} ${esc(q.b === 1 ? q.one : q.many)}` : `${q.a} rows of ${q.b} ${esc(q.b === 1 ? q.one : q.many)}`}</p>` +
           ttVisual(q, view, S.lit) +
-          `<div class="mg-opts row">` + q.opts.map((o, i) => `<button type="button" class="mg-opt tt-opt${S.wrong.has(i) ? " wrong" : ""}" data-i="${i}"${S.wrong.has(i) ? " disabled" : ""}>${esc(o.label)}</button>`).join("") + `</div>`;
+          `<div class="mg-opts row${S.cooling ? " cooling" : ""}">` + q.opts.map((o, i) => { const w = S.wrong.has(i), lock = w || S.cooling; return `<button type="button" class="mg-opt tt-opt${w ? " wrong" : ""}" data-i="${i}"${lock ? " disabled" : ""}>${esc(o.label)}</button>`; }).join("") + `</div>`;
       }
-      h += `<div class="mg-fb" aria-live="polite">${S.fb}</div>${done ? `<div class="fl-fin"></div>` : ""}</div>`;
+      h += `<div class="mg-fb" aria-live="polite">${S.fb}${root.Effort.coolHTML(S)}</div>${done ? `<div class="fl-fin"></div>` : ""}</div>`;
       el.innerHTML = h;
       if (done) finish();
     }
@@ -264,15 +277,15 @@
       }
       const r = await finishCode(c, round.answer, S.mistakes, total);
       S.code = r.code; S.finished = true;
-      box.innerHTML = h + recap() + codeBox(c, r.code, `<p class="rule">+${c.points} pts when Buzz checks your codes!</p>`) + `<p><button type="button" class="fl-replay">🔁 Play it again</button></p></div>`;
+      box.innerHTML = h + recap() + codeBox(c, r.code, root.Effort.tierResultHTML(r.tier, r.mistakes, r.earned, c.points)) + `<p><button type="button" class="fl-replay">🔁 Play it again</button></p></div>`;
       if (r.fresh) { confetti(box, 28, ["🎉", "⭐", "✖️", "✨", "🏁", "💥", "🔥", "🏆"]); hooks.onDone && hooks.onDone(r.code); }
     }
     el.addEventListener("click", e => {
       if (e.target.closest(".tt-again")) { hooks.again && hooks.again(); return; }
-      if (e.target.closest(".fl-replay")) { S.idx = 0; S.wrong = new Set(); S.fb = ""; S.lit = 0; S.replay = true; render(); return; }
+      if (e.target.closest(".fl-replay")) { root.Effort.stopCooldown(S); S.idx = 0; S.wrong = new Set(); S.fb = ""; S.lit = 0; S.replay = true; render(); return; }
       const v = e.target.closest("[data-view]");
       if (v) { S.view = v.dataset.view; setLS("buzz-tables-view", { v: S.view }); const lit = S.lit; render(); if (lit) { S.lit = 0; countBy(); } return; }
-      const b = e.target.closest(".mg-opt"); if (!b || S.idx >= total) return;
+      const b = e.target.closest(".mg-opt"); if (!b || S.idx >= total || S.cooling || b.disabled) return;
       const q = round.questions[S.idx], i = Number(b.dataset.i), o = q.opts[i];
       if (o.ok) {
         confetti(b, 10, ["⭐", "✨", "✖️", "🎉"]);
@@ -280,16 +293,18 @@
         if (!practice && !S.replay) saveStep(c, S.idx, S.mistakes);
         render(); hooks.onChange && hooks.onChange();
       } else {
+        if (!root.Effort.beginCooldown(S)) return;
         S.mistakes++; S.wrong.add(i);
         if (!practice && !S.replay) saveStep(c, S.idx, S.mistakes);
         S.fb = `<span class="no">🤔 Not quite.</span> ${esc(o.hint)}<br>👀 Watch Buzz count by ${q.b}s: <b class="tt-countline"></b>`;
-        render(); shake(el.querySelector(".mg-play")); countBy();
+        render(); shake(el.querySelector(".mg-play")); countBy(); root.Effort.watchCooldown(S, el);
       }
     });
     render();
     const cur = () => round.questions[S.idx];
     return { done: () => S.finished, code: () => S.code, round, status: () => S.finished ? "done" : (S.idx ? `Question ${S.idx + 1} of ${total}` : ""),
-      rightIdx: () => cur() ? cur().opts.findIndex(o => o.ok) : -1, wrongIdx: () => cur() ? cur().opts.findIndex((o, i) => !o.ok && !S.wrong.has(i)) : -1 };
+      rightIdx: () => cur() ? cur().opts.findIndex(o => o.ok) : -1, wrongIdx: () => S.cooling || !cur() ? -1 : cur().opts.findIndex((o, i) => !o.ok && !S.wrong.has(i)),
+      destroy: () => { root.Effort.stopCooldown(S); if (S.timer) { clearInterval(S.timer); S.timer = null; } } };
   }
 
   const MAKERS = { stepgame: maths, hebword: hebrew, hebsentence: hebrew, grammar, timestables: tables };

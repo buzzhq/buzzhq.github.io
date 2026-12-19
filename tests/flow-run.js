@@ -27,6 +27,7 @@ console.log("expected", JSON.stringify(want));
   const afterDone = async (id, nextId) => {
     await wait(400); let s = await st();
     check(s.open === id && s.chips[id].includes(want[id]), `${id}: finish screen shows code ${want[id]} and stays open briefly`);
+    check(await pg.evaluate(id => /Clean Solve \+120%/.test((document.getElementById("body-" + id) || {}).innerText || ""), id), `${id} finish screen shows the clean-solve tier`);
     await wait(3000); s = await st();
     check(s.open === nextId, `${id} collapsed, auto-opened ${nextId} (open=${s.open})`);
     check(s.bodies.length === (nextId ? 1 : 0), `only one step open (${s.bodies.join(",")})`);
@@ -41,6 +42,7 @@ console.log("expected", JSON.stringify(want));
   check(!s.ids.some(i => /^dc/.test(i)), "no reading step in the flow");
   check(s.open === "tt1" && s.bodies.length === 1, "starts with tt1 open, everything else collapsed");
   check(/0 of 7/.test(s.count), "progress: " + s.count);
+  check(await pg.evaluate(() => { const t = (document.getElementById("effort-rules") || {}).textContent || ""; return /120%/.test(t) && /75%/.test(t) && /25%/.test(t) && /2 seconds/.test(t); }), "Today's run explains 120% / 75% / 25% and the 2s pause");
   await noOverflow("flow start");
   // --- tt1: one wrong tap (count-by-rows hint), toggle views, then the rest right
   check(await pg.evaluate(() => !!document.querySelector("#body-tt1 .tt-sum") && !!document.querySelector("#body-tt1 .tt-vis")), "tt question has the sum + picture");
@@ -50,7 +52,25 @@ console.log("expected", JSON.stringify(want));
   await pg.evaluate(() => document.querySelector('#body-tt1 [data-view="groups"]').click()); await wait(200);
   check(await pg.evaluate(() => document.querySelectorAll("#body-tt1 .tt-group").length > 0), "groups view draws boxes");
   await pg.evaluate(() => document.querySelector('#body-tt1 [data-view="array"]').click()); await wait(200);
-  await tap("wrong"); await wait(2600);
+  await tap("wrong"); await wait(150);
+  const cool = await pg.evaluate(date => {
+    const note = document.querySelector("#body-tt1 .cool-note");
+    const opts = [...document.querySelectorAll("#body-tt1 .mg-opt")];
+    const saved = JSON.parse(localStorage.getItem("buzz-tables-" + date) || "{}");
+    return { note: note ? note.textContent : "", disabled: opts.length > 0 && opts.every(b => b.disabled), mistakes: (saved.tt1 || {}).mistakes };
+  }, DATE);
+  check(/Hold on, think it through\.\.\. [12]s/.test(cool.note), "cooldown note: " + cool.note);
+  check(cool.disabled, "wrong tap disables every option");
+  check(cool.mistakes === 1, "one mistake counted (" + cool.mistakes + ")");
+  check(!(await tap("wrong")), "another tap during the cooldown does nothing");
+  check(await pg.evaluate(date => (JSON.parse(localStorage.getItem("buzz-tables-" + date) || "{}").tt1 || {}).mistakes, DATE) === 1, "mistake not double-counted during cooldown");
+  await wait(2100);
+  const unlocked = await pg.evaluate(() => {
+    const opts = [...document.querySelectorAll("#body-tt1 .mg-opt")];
+    const wrong = opts.filter(b => b.classList.contains("wrong"));
+    return { note: !!document.querySelector("#body-tt1 .cool-note"), open: opts.filter(b => !b.disabled).length, wrongStay: wrong.length > 0 && wrong.every(b => b.disabled) };
+  });
+  check(!unlocked.note && unlocked.open >= 1 && unlocked.wrongStay, "after 2s the other options unlock and the miss stays counted");
   const hint = await pg.evaluate(() => ({ lit: document.querySelectorAll("#body-tt1 .lit").length, line: (document.querySelector("#body-tt1 .tt-countline") || {}).textContent || "", fb: (document.querySelector("#body-tt1 .mg-fb, #body-tt1 .mg-hint") || {}).textContent || "" }));
   console.log("wrong-tap hint", JSON.stringify(hint));
   check(hint.lit > 0 && /\d/.test(hint.line), "wrong tap counts the picture by rows");
@@ -92,6 +112,14 @@ console.log("expected", JSON.stringify(want));
   check(lines.join(",") === s.ids.map(i => `${i} ${want[i]}`).join(","), "message has every code in flow order, matching the helpers: " + lines.join(", "));
   check(decodeURIComponent(send.href.split("text=")[1]) === send.msg && send.href.startsWith("https://wa.me/"), "one wa.me button carrying that message");
   check(/Send all codes to Buzz/.test(send.label) && await pg.evaluate(() => document.querySelectorAll("#send, .sendbtn").length) === 1, "single 'Send all codes to Buzz' button: " + send.label);
+  const board = await pg.evaluate(() => {
+    const b = document.getElementById("runboard"), btn = document.getElementById("send");
+    if (!b || !btn) return null;
+    const m = b.innerText.match(/Today's Run total:\s*(\d+)\s*\/\s*(\d+)/);
+    return { text: b.innerText, rows: b.querySelectorAll(".rb-row").length, before: !!(b.compareDocumentPosition(btn) & Node.DOCUMENT_POSITION_FOLLOWING), earned: m ? +m[1] : -1, max: m ? +m[2] : -1 };
+  });
+  check(!!board && /Run Scoreboard/.test(board.text) && /Clean Solve \+120%/.test(board.text) && /Today's Run total/.test(board.text), "Run Scoreboard shows tiers and the total");
+  check(!!board && board.before && board.rows === 7 && board.earned === board.max && board.earned > 0, `scoreboard lists all 7 above the send button, clean total ${board && board.earned}/${board && board.max}`);
   check(send.inView, "send box scrolled into view at the end");
   await pg.evaluate(() => document.getElementById("sendbox").scrollIntoView({ block: "start" })); await pg.screenshot({ path: OUT + "phone-flow-send.png" });
   check(await pg.evaluate(() => document.querySelectorAll("#past details, #past .day").length > 0), "past days still render");

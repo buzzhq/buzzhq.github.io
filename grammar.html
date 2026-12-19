@@ -30,12 +30,13 @@
   <div class="card howto">
     <h2>🔧 How it works</h2>
     <p>🔦 Read the sentence. One word (or a few words) is <span class="gd-hl">highlighted</span>.</p>
-    <p>👆 Tap what job it's doing in the sentence. Wrong tap? Buzz gives you a clue and you try again (no points lost).</p>
-    <p>🏁 Solve today's cases to get your <b>finish codes</b>, then tap <b>Send to Buzz</b> = <b>+5 pts</b> each.</p>
+    <p>👆 Tap what job it's doing in the sentence. Wrong tap? Buzz gives you a clue, and the buttons wait 2 seconds so you can think.</p>
+    <p>🏁 Solve today's cases to get your <b>finish codes</b>, then tap <b>Send to Buzz</b>. First try (clean solve) pays <b>120%</b>. One miss pays 75%. Two or more guesses pay 25%.</p>
   </div>
 
   <p class="sign">Case closed, detective! — Buzz 🤖</p>
 </div>
+<script src="effort.js"></script>
 <script src="grammar-engine.js"></script>
 <script>
 const G = window.GrammarEngine;
@@ -64,14 +65,14 @@ const defHTML = (k) => `<div class="gd-def">${G.DEF[k].e} ${esc(G.DEF[k].short).
 
 // ---------- one question ----------
 let P = null; // { q, ctx, wrong:Set, fb, done, mistakes }
-function play(q, ctx, scroll) { P = { q, ctx, wrong: new Set(), fb: "", done: false, mistakes: 0 }; render(); if (scroll) $("play").scrollIntoView({behavior: "smooth", block: "start"}); }
+function play(q, ctx, scroll) { Effort.stopCooldown(P); P = { q, ctx, wrong: new Set(), fb: "", done: false, mistakes: 0 }; render(); if (scroll) $("play").scrollIntoView({behavior: "smooth", block: "start"}); }
 function render() {
   const q = P.q, daily = P.ctx.type === "daily";
-  let h = `<div class="card mg-play${P.done ? " mg-done" : ""}"><h2>${daily ? `🕵️ ${esc(P.ctx.label)}<span class="ptag">+${P.ctx.c.points}</span>` : `🛠️ Practice <small>(${esc(LEVELS[PLEVEL].split(":")[0])})</small>`}</h2>` +
+  let h = `<div class="card mg-play${P.done ? " mg-done" : ""}"><h2>${daily ? `🕵️ ${esc(P.ctx.label)}<span class="ptag">up to +${Effort.pointsFor(P.ctx.c.points, "clean")}</span>` : `🛠️ Practice <small>(${esc(LEVELS[PLEVEL].split(":")[0])})</small>`}</h2>` +
     `<div class="gd-sent">${esc(q.before)}<span class="gd-hl">${esc(q.target)}</span>${esc(q.after)}</div>` +
     `<div class="mg-ask"><span class="mg-bot">🤖</span><p>${esc(q.ask)}</p></div>`;
-  if (!P.done) h += `<div class="mg-opts">` + q.opts.map((o, i) => `<button type="button" class="mg-opt hw-opt${P.wrong.has(i) ? " wrong" : ""}" data-i="${i}"${P.wrong.has(i) ? " disabled" : ""}>${esc(o.label)}</button>`).join("") + `</div>`;
-  h += `<div class="mg-fb" aria-live="polite">${P.fb}</div><div id="gdfin"></div></div>`;
+  if (!P.done) h += `<div class="mg-opts${P.cooling ? " cooling" : ""}">` + q.opts.map((o, i) => { const w = P.wrong.has(i), lock = w || P.cooling; return `<button type="button" class="mg-opt hw-opt${w ? " wrong" : ""}" data-i="${i}"${lock ? " disabled" : ""}>${esc(o.label)}</button>`; }).join("") + `</div>`;
+  h += `<div class="mg-fb" aria-live="polite">${P.fb}${Effort.coolHTML(P)}</div><div id="gdfin"></div></div>`;
   $("play").innerHTML = h;
   if (P.done) finish();
 }
@@ -80,9 +81,13 @@ async function finish() {
   let h = `<div class="mg-finish"><div class="mg-result">"${esc(q.target)}" = <b>${esc(q.a)}</b> ${G.DEF[q.a].e}</div><p class="hw-fact">🔍 ${esc(q.why)}</p>${defHTML(q.a)}`;
   if (P.ctx.type === "daily") {
     const c = P.ctx.c, key = "buzz-grammar-" + c.date, st = getLS(key);
-    let code = st[c.id] && st[c.id].code;
-    if (!code) { code = G.codeFromHex(await sha256(`${c.key}|${q.answer}`)); st[c.id] = { done: true, code, mistakes: P.mistakes }; setLS(key, st); }
-    h += `<p>Your finish code:</p><div class="mg-code">${esc(c.id)} ${esc(code)}</div>`;
+    let rec = st[c.id] && st[c.id].code ? st[c.id] : null;
+    if (!rec) {
+      const tier = Effort.tierFor(P.mistakes, 1), earned = Effort.pointsFor(c.points, tier);
+      rec = { done: true, code: G.codeFromHex(await sha256(Effort.payload(c.key, q.answer, tier))), mistakes: P.mistakes, step: 1, tier, earned };
+      st[c.id] = rec; setLS(key, st);
+    }
+    h += `<p>Your finish code:</p><div class="mg-code">${esc(c.id)} ${esc(rec.code)}</div>` + Effort.tierResultHTML(rec.tier, rec.mistakes, rec.earned, c.points);
     const next = DAILY.find(x => !(st[x.id] && st[x.id].done));
     h += next ? `<p style="margin-top:14px"><button type="button" class="checkbtn" data-case="${esc(next.id)}">Next case ▶</button></p>` : `<p class="rule">🎉 All of today's cases solved! Send your codes to Buzz 👇</p>`;
   } else {
@@ -96,12 +101,15 @@ async function finish() {
 document.addEventListener("click", e => {
   const b = e.target.closest(".mg-opt");
   if (b && P && !P.done) {
+    if (P.cooling || b.disabled) return;
     const o = P.q.opts[Number(b.dataset.i)];
     if (o.ok) { confetti(b, 10); P.done = true; P.fb = `<span class="yes pop">${CHEERS[Math.floor(Math.random() * CHEERS.length)]}</span>`; render(); }
     else {
+      if (!Effort.beginCooldown(P)) return;
       P.mistakes++; P.wrong.add(Number(b.dataset.i));
       P.fb = `<span class="no">🤔 Not quite.</span> ${esc(o.hint.replace(/^Not quite! /, ""))}`;
       render(); const card = document.querySelector(".mg-play"); card.classList.remove("shake"); void card.offsetWidth; card.classList.add("shake");
+      Effort.watchCooldown(P, $("play"));
     }
     return;
   }
@@ -112,7 +120,7 @@ document.addEventListener("click", e => {
 });
 function setTab(t) {
   document.querySelectorAll(".mg-tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === t));
-  $("daily").hidden = t !== "daily"; $("practice").hidden = t !== "practice"; $("play").innerHTML = ""; P = null;
+  $("daily").hidden = t !== "daily"; $("practice").hidden = t !== "practice"; $("play").innerHTML = ""; Effort.stopCooldown(P); P = null;
   if (t === "practice") { renderPractice(); randomPractice(false); } else { renderDaily(); autoOpen(); }
 }
 // ---------- daily cases (challenges.json type "grammar") ----------
@@ -131,7 +139,7 @@ function renderDaily() {
   const m = DAILY.filter(c => st[c.id] && st[c.id].done).map(c => `${c.id} ${st[c.id].code}`).join(", ");
   const done = DAILY.filter(c => st[c.id] && st[c.id].done).length;
   const head = PEEK ? `👀 Sneak peek: these cases go live on ${fmtD(DDATE)}` : (DDATE === today ? `🆕 ${fmtD(today)}` : `Latest cases: ${fmtD(DDATE)}`);
-  el.innerHTML = `<div class="card"><h2>🕵️ Today's cases <small>(+${DAILY.reduce((s, c) => s + (c.points || 0), 0)} pts)</small></h2><p class="rule">${head}</p>${rows}</div>` +
+  el.innerHTML = `<div class="card"><h2>🕵️ Today's cases <small>(up to +${DAILY.reduce((s, c) => s + Effort.pointsFor(c.points || 0, "clean"), 0)} pts)</small></h2><p class="rule">${head}</p>${rows}</div>` +
     `<div class="card sendcard"><h2>🤖 Send your codes to Buzz</h2><p class="rule">${done} of ${DAILY.length} cases solved</p>` +
     (m ? `<p class="preview"><code>${esc(m)}</code></p><a class="sendbtn" href="https://wa.me/?text=${encodeURIComponent(m)}" target="_blank" rel="noopener">Send to Buzz 🤖</a><p class="pick">👉 Pick <b>Chuchu HQ</b> and hit send!</p>` : `<p>Solve a case to get your code! 🔍</p>`) +
     `<p class="rule">🧠 The rest of today's challenges are on the <a href="challenges.html" class="mg-link">Challenges page</a> (its Send button includes these codes too).</p></div>`;

@@ -9,8 +9,10 @@
   tools/grammar.py list
 
 --level = the highest level used for the WRONG options shown (start at 1; questions themselves may be <= level).
-code = TAG + 2 digits from sha256(f"{key}|{answer}") (answer e.g. "adverb"); secret + expected codes only in
-/workspace/alon/challenge-answers.json ("grammar" + answers[date][grN]). Never commit that file.
+code = TAG + 2 digits. A clean / trying / clicking solve hashes f"{key}|{answer}|{tier}"
+(120% / 75% / 25%, half-up). Legacy codes hash f"{key}|{answer}" and verify as 100%.
+`codes` prints the 120% clean code (what a careful solve sends). Secret + the legacy reference
+code live only in /workspace/alon/challenge-answers.json ("grammar" + answers[date][grN]). Never commit that file.
 """
 import argparse, datetime, json, os, random, secrets, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -59,19 +61,21 @@ def cmd_add(a):
         if a.optional: e["optional"] = True
         C["challenges"].append(e); cd = code(key, q["a"])
         A["answers"].setdefault(a.date, {})[cid] = {"type": "grammar", "qid": x, "sentence": q["s"], "answer": q["a"], "code": cd, "points": a.points, "hint": q["why"]}
-        print(f"added {a.date} {cid}: {x} {q['s']}  -> {q['a']}  code {cid} {cd}" + ("  (optional)" if a.optional else ""))
+        print(f"added {a.date} {cid}: {x} {q['s']}  -> {q['a']}  clean code {cid} {code(key, q['a'], 'clean')}  (legacy ref {cd} stored)" + ("  (optional)" if a.optional else ""))
     dump(AJ, A); dump(CJ, C)
     print("challenges.json + challenge-answers.json updated (commit challenges.json only)")
 def expected(date):
     B = bank(); out = {}
     for c in load(CJ)["challenges"]:
         if c["date"] == date and c.get("type") == "grammar" and c["qid"] in B:
-            out[c["id"]] = (code(c["key"], B[c["qid"]]["a"]), c["points"], (c, B[c["qid"]]))
+            ans = B[c["qid"]]["a"]
+            out[c["id"]] = (code(c["key"], ans), c["points"], (c, B[c["qid"]]), c["key"], ans)
     return out
 def cmd_codes(a):
     e = expected(a.date)
     if not e: print(f"no grammar cases on {a.date}")
-    for cid, (cd, pts, (c, q)) in e.items(): print(f"{a.date} {cid}  {q['s']} -> {q['a']}  code: {cid} {cd}  (+{pts}{' optional' if c.get('optional') else ''})")
+    for cid, (_cd, pts, (c, q), key, ans) in e.items():
+        print(f"{a.date} {cid}  {q['s']} -> {q['a']}  code: {cid} {code(key, ans, 'clean')}  ({tier_suffix(key, ans, pts)}{' optional' if c.get('optional') else ''})")
 def cmd_verify(a): verify(a.text, a.date, "gr", expected, lambda i: f"{i[1]['s']} -> {i[1]['a']}")
 def cmd_list(a):
     for c in load(CJ)["challenges"]:

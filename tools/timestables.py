@@ -19,12 +19,13 @@ Usage (run from anywhere):
 - challenges.json gets {type:"timestables", id:"tt1", tables:[2], n:8, key, points:10} (append-only).
 - Private: secret, answers, codes and the progression tracker live in /workspace/alon/challenge-answers.json
   (key "timestables" + answers[date][id]); NEVER commit that file. `verify` marks verified rounds as finished there.
-- code = TAG + 2 digits from sha256(f"{key}|{answer}"), key = sha256(f"{secret}|{date}|{id}")[:16],
-  answer = the 8 products joined by "-" (e.g. "10-4-20-8-14-12-16-6"). Same scheme as mg/hb/hs/gr.
+- code = TAG + 2 digits. Tiered solves hash f"{key}|{answer}|{tier}" (clean 120% / trying 75% / clicking 25%, half-up).
+  Legacy codes hash f"{key}|{answer}" and verify as 100%. `codes` prints the 120% clean code.
+  key = sha256(f"{secret}|{date}|{id}")[:16], answer = the 8 products joined by "-" (e.g. "10-4-20-8-14-12-16-6").
 """
 import argparse, json, os, secrets, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _daily import REPO, CJ, AJ, sha, code, load, dump, today, node, check_date, verify
+from _daily import REPO, CJ, AJ, sha, code, load, dump, today, node, check_date, verify, tier_suffix, load_answers
 
 ENGINE = os.path.join(REPO, "timestables-engine.js")
 STAGES = node(f"console.log(JSON.stringify(require({json.dumps(ENGINE)}).STAGES))")
@@ -93,24 +94,24 @@ def cmd_add(args):
                                                     "hint": f"{label(tables)} warm-up: " + ", ".join(r["qs"])}
     t["rounds"][args.date] = {"id": cid, "tables": tables, "stage": stage_of(tables), "finished": False}
     dump(AJ, A); dump(CJ, C)
-    print(f"added {args.date} {cid}: {label(tables)}{' (bonus)' if args.optional else ''}  questions: {', '.join(r['qs'])}  code {cid} {cd}  (+{args.points})")
+    print(f"added {args.date} {cid}: {label(tables)}{' (bonus)' if args.optional else ''}  questions: {', '.join(r['qs'])}  clean code {cid} {code(key, r['answer'], 'clean')}  (legacy ref {cd} stored)  (+{args.points})")
     print("challenges.json + challenge-answers.json updated (validate + commit challenges.json only)")
 
 def expected(date):
-    C, A = load(CJ), load(AJ); out = {}
+    C, A = load(CJ), load_answers(); out = {}
     for c in C["challenges"]:
         if c["date"] == date and c.get("type") == "timestables":
             r = build(c["tables"], c["key"], c.get("n", N)); cd = code(c["key"], r["answer"])
-            stored = A["answers"].get(date, {}).get(c["id"], {}).get("code")
-            if stored and stored != cd: print(f"WARNING {date} {c['id']}: stored code {stored} != computed {cd}")
-            out[c["id"]] = (cd, c["points"], {**c, "qs": r["qs"]})
+            stored = A.get("answers", {}).get(date, {}).get(c["id"], {}).get("code")
+            if stored and stored != cd: print(f"WARNING {date} {c['id']}: stored legacy code {stored} != computed {cd}")
+            out[c["id"]] = (cd, c["points"], {**c, "qs": r["qs"]}, c["key"], r["answer"])
     return out
 
 def cmd_codes(args):
     e = expected(args.date)
     if not e: print(f"no times-tables round on {args.date}")
-    for cid, (cd, pts, c) in e.items():
-        print(f"{args.date} {cid}  {label(c['tables']):<22} code: {cid} {cd}  (+{pts}{' bonus' if c.get('optional') else ''})\n    {', '.join(c['qs'])}")
+    for cid, (_cd, pts, c, key, ans) in e.items():
+        print(f"{args.date} {cid}  {label(c['tables']):<22} code: {cid} {code(key, ans, 'clean')}  ({tier_suffix(key, ans, pts)}{' bonus' if c.get('optional') else ''})\n    {', '.join(c['qs'])}")
 
 def cmd_verify(args):
     hits = []

@@ -35,7 +35,10 @@ let fails = 0; const check = (ok, m) => { console.log(ok ? "ok  " : "FAIL", m); 
   await pg.evaluate(() => document.getElementById("play").scrollIntoView()); await pg.screenshot({ path: OUT + "phone-hebrew-sentence.png" });
   await tapRight(1); // א -> now the ו vowel step; tap a wrong one to see the hint
   await pg.evaluate(() => { const st = P.prob.steps[P.idx], i = st.opts.findIndex(o => !o.ok); document.querySelector(`.mg-opt[data-i="${i}"]`).click(); });
-  await new Promise(r => setTimeout(r, 400)); await pg.evaluate(() => document.getElementById("play").scrollIntoView()); await pg.screenshot({ path: OUT + "phone-hebrew-sentence-tricky.png" });
+  await new Promise(r => setTimeout(r, 250));
+  check(await pg.evaluate(() => { const note = document.querySelector(".cool-note"); const opts = [...document.querySelectorAll(".mg-opt")]; return !!note && /Hold on, think it through/.test(note.textContent) && opts.length > 0 && opts.every(b => b.disabled) && P.mistakes === 1; }), "hebrew wrong tap: 2s cooldown, one mistake");
+  await pg.evaluate(() => document.getElementById("play").scrollIntoView()); await pg.screenshot({ path: OUT + "phone-hebrew-sentence-tricky.png" });
+  await new Promise(r => setTimeout(r, 1900));
   await tapRight(6); // rest of the letters -> meaning question
   check(await pg.evaluate(() => P.prob.steps[P.idx].kind === "meaning"), "ends with the whole-sentence meaning question");
   await pg.evaluate(() => document.getElementById("play").scrollIntoView()); await pg.screenshot({ path: OUT + "phone-hebrew-sentence-meaning.png" });
@@ -45,8 +48,12 @@ let fails = 0; const check = (ok, m) => { console.log(ok ? "ok  " : "FAIL", m); 
   await pg.evaluate(() => document.getElementById("play").scrollIntoView()); await pg.screenshot({ path: OUT + "phone-hebrew-sentence-finish.png" });
   // 3. grammar
   await pg.goto(BASE + "grammar.html?date=2026-10-18", { waitUntil: "networkidle0" });
-  await pg.evaluate(() => { const i = P.q.opts.findIndex(o => !o.ok); document.querySelector(`.mg-opt[data-i="${i}"]`).click(); }); await new Promise(r => setTimeout(r, 400));
+  await pg.evaluate(() => { const i = P.q.opts.findIndex(o => !o.ok); document.querySelector(`.mg-opt[data-i="${i}"]`).click(); }); await new Promise(r => setTimeout(r, 250));
+  check(await pg.evaluate(() => { const note = document.querySelector(".cool-note"); const opts = [...document.querySelectorAll(".mg-opt")]; return !!note && /Hold on/.test(note.textContent) && opts.every(b => b.disabled) && P.mistakes === 1; }), "grammar wrong tap: cooldown, one mistake");
+  await pg.evaluate(() => { const i = P.q.opts.findIndex(o => o.ok); document.querySelector(`.mg-opt[data-i="${i}"]`).click(); });
+  check(await pg.evaluate(() => !document.querySelector(".mg-code") && P.mistakes === 1), "right answer is ignored during the cooldown");
   await noOverflow("grammar"); await pg.evaluate(() => document.getElementById("play").scrollIntoView()); await pg.screenshot({ path: OUT + "phone-grammar-hint.png" });
+  await new Promise(r => setTimeout(r, 1900));
   await pg.evaluate(() => { const i = P.q.opts.findIndex(o => o.ok); document.querySelector(`.mg-opt[data-i="${i}"]`).click(); }); await new Promise(r => setTimeout(r, 800));
   const gcode = await pg.evaluate(() => document.querySelector(".mg-code") && document.querySelector(".mg-code").textContent); console.log("grammar code shown:", gcode);
   check(/^gr1 [A-Z]{2}\d{2}$/.test(gcode || ""), "grammar code shown");

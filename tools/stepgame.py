@@ -10,20 +10,19 @@ Usage (run from anywhere):
 - Problems go into challenges.json as {type:"stepgame", id:"mg1"...} (append-only); the page maths.html plays them.
 - The private secret, the answers and the expected codes live in /workspace/alon/challenge-answers.json
   (key "stepgame" + answers[date][id]); NEVER commit that file.
-- code = TAG + 2 digits from sha256(f"{key}|{answer}") where key = sha256(f"{secret}|{date}|{id}")[:16] is stored
-  in challenges.json, answer = "7632" (mult) or "213" / "213r1" (div). Must match codeFromHex in maths-engine.js.
+- code = TAG + 2 digits. Tiered solves hash f"{key}|{answer}|{tier}" (clean 120% / trying 75% / clicking 25%, half-up).
+  Legacy codes hash f"{key}|{answer}" and verify as 100%. `codes` prints the 120% clean code.
+  key = sha256(f"{secret}|{date}|{id}")[:16] is stored in challenges.json, answer = "7632" (mult) or "213" / "213r1" (div).
+  Must match codeFromHex in effort.js / maths-engine.js.
 """
-import argparse, datetime, hashlib, json, os, re, secrets, subprocess, sys
+import argparse, datetime, json, os, re, secrets, subprocess, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _daily import sha, code, classify, points_for, tier_suffix, TIER_LABEL, load_answers
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 CJ = os.path.join(REPO, "challenges.json")
 AJ = os.path.join(os.path.dirname(REPO), "challenge-answers.json")
-TAGS = ["GT", "RS", "ZR", "VX", "TX", "RX", "GX", "ST", "XR", "JX", "KZ", "MZ", "DR", "BX", "FZ", "NX"]
-
-def sha(s): return hashlib.sha256(s.encode()).hexdigest()
-def code_from_hex(h): return TAGS[int(h[0:2], 16) % 16] + str(int(h[2:6], 16) % 90 + 10)
-def code(key, answer): return code_from_hex(sha(f"{key}|{answer}"))
 def answer_of(mode, a, b):
     if mode == "mult": return str(a * b)
     q, r = divmod(a, b)
@@ -92,25 +91,26 @@ def cmd_add(args):
             else f"{a} ÷ {b} = {q}" + (f" r {r}" if r else "") + f" (check: {q}×{b}{f'+{r}' if r else ''}={a})"
         A["answers"].setdefault(args.date, {})[cid] = {"type": "stepgame", "mode": mode, "sum": f"{a} {sym} {b}", "answer": ans,
                                                         "code": code(key, ans), "steps": nsteps, "points": args.points, "hint": hint}
-        print(f"added {args.date} {cid}: {a} {sym} {b} = {ans}  ({nsteps} steps)  code {cid} {code(key, ans)}")
+        print(f"added {args.date} {cid}: {a} {sym} {b} = {ans}  ({nsteps} steps)  clean code {cid} {code(key, ans, 'clean')}  (legacy ref {code(key, ans)} stored)")
     dump(AJ, A); dump(CJ, C)
     print("challenges.json + challenge-answers.json updated (validate + commit challenges.json only)")
 
 def expected(date):
-    C, A = load(CJ), load(AJ)
+    C, A = load(CJ), load_answers()
     out = {}
     for c in C["challenges"]:
         if c["date"] == date and c.get("type") == "stepgame":
             ans = answer_of(c["mode"], int(c["a"]), int(c["b"]))
-            out[c["id"]] = (code(c["key"], ans), c)
-            stored = A["answers"].get(date, {}).get(c["id"], {}).get("code")
-            if stored and stored != out[c["id"]][0]: print(f"WARNING {date} {c['id']}: stored code {stored} != computed {out[c['id']][0]}")
+            out[c["id"]] = (code(c["key"], ans), c, ans)
+            stored = A.get("answers", {}).get(date, {}).get(c["id"], {}).get("code")
+            if stored and stored != out[c["id"]][0]: print(f"WARNING {date} {c['id']}: stored legacy code {stored} != computed {out[c['id']][0]}")
     return out
 
 def cmd_codes(args):
     e = expected(args.date)
     if not e: print(f"no stepgame problems on {args.date}")
-    for cid, (cd, c) in e.items(): print(f"{args.date} {cid}  {c['sum']:>12} = {answer_of(c['mode'], int(c['a']), int(c['b'])):<8}  code: {cid} {cd}  (+{c['points']})")
+    for cid, (_cd, c, ans) in e.items():
+        print(f"{args.date} {cid}  {c['sum']:>12} = {ans:<8}  code: {cid} {code(c['key'], ans, 'clean')}  ({tier_suffix(c['key'], ans, c['points'])})")
 
 def cmd_verify(args):
     t = args.date or today()
@@ -123,9 +123,16 @@ def cmd_verify(args):
         hit = None
         for d in dates:
             e = expected(d)
-            if cid in e and e[cid][0] == cd: hit = (d, e[cid][1]); break
+            if cid not in e: continue
+            ft = classify(e[cid][1]["key"], e[cid][2], cd)
+            if ft: hit = (d, e[cid], ft); break
         if hit:
-            total += hit[1]["points"]; print(f"OK    {cid} {cd}  = {hit[0]} {hit[1]['sum']}  +{hit[1]['points']}")
+            d, rec, ft = hit
+            earned = points_for(rec[1]["points"], ft["tier"])
+            total += earned
+            extra = ""
+            if ft["also"]: extra = " (also matches " + ", ".join(TIER_LABEL[x] for x in ft["also"]) + "; counted lower tier)"
+            print(f"OK    {cid} {cd}  = {d} {rec[1]['sum']}  {TIER_LABEL[ft['tier']]}  +{earned}{extra}")
         else:
             print(f"WRONG {cid} {cd}  (not a valid code for {', '.join(dates)})")
     print(f"total +{total}")

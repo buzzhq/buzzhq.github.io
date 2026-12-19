@@ -25,10 +25,12 @@
     <h2>✍️ How it works</h2>
     <p>👀 Look at the picture: <b>groups</b> (4 groups of 3 cars) or an <b>array</b> (3 rows of 4 balls). Tap the toggle to switch.</p>
     <p>👆 Tap the answer. Wrong? Buzz counts by rows for you ("4, 8, 12…") so you can see it.</p>
-    <p>🏁 At the end you see the whole table filled in, plus a <b>finish code</b> worth <b>+10 pts</b>. Today's warm-up is also the first step on the <a class="mg-link" href="challenges.html">🧠 Challenges</a> page.</p>
+    <p>🏁 At the end you see the whole table filled in, plus a <b>finish code</b>. A clean solve pays <b>120%</b> of the points (a good try 75%, too many guesses 25%). Today's warm-up is also the first step on the <a class="mg-link" href="challenges.html">🧠 Challenges</a> page.</p>
+    <p>🤔 Wrong tap? The buttons wait 2 seconds so you can think. Buzz still counts the picture for you.</p>
   </div>
   <p class="sign">Tables are a superpower! — Buzz 🤖</p>
 </div>
+<script src="effort.js"></script>
 <script src="timestables-engine.js"></script>
 <script src="flow-games.js"></script>
 <script>
@@ -39,7 +41,7 @@ let DAILY = [], DDATE = null, PT = null;
 function renderDaily() {
   const el = $("daily");
   if (!DAILY.length) { el.innerHTML = '<div class="card"><h2>✖️ No warm-up yet</h2><p>Try <b>Practice</b> and pick a table! 🛠️</p></div>'; return; }
-  el.innerHTML = DAILY.map(c => `<div class="card"><h2>✖️ ${esc(c.id)} · ${esc(T.label(c.tables))}<span class="ptag">+${c.points}${c.optional ? " bonus" : ""}</span></h2><p class="rule">${DDATE === today ? "🆕 " + fmtD(today) : (DDATE > today ? "👀 Sneak peek: " + fmtD(DDATE) : "Latest: " + fmtD(DDATE))}</p><div id="tt-${esc(c.id)}"></div><div id="send-${esc(c.id)}"></div></div>`).join("");
+  el.innerHTML = DAILY.map(c => `<div class="card"><h2>✖️ ${esc(c.id)} · ${esc(T.label(c.tables))}<span class="ptag">up to +${Effort.pointsFor(c.points, "clean")}${c.optional ? " bonus" : ""}</span></h2><p class="rule">${DDATE === today ? "🆕 " + fmtD(today) : (DDATE > today ? "👀 Sneak peek: " + fmtD(DDATE) : "Latest: " + fmtD(DDATE))}</p><div id="tt-${esc(c.id)}"></div><div id="send-${esc(c.id)}"></div></div>`).join("");
   DAILY.forEach(c => {
     const show = () => { const p = FlowGames.progress(c), box = $("send-" + c.id); box.innerHTML = p && p.done ? `<a class="sendbtn" href="https://wa.me/?text=${encodeURIComponent(c.id + " " + p.code)}" target="_blank" rel="noopener">Send to Buzz 🤖</a><p class="pick">👉 Pick <b>Chuchu HQ</b> and hit send! (or send everything at once from the <a class="mg-link" href="challenges.html">🧠 Challenges</a> page)</p>` : ""; };
     FlowGames.make(c, $("tt-" + c.id), { onDone: show }); show();
