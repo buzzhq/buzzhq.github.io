@@ -6447,6 +6447,87 @@
       "title": "Read aloud",
       "text": "On Friday afternoon, the final school bell rang and summer holidays began! First, Franklin tossed his school bag into the boot of the red GT and cheered with Dad. Next, they drove to the park and shot hoops until the sun started to dip. Afterwards, they celebrated the end of the year with cold smoothies and talked about their holiday adventures. Finally, Dad drove home at the speed limit while Franklin planned his summer quests.",
       "points": 10
+    },
+    {
+      "date": "2026-12-19",
+      "id": "tt1",
+      "type": "timestables",
+      "title": "Times-tables warm-up",
+      "tables": [
+        "mixed"
+      ],
+      "n": 8,
+      "prompt": "Quick times-tables warm-up with pictures: tap the answer, then send Buzz your finish code!",
+      "key": "9fb14a5516d326bb",
+      "points": 10
+    },
+    {
+      "date": "2026-12-19",
+      "id": "mg1",
+      "type": "stepgame",
+      "title": "Maths Garage: long multiplication",
+      "mode": "mult",
+      "a": 468,
+      "b": 29,
+      "sum": "468 × 29",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "0849f0b03b37d440",
+      "points": 10
+    },
+    {
+      "date": "2026-12-19",
+      "id": "mg2",
+      "type": "stepgame",
+      "title": "Maths Garage: long division",
+      "mode": "div",
+      "a": 847,
+      "b": 6,
+      "sum": "847 ÷ 6",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "5756feea63ed703d",
+      "points": 10
+    },
+    {
+      "date": "2026-12-19",
+      "id": "hb1",
+      "type": "hebword",
+      "title": "Hebrew word rally",
+      "word": "גל",
+      "prompt": "Sound out this Hebrew word letter by letter (right to left!), then find out what it means.",
+      "key": "cb9dd167fd175608",
+      "points": 10
+    },
+    {
+      "date": "2026-12-19",
+      "id": "hs1",
+      "type": "hebsentence",
+      "title": "Hebrew sentence rally",
+      "sentence": "החול חם בשמש",
+      "prompt": "Read this Hebrew sentence word by word, letter by letter (right to left!), then work out what it means.",
+      "key": "c12cee77102cf83d",
+      "points": 15
+    },
+    {
+      "date": "2026-12-19",
+      "id": "gr1",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g56",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "91633ac467632c85",
+      "points": 5
+    },
+    {
+      "date": "2026-12-19",
+      "id": "gr2",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g45",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "168ebead78c8f9af",
+      "points": 5
     }
   ],
   "notes": [

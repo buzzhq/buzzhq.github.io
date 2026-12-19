@@ -791,6 +791,14 @@
       "emoji": "🍕",
       "setup": "Why don't you ever tell jokes about pizza?",
       "punchline": "Because they're too cheesy!"
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "pm",
+      "topic": "Animals",
+      "emoji": "🦈",
+      "setup": "Where do sharks go on summer holiday?",
+      "punchline": "Finland!"
     }
   ]
 }
