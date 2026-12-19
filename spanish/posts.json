@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-20",
+    "date": "Domingo, 20 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Australia",
+        "title": "Cinco jóvenes koalas llegan a su nuevo hogar en la naturaleza",
+        "paragraphs": [
+          "Cinco koalas jóvenes y sanos, nacidos en el primer programa del mundo dedicado a criar koalas para devolverlos a la naturaleza, fueron liberados en el Parque Nacional Yiraaldiya, al oeste de Sídney. El proyecto, llamado Wild Koala Breeding Program, nació tras los grandes incendios forestales de 2019 y 2020 en el este de Australia.",
+          "Entre los cinco animales está Guulabaa Hope, la primera cría nacida en el centro de cría de Nueva Gales del Sur. El parque donde ahora viven está libre de depredadores invasores y de enfermedades, y los expertos siguen de cerca cómo se adaptan."
+        ],
+        "source": {
+          "name": "Discover Wildlife",
+          "url": "https://www.discoverwildlife.com/animal-facts/mammals/baby-koalas-release"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Tecnología del desierto israelí para futuras misiones a la Luna",
+        "paragraphs": [
+          "Mientras la NASA prepara un nuevo programa comercial de diez años para llevar equipos a la Luna, varias empresas emergentes de Israel buscan aportar tecnología para esas misiones. Sus ideas, creadas originalmente para ahorrar agua, producir alimentos o generar energía en la Tierra, pueden servir también en el espacio.",
+          "La empresa Creation-Space impulsa en Mitzpe Ramon, una pequeña ciudad del desierto del Néguev, un nuevo centro de tecnología espacial con apoyo del gobierno. Sus responsables creen que Israel no necesita construir su propia base lunar para convertirse en un proveedor clave de la nueva economía espacial."
+        ],
+        "source": {
+          "name": "Ynetnews",
+          "url": "https://www.ynetnews.com/health_science/article/rkltw2almx"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Una superluna muy brillante iluminará el cielo antes de Navidad",
+        "paragraphs": [
+          "La última luna llena de 2026 será una superluna especial, porque alcanzará su punto más cercano a la Tierra en ocho años. El máximo brillo llegará el 23 de diciembre por la noche en América y en la madrugada del 24 de diciembre en Europa, a unos 356.740 kilómetros de nuestro planeta.",
+          "Según la NASA, cuando la Luna llena pasa tan cerca de la Tierra se ve un poco más grande y brillante de lo normal. No había estado tan próxima en fase llena desde el 2 de enero de 2018."
+        ],
+        "source": {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "California obligará a mostrar etiquetas en fotos y vídeos hechos con IA",
+        "paragraphs": [
+          "A partir de enero de 2027, una nueva ley de California obligará a las grandes plataformas de internet, como Meta, a detectar las etiquetas de inteligencia artificial en imágenes, audios y vídeos, y a mostrarlas claramente a los usuarios.",
+          "El objetivo es ayudar a las personas a distinguir el contenido real de los vídeos falsos creados con IA. Para 2028, la norma también pedirá a los fabricantes de cámaras y teléfonos móviles que ofrezcan marcas de agua digitales en sus dispositivos."
+        ],
+        "source": {
+          "name": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/california-deepfake-law"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Domingo, 20 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Puede haber niebla temprano por la mañana, seguida de una tarde soleada y agradable. El viento será suave y pasará a soplar del sur al mediodía. No hay probabilidad de lluvia y el índice UV será extremo (12), así que conviene usar gorra y protector solar.",
+      "min": 13,
+      "max": 26,
+      "rainChance": 0,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-19",
     "date": "Sábado, 19 de diciembre de 2026",
     "items": [
