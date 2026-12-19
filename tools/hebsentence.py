@@ -8,8 +8,9 @@
   tools/hebsentence.py list
 
 - Sentences must be in SENTENCES in hebrew-engine.js (checked by tests/hebsentence.test.js). Max ONE new letter.
-- code = TAG + 2 digits from sha256(f"{key}|{transliteration}") e.g. "ha-dov ohev dvash"; secret + expected codes only in
-  /workspace/alon/challenge-answers.json ("hebsentence" + answers[date][hsN]). Never commit that file.
+- code = TAG + 2 digits. Tiered solves hash f"{key}|{transliteration}|{tier}" (clean 120% / trying 75% / clicking 25%).
+  Legacy codes hash f"{key}|{transliteration}" and verify as 100%. `codes` prints the 120% clean code.
+  Secret + the legacy reference live only in /workspace/alon/challenge-answers.json ("hebsentence" + answers[date][hsN]). Never commit that file.
 """
 import argparse, datetime, json, os, secrets, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -54,7 +55,7 @@ def cmd_add(a):
     A["answers"].setdefault(a.date, {})[cid] = {"type": "hebsentence", "sentence": t, "answer": x["tr"], "meaning": x["en"], "code": cd,
         "new_letter": n[0] if n else None, "points": a.points, "hint": f"{t} = {x['tr']} = {x['en']} {x['emoji']}"}
     dump(AJ, A); dump(CJ, C)
-    print(f"added {a.date} {cid}: {t} = {x['tr']} = {x['en']} {x['emoji']}  ({x['steps']} steps)  code {cid} {cd}" +
+    print(f"added {a.date} {cid}: {t} = {x['tr']} = {x['en']} {x['emoji']}  ({x['steps']} steps)  clean code {cid} {code(key, x['tr'], 'clean')}  (legacy ref {cd} stored)" +
           (f"  NEW LETTER {n[0]}: after he finishes, add it to hebrew_tracker.done" if n else "") + ("  (optional)" if a.optional else ""))
     print("challenges.json + challenge-answers.json updated (commit challenges.json only)")
 
@@ -62,12 +63,13 @@ def expected(date):
     B = bank(); out = {}
     for c in load(CJ)["challenges"]:
         if c["date"] == date and c.get("type") == "hebsentence" and c["sentence"] in B:
-            x = B[c["sentence"]]; out[c["id"]] = (code(c["key"], x["tr"]), c["points"], (c, x))
+            x = B[c["sentence"]]; out[c["id"]] = (code(c["key"], x["tr"]), c["points"], (c, x), c["key"], x["tr"])
     return out
 def cmd_codes(a):
     e = expected(a.date)
     if not e: print(f"no Hebrew sentences on {a.date}")
-    for cid, (cd, pts, (c, x)) in e.items(): print(f"{a.date} {cid}  {c['sentence']} = {x['tr']} = {x['en']}  code: {cid} {cd}  (+{pts}{' optional' if c.get('optional') else ''})")
+    for cid, (_cd, pts, (c, x), key, ans) in e.items():
+        print(f"{a.date} {cid}  {c['sentence']} = {x['tr']} = {x['en']}  code: {cid} {code(key, ans, 'clean')}  ({tier_suffix(key, ans, pts)}{' optional' if c.get('optional') else ''})")
 def cmd_verify(a): verify(a.text, a.date, "hs", expected, lambda i: f"{i[0]['sentence']} ({i[1]['tr']} = {i[1]['en']})")
 def cmd_list(a):
     for c in load(CJ)["challenges"]:

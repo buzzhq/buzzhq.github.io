@@ -24,13 +24,14 @@
     <p>🏎️ <b>Maths Garage:</b> pick the right next step each time. 🔤 <b>Hebrew:</b> tap each letter's sound (right to left!). 🕵️ <b>Sentence Detective:</b> what job is the highlighted word doing?</p>
     <p>🤖 At the end, tap <b>Send all codes to Buzz</b>, then <b>pick Chuchu HQ and hit send!</b></p>
     <p>📖 Reading: it's in today's WhatsApp message. Record a <b>voice note</b> in Chuchu HQ reading it aloud.</p>
-    <p class="rule">✖️ Times-tables warm-up = <b>+10 pts</b> · 🏎️ Each finished Maths Garage race = <b>+10 pts</b> · 🔤 Each finished Hebrew word = <b>+10 pts</b> · 💬 Hebrew sentence = <b>+15 pts</b> · 🕵️ Each detective case = <b>+5 pts</b> · 🎤 A good reading = <b>+10 pts</b><br>🤖 Buzz adds your points every evening. Your progress is saved on this device, so you can stop and come back.</p>
+    <p class="rule">Base points: ✖️ warm-up <b>+10</b> · 🏎️ each Maths Garage race <b>+10</b> · 🔤 each Hebrew word <b>+10</b> · 💬 Hebrew sentence <b>+15</b> · 🕵️ each detective case <b>+5</b> · 🎤 a good reading <b>+10</b>.<br>🌟 A <b>clean solve pays 120%</b> of those. 💪 A good try pays 75%. 🎲 Too many guesses pay 25%. Reading is still +10 (it's a voice note).<br>🤖 Buzz adds your points every evening. Your progress is saved on this device, so you can stop and come back.</p>
   </details>
   <div id="game"></div>
   <div id="past"></div>
 
   <p class="sign">You've got this, brainiac! — Buzz 🤖</p>
 </div>
+<script src="effort.js"></script>
 <script src="maths-engine.js"></script>
 <script src="hebrew-engine.js"></script>
 <script src="grammar-engine.js"></script>
@@ -152,21 +153,39 @@ function showState(c) {
 }
 async function answer(c, ans, el, vals) {
   const s = ST[c.id] || (ST[c.id] = { tries: 0 });
-  if (s.ok) return;
+  if (s.ok || s.pending) return;
+  if (s.coolUntil && Date.now() < s.coolUntil) return;
+  s.pending = true;
   s.tries++; s.ans = ans; if (vals) s.vals = vals;
   const box = document.getElementById("fb-" + c.id);
-  if (!c.check) { s.ok = null; save(); showState(c); legacyDone(c); return; }
+  const root = document.getElementById("card-" + c.id) || (el && el.closest(".card, .fl-body"));
+  if (root) root.querySelectorAll(".choice.tap, .checkbtn").forEach(b => { b.disabled = true; });
+  if (!c.check) { s.pending = false; s.ok = null; save(); showState(c); legacyDone(c); return; }
   const ok = await isRight(c, vals || ans);
+  s.pending = false;
   if (s.first === undefined) s.first = ok;
   if (ok) {
-    s.ok = true; save(); confetti(el);
+    s.ok = true; s.coolUntil = 0; save(); confetti(el);
     box.innerHTML = `<span class="yes pop">${CHEERS[Math.floor(Math.random() * CHEERS.length)]}</span>`;
     setTimeout(() => { showState(c); legacyDone(c); }, 1400); renderSend();
   } else {
-    s.ok = false; save();
+    s.ok = false; s.coolUntil = Date.now() + Effort.COOLDOWN_MS; save();
     el.classList.remove("shake"); void el.offsetWidth; el.classList.add("shake");
-    if (el.classList.contains("tap")) el.classList.add("wrong");
-    box.innerHTML = `<span class="no">🤔 Not quite, try again!</span>`;
+    if (el.classList.contains("tap")) { el.classList.add("wrong"); el.disabled = true; }
+    box.innerHTML = `<span class="no">🤔 Not quite, try again!</span><p class="cool-note" role="status">${Effort.cooldownLabel(s.coolUntil)}</p>`;
+    if (s.coolTimer) clearInterval(s.coolTimer);
+    s.coolTimer = setInterval(() => {
+      const left = s.coolUntil - Date.now();
+      const note = document.querySelector("#fb-" + c.id + " .cool-note");
+      if (left <= 0) {
+        clearInterval(s.coolTimer); s.coolTimer = null; s.coolUntil = 0;
+        const live = document.getElementById("card-" + c.id) || document.getElementById("body-" + c.id);
+        if (live) live.querySelectorAll(".choice.tap, .checkbtn").forEach(b => { if (!b.classList.contains("wrong")) b.disabled = false; });
+        if (note) note.remove();
+        return;
+      }
+      if (note) note.textContent = Effort.cooldownLabel(s.coolUntil);
+    }, 200);
     renderSend();
   }
 }
@@ -206,19 +225,41 @@ function nextOpen(fromId) { // the next unfinished, not-skipped step after fromI
   const i = STEPS.findIndex(c => c.id === fromId), after = STEPS.slice(i + 1).concat(STEPS.slice(0, Math.max(0, i)));
   return (after.find(c => !stepDone(c) && !FL.skipped.includes(c.id)) || after.find(c => !stepDone(c)) || null);
 }
+function upTo(c) { return FlowGames.supports(c.type) ? Effort.pointsFor(c.points || 0, "clean") : (c.points || 0); }
+function tierMark(c) {
+  if (!FlowGames.supports(c.type)) return "";
+  const p = FlowGames.progress(c);
+  if (!p || !p.done || !p.tier || !Effort.TIERS[p.tier]) return "";
+  const earned = p.earned != null ? p.earned : Effort.pointsFor(c.points || 0, p.tier);
+  return `<span class="tier-badge tier-${p.tier}">${Effort.TIERS[p.tier].emoji} +${earned}</span>`;
+}
+function runItems() {
+  const items = [];
+  STEPS.forEach(c => {
+    if (!FlowGames.supports(c.type)) return;
+    const p = FlowGames.progress(c);
+    if (!p || !p.done) return;
+    const tier = p.tier && Effort.TIERS[p.tier] ? p.tier : "legacy";
+    const earned = tier === "legacy" ? (c.points || 0) : (p.earned != null ? p.earned : Effort.pointsFor(c.points || 0, tier));
+    items.push({ id: c.id, icon: icon[c.type] || "🧠", name: NAMES[c.type] || c.title || c.id, tier, mistakes: p.mistakes || 0, earned, max: Effort.pointsFor(c.points || 0, "clean") });
+  });
+  return items;
+}
 function renderRun(scrollTo) {
   const box = document.getElementById("run");
+  if (CUR && CUR.destroy) CUR.destroy();
   if (!STEPS.length) { box.innerHTML = ""; CUR = null; return; }
   const n = STEPS.filter(stepDone).length, pct = Math.round(100 * n / STEPS.length);
   let h = `<div class="card fl-run"><h2>🏁 Today's run <small>(${STEPS.length} challenges)</small></h2>` +
+    Effort.rulesHTML() +
     `<div class="fl-prog"><div class="bar"><div class="fill" style="width:${pct}%"></div></div><p class="fl-count" id="flcount"><b>${n} of ${STEPS.length}</b> done${n === STEPS.length ? " 🎉" : ""}</p></div></div>`;
   STEPS.forEach((c, i) => {
     const done = stepDone(c), open = FL.open === c.id, sk = !done && FL.skipped.includes(c.id);
     const p = FlowGames.supports(c.type) ? FlowGames.progress(c) : null, started = !done && p && p.step;
-    const st = done ? `<span class="fl-code">✅ <code>${esc(c.id)} ${esc(stepCode(c))}</code></span>` : sk ? `<span class="fl-tag sk">⏭️ skipped</span>` : open ? `<span class="fl-tag now">▶ now</span>` : started ? `<span class="fl-tag">⏱️ started</span>` : `<span class="fl-tag up">${i + 1}</span>`;
+    const st = done ? `<span class="fl-code">✅ <code>${esc(c.id)} ${esc(stepCode(c))}</code>${tierMark(c)}</span>` : sk ? `<span class="fl-tag sk">⏭️ skipped</span>` : open ? `<span class="fl-tag now">▶ now</span>` : started ? `<span class="fl-tag">⏱️ started</span>` : `<span class="fl-tag up">${i + 1}</span>`;
     h += `<section class="fl-step${done ? " done" : ""}${open ? " open" : ""}${sk ? " skipped" : ""}" id="step-${esc(c.id)}" data-id="${esc(c.id)}">` +
       `<button type="button" class="fl-head" data-step="${esc(c.id)}" aria-expanded="${open}"><span class="fl-ic">${icon[c.type] || "🧠"}</span>` +
-      `<span class="fl-t"><b>${esc(NAMES[c.type] || c.title || c.id)}${c.optional ? ` <small class="fl-bonus">bonus</small>` : ""}</b><small>${what(c)} · +${c.points}</small></span>${st}</button>` +
+      `<span class="fl-t"><b>${esc(NAMES[c.type] || c.title || c.id)}${c.optional ? ` <small class="fl-bonus">bonus</small>` : ""}</b><small>${what(c)} · up to +${upTo(c)}</small></span>${st}</button>` +
       (open ? `<div class="fl-body" id="body-${esc(c.id)}"></div><div class="fl-foot">${done ? `<button type="button" class="fl-btn" data-next="${esc(c.id)}">Next ▶</button>` : `<button type="button" class="fl-btn ghost" data-skip="${esc(c.id)}">⏭️ Skip for now</button>`}</div>` : "") + `</section>`;
   });
   box.innerHTML = h;
@@ -237,7 +278,7 @@ function updateCount() { const n = STEPS.filter(stepDone).length, el = document.
 function stepFinished(c) { // a step was just completed: show its finish screen for a moment, then fold it up and open the next one
   FL.skipped = FL.skipped.filter(x => x !== c.id); saveFlow();
   const sec = document.getElementById("step-" + c.id);
-  if (sec) { const tag = sec.querySelector(".fl-head .fl-tag, .fl-head .fl-code"); if (tag) tag.outerHTML = `<span class="fl-code">✅ <code>${esc(c.id)} ${esc(stepCode(c))}</code></span>`; sec.classList.add("done"); }
+  if (sec) { const tag = sec.querySelector(".fl-head .fl-tag, .fl-head .fl-code"); if (tag) tag.outerHTML = `<span class="fl-code">✅ <code>${esc(c.id)} ${esc(stepCode(c))}</code>${tierMark(c)}</span>`; sec.classList.add("done"); }
   updateCount(); renderSend();
   const foot = sec && sec.querySelector(".fl-foot"); const nx = nextOpen(c.id);
   if (foot) foot.innerHTML = `<button type="button" class="fl-btn" data-next="${esc(c.id)}">${nx ? "Next challenge ▶" : "See my codes ▶"}</button><span class="fl-auto">Moving on in a sec…</span>`;
@@ -252,6 +293,23 @@ function goNext(fromId) {
 }
 function legacyDone(c) { if (FL.open === c.id && stepDone(c)) stepFinished(c); }
 document.addEventListener("click", e => {
+  const tap = e.target.closest(".choice.tap");
+  if (tap) {
+    if (tap.disabled) return;
+    const c = STEPS.find(x => x.id === tap.dataset.id) || SET.find(x => x.id === tap.dataset.id);
+    if (c) answer(c, tap.dataset.k, tap);
+    return;
+  }
+  const chk = e.target.closest(".checkbtn[data-id]");
+  if (chk) {
+    if (chk.disabled) return;
+    const c = STEPS.find(x => x.id === chk.dataset.id) || SET.find(x => x.id === chk.dataset.id);
+    if (!c) return;
+    const inputs = [...chk.closest(".blanks").querySelectorAll("input")];
+    if (c.type === "paper") answer(c, inputs[0] ? inputs[0].value : "", chk);
+    else { const vals = {}; inputs.forEach(i => { vals[i.dataset.n] = i.value; }); answer(c, vals, chk, vals); }
+    return;
+  }
   const h = e.target.closest("[data-step]");
   if (h) { clearTimeout(ADV); ADV = null; const id = h.dataset.step; FL.open = FL.open === id ? null : id; saveFlow(); renderRun(FL.open); return; }
   const go = e.target.closest("[data-goto]");
@@ -275,7 +333,8 @@ function renderSend() {
   const m = message(), done = STEPS.filter(stepDone).length, need = STEPS.filter(c => !c.optional), all = need.every(stepDone);
   const left = STEPS.filter(c => !stepDone(c));
   const reading = SET.find(c => c.type === "reading");
-  box.innerHTML = `<div class="card sendcard${all ? " ready" : ""}" id="send-card"><h2>${all ? "🎉 All done! Send all your codes to Buzz" : "🤖 Send all your codes to Buzz"}</h2>` +
+  const board = Effort.runBoardHTML(runItems());
+  box.innerHTML = board + `<div class="card sendcard${all ? " ready" : ""}" id="send-card"><h2>${all ? "🎉 All done! Send all your codes to Buzz" : "🤖 Send all your codes to Buzz"}</h2>` +
     `<p class="rule">${done} of ${STEPS.length} finished${STEPS.some(c => c.optional) ? " (bonus ones are optional)" : ""}${left.length ? ` · still to do: ${left.map(c => `<a href="#step-${esc(c.id)}" data-goto="${esc(c.id)}" class="mg-link">${esc(c.id)}</a>`).join(", ")}` : ""}</p>` +
     (m ? `<p class="preview"><code id="msg">${esc(m)}</code></p>` +
       `<a class="sendbtn" id="send" href="https://wa.me/?text=${encodeURIComponent(m)}" target="_blank" rel="noopener">${all ? "Send all codes to Buzz 🤖" : "Send my codes so far 🤖"}</a>` +
@@ -300,8 +359,9 @@ fetch("challenges.json?v=" + Date.now()).then(r => r.json()).then(d => {
   try { const f = JSON.parse(localStorage.getItem(FKEY())) || {}; FL = { skipped: Array.isArray(f.skipped) ? f.skipped : [], open: f.open || null }; } catch (e) {}
   // resume: reopen the step he was on; if that's finished, the next unfinished one
   if (!STEPS.some(c => c.id === FL.open) || stepDone(STEPS.find(c => c.id === FL.open))) { const first = STEPS.find(c => !stepDone(c) && !FL.skipped.includes(c.id)) || STEPS.find(c => !stepDone(c)); FL.open = first ? first.id : null; }
-  const total = todays.filter(c => !c.optional).reduce((s, c) => s + (c.points || 0), 0);
-  const bonus = todays.filter(c => c.optional).reduce((s, c) => s + (c.points || 0), 0);
+  const worth = c => c.type === "reading" || !FlowGames.supports(c.type) ? (c.points || 0) : Effort.pointsFor(c.points || 0, "clean");
+  const total = todays.filter(c => !c.optional).reduce((s, c) => s + worth(c), 0);
+  const bonus = todays.filter(c => c.optional).reduce((s, c) => s + worth(c), 0);
   document.getElementById("sub").innerHTML = showDate > today ? `👀 Sneak peek: ${fmt(showDate)}`
     : showDate === today ? `🆕 ${fmt(today)} · ${STEPS.length} challenges · up to <b>+${total} pts</b>${bonus ? ` (+${bonus} bonus)` : ""}!`
     : (showDate ? `Latest set: ${fmt(showDate)} · a fresh set lands this afternoon! ⏰` : "No challenges yet — check back soon!");

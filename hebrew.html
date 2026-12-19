@@ -27,13 +27,15 @@
     <p>➡️ Hebrew reads from <b>right to left</b>, so we start with the letter on the RIGHT.</p>
     <p>👆 Tap the sound each glowing letter makes. The word builds up as you go: <i>da… dag!</i></p>
     <p>🤔 Wrong tap? Buzz gives you a hint and you try again.</p>
-    <p>🏁 Then guess what the word means! Finish today's word to get a <b>finish code</b> and tap <b>Send to Buzz</b> = <b>+10 pts</b> each.</p>
-    <p>💬 <b>Sentences:</b> read a short sentence word by word (each word right to left), see what each word means, then guess the whole sentence = <b>+15 pts</b>.</p>
+    <p>🏁 Then guess what the word means! Finish today's word to get a <b>finish code</b> and tap <b>Send to Buzz</b>. A clean solve pays <b>120%</b> (a good try 75%, too many guesses 25%).</p>
+    <p>💬 <b>Sentences:</b> read a short sentence word by word (each word right to left), see what each word means, then guess the whole sentence. Same 120% / 75% / 25% rule.</p>
+    <p>🤔 Wrong tap? The buttons wait 2 seconds so you can think.</p>
     <p>🤔 <b>Tricky ones:</b> א is quiet, ה at the END of a word is quiet, and ו and י can be vowels (o/u, ee). Buzz warns you when one comes up!</p>
   </div>
 
   <p class="sign">Kol hakavod (well done)! — Buzz 🤖</p>
 </div>
+<script src="effort.js"></script>
 <script src="hebrew-engine.js"></script>
 <script>
 const H = window.HebrewEngine;
@@ -92,6 +94,7 @@ function sentHTML(p, idx) {
     `<div class="hw-build">${built.length ? esc(built.join(" ")) + (idx >= n ? "!" : "…") : "&nbsp;"}</div></div>`;
 }
 function startPlay(prob, ctx, idx, scroll) {
+  Effort.stopCooldown(P);
   P = { prob, ctx, idx: idx || 0, mistakes: (ctx.saved && ctx.saved.mistakes) || 0, order: {}, wrong: new Set(), fb: "" };
   renderPlay();
   if (scroll) $("play").scrollIntoView({behavior: "smooth", block: "start"});
@@ -100,19 +103,19 @@ function renderPlay() {
   const p = P.prob, total = p.steps.length, done = P.idx >= total, step = p.steps[P.idx];
   const pct = Math.round(100 * P.idx / total);
   const title = P.ctx.type === "daily" ? `🏁 ${esc(P.ctx.label)}` : (p.kind === "sentence" ? "🛠️ Practice sentence" : "🛠️ Practice");
-  let h = `<div class="card mg-play${done ? " mg-done" : ""}"><h2>${title}${P.ctx.type === "daily" ? `<span class="ptag">+${P.ctx.c.points}${P.ctx.c.optional ? " bonus" : ""}</span>` : ""}</h2>` +
+  let h = `<div class="card mg-play${done ? " mg-done" : ""}"><h2>${title}${P.ctx.type === "daily" ? `<span class="ptag">up to +${Effort.pointsFor(P.ctx.c.points, "clean")}${P.ctx.c.optional ? " bonus" : ""}</span>` : ""}</h2>` +
     `<div class="mg-track"><div class="bar"><div class="fill" style="width:${pct}%"></div></div><span class="mg-car" style="left:calc(${pct}% - ${pct / 100 * 1.6}em)">🚙</span><span class="mg-flag">🏁</span></div>` +
     `<p class="mg-stepn">${done ? `All ${total} steps done!` : `Step ${P.idx + 1} of ${total}`}${P.mistakes ? ` · 🔧 pit stops: ${P.mistakes}` : ""}</p>` +
     (p.kind === "sentence" ? sentHTML(p, P.idx) : wordHTML(p, P.idx));
   if (!done) {
     if (!P.order[P.idx]) P.order[P.idx] = shuffle(step.opts.map((_, i) => i));
     h += `<div class="mg-ask"><span class="mg-bot">🤖</span><p>${step.kind === "letter" ? esc(step.q).replace(esc(step.ch), `<span class="hw-q" lang="he">${esc(step.ch)}</span>`) : esc(step.q)}</p></div>` +
-      `<div class="mg-opts">` + P.order[P.idx].map(i => {
-        const o = step.opts[i], w = P.wrong.has(i);
-        return `<button type="button" class="mg-opt hw-opt${w ? " wrong" : ""}" data-i="${i}"${w ? " disabled" : ""}>${esc(o.label)}</button>`;
+      `<div class="mg-opts${P.cooling ? " cooling" : ""}">` + P.order[P.idx].map(i => {
+        const o = step.opts[i], w = P.wrong.has(i), lock = w || P.cooling;
+        return `<button type="button" class="mg-opt hw-opt${w ? " wrong" : ""}" data-i="${i}"${lock ? " disabled" : ""}>${esc(o.label)}</button>`;
       }).join("") + `</div>`;
   }
-  h += `<div class="mg-fb" aria-live="polite">${P.fb}</div>`;
+  h += `<div class="mg-fb" aria-live="polite">${P.fb}${Effort.coolHTML(P)}</div>`;
   if (done) h += `<div id="mgfin"></div>`;
   $("play").innerHTML = h + `</div>`;
   if (done) finish();
@@ -124,9 +127,13 @@ async function finish() {
   if (p.newLetter) h += `<p class="rule">🆕 You just learned a new letter: <span lang="he" class="hw-inline">${esc(p.newLetter)}</span> (${esc(H.LETTERS[p.newLetter].name)})!</p>`;
   if (P.ctx.type === "daily") {
     const c = P.ctx.c, key = "buzz-hebrew-" + c.date, st = getLS(key);
-    let code = st[c.id] && st[c.id].code;
-    if (!code) { code = H.codeFromHex(await sha256(`${c.key}|${p.answer}`)); st[c.id] = { done: true, code, mistakes: P.mistakes, step: p.steps.length }; setLS(key, st); }
-    h += `<p>Your finish code:</p><div class="mg-code">${esc(c.id)} ${esc(code)}</div><p class="rule">Send it to Buzz for <b>+${c.points} pts</b>! 👇</p>`;
+    let rec = st[c.id] && st[c.id].code ? st[c.id] : null;
+    if (!rec) {
+      const tier = Effort.tierFor(P.mistakes, p.steps.length), earned = Effort.pointsFor(c.points, tier);
+      rec = { done: true, code: H.codeFromHex(await sha256(Effort.payload(c.key, p.answer, tier))), mistakes: P.mistakes, step: p.steps.length, tier, earned };
+      st[c.id] = rec; setLS(key, st);
+    }
+    h += `<p>Your finish code:</p><div class="mg-code">${esc(c.id)} ${esc(rec.code)}</div>` + Effort.tierResultHTML(rec.tier, rec.mistakes, rec.earned, c.points);
   } else {
     const ps = getLS("buzz-hebrew-practice"); ps.finished = (ps.finished || 0) + 1; ps.done = [...new Set([...(ps.done || []), p.word])]; setLS("buzz-hebrew-practice", ps);
     h += `<p class="rule">Practice finished: <b>${ps.finished}</b> 🏆 (just for fun, no points)</p>` + (p.kind === "sentence"
@@ -143,7 +150,8 @@ function saveStep() {
 }
 document.addEventListener("click", e => {
   const b = e.target.closest(".mg-opt");
-  if (b && P) {
+  if (b && P && P.idx < P.prob.steps.length) {
+    if (P.cooling || b.disabled) return;
     const step = P.prob.steps[P.idx], i = Number(b.dataset.i), o = step.opts[i];
     if (o.ok) {
       confetti(b, 10);
@@ -151,10 +159,12 @@ document.addEventListener("click", e => {
       P.idx++; P.wrong = new Set(); saveStep(); renderPlay();
       if (P.ctx.type === "daily" && P.idx < P.prob.steps.length) renderDaily();
     } else {
+      if (!Effort.beginCooldown(P)) return;
       P.mistakes++; P.wrong.add(i); saveStep();
       P.fb = `<span class="no">🤔 Not quite.</span> ${esc(o.hint)}`;
       renderPlay();
       const card = document.querySelector(".mg-play"); card.classList.remove("shake"); void card.offsetWidth; card.classList.add("shake");
+      Effort.watchCooldown(P, $("play"));
     }
     return;
   }
@@ -171,7 +181,7 @@ document.addEventListener("click", e => {
 function setTab(t) {
   document.querySelectorAll(".mg-tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === t));
   $("daily").hidden = t !== "daily"; $("practice").hidden = t !== "practice";
-  $("play").innerHTML = ""; P = null;
+  $("play").innerHTML = ""; Effort.stopCooldown(P); P = null;
   if (t === "practice") { renderPractice(); randomPractice(); } else { renderDaily(); autoOpen(); }
 }
 
@@ -197,7 +207,7 @@ function renderDaily() {
   const m = DAILY.filter(c => st[c.id] && st[c.id].done).map(c => `${c.id} ${st[c.id].code}`).join(", ");
   const done = DAILY.filter(c => st[c.id] && st[c.id].done).length;
   const head = PEEK ? `👀 Sneak peek: these words go live on ${fmtD(DDATE)}` : (DDATE === today ? `🆕 ${fmtD(today)}` : `Latest words: ${fmtD(DDATE)} · fresh ones land this afternoon! ⏰`);
-  el.innerHTML = `<div class="card"><h2>🏁 Today's Hebrew <small>(+${DAILY.reduce((s, c) => s + (c.points || 0), 0)} pts)</small></h2><p class="rule">${head}</p>${cards}</div>` +
+  el.innerHTML = `<div class="card"><h2>🏁 Today's Hebrew <small>(up to +${DAILY.reduce((s, c) => s + Effort.pointsFor(c.points || 0, "clean"), 0)} pts)</small></h2><p class="rule">${head}</p>${cards}</div>` +
     `<div class="card sendcard"><h2>🤖 Send your codes to Buzz</h2><p class="rule">${done} of ${DAILY.length} finished</p>` +
     (m ? `<p class="preview"><code>${esc(m)}</code></p><a class="sendbtn" href="https://wa.me/?text=${encodeURIComponent(m)}" target="_blank" rel="noopener">Send to Buzz 🤖</a><p class="pick">👉 Pick <b>Chuchu HQ</b> and hit send!</p>`
        : `<p>Finish a word to get your code! 🔤</p>`) +

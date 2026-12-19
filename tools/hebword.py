@@ -10,16 +10,17 @@
 - Words must be in the bank in hebrew-engine.js (spelling, sounds and meanings are checked there + tests/hebrew.test.js).
   To add a new word: add it to WORDS in hebrew-engine.js and run `node tests/hebrew.test.js`.
 - Allowed: all letters already learned, or at most ONE new letter (the game introduces it).
-- code = TAG + 2 digits from sha256(f"{key}|{transliteration}"), key = sha256(f"{secret}|{date}|{id}")[:16];
-  secret + expected codes live only in /workspace/alon/challenge-answers.json ("hebword" + answers[date][hbN]).
+- code = TAG + 2 digits. Tiered solves hash f"{key}|{transliteration}|{tier}" (clean 120% / trying 75% / clicking 25%, half-up).
+  Legacy codes hash f"{key}|{transliteration}" and verify as 100%. `codes` prints the 120% clean code.
+  key = sha256(f"{secret}|{date}|{id}")[:16]; secret + the legacy reference live only in
+  /workspace/alon/challenge-answers.json ("hebword" + answers[date][hbN]).
 """
-import argparse, datetime, hashlib, json, os, re, secrets, subprocess, sys
+import argparse, datetime, json, os, re, secrets, subprocess, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _daily import sha, code, classify, points_for, tier_suffix, TIER_LABEL
 
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(HERE)
 CJ = os.path.join(REPO, "challenges.json"); AJ = os.path.join(os.path.dirname(REPO), "challenge-answers.json")
-TAGS = ["GT", "RS", "ZR", "VX", "TX", "RX", "GX", "ST", "XR", "JX", "KZ", "MZ", "DR", "BX", "FZ", "NX"]
-def sha(s): return hashlib.sha256(s.encode()).hexdigest()
-def code(key, ans): h = sha(f"{key}|{ans}"); return TAGS[int(h[0:2], 16) % 16] + str(int(h[2:6], 16) % 90 + 10)
 def load(p): return json.load(open(p, encoding="utf-8"))
 def dump(p, d):
     with open(p, "w", encoding="utf-8") as f: json.dump(d, f, ensure_ascii=False, indent=2); f.write("\n")
@@ -66,7 +67,7 @@ def cmd_add(a):
         C["challenges"].append(e)
         A["answers"].setdefault(a.date, {})[cid] = {"type": "hebword", "word": w, "answer": x["tr"], "meaning": x["en"], "code": code(key, x["tr"]),
                                                     "new_letter": new[0] if new else None, "points": a.points, "hint": f"{w} = {x['tr']} = {x['en']} {x['emoji']}"}
-        print(f"added {a.date} {cid}: {w} = {x['tr']} = {x['en']} {x['emoji']}  ({x['steps']} steps)  code {cid} {code(key, x['tr'])}" +
+        print(f"added {a.date} {cid}: {w} = {x['tr']} = {x['en']} {x['emoji']}  ({x['steps']} steps)  clean code {cid} {code(key, x['tr'], 'clean')}  (legacy ref {code(key, x['tr'])} stored)" +
               (f"  NEW LETTER {new[0]}: after he finishes, add it to hebrew_tracker.done" if new else "") + ("  (optional)" if a.optional else ""))
     dump(AJ, A); dump(CJ, C)
     print("challenges.json + challenge-answers.json updated (commit challenges.json only)")
@@ -80,7 +81,8 @@ def expected(date):
 def cmd_codes(a):
     e = expected(a.date)
     if not e: print(f"no Hebrew words on {a.date}")
-    for cid, (cd, c, x) in e.items(): print(f"{a.date} {cid}  {c['word']} = {x['tr']} = {x['en']}  code: {cid} {cd}  (+{c['points']}{' optional' if c.get('optional') else ''})")
+    for cid, (_cd, c, x) in e.items():
+        print(f"{a.date} {cid}  {c['word']} = {x['tr']} = {x['en']}  code: {cid} {code(c['key'], x['tr'], 'clean')}  ({tier_suffix(c['key'], x['tr'], c['points'])}{' optional' if c.get('optional') else ''})")
 def cmd_verify(a):
     t = a.date or today()
     dates = [a.date] if a.date else [t, (datetime.date.fromisoformat(t) - datetime.timedelta(days=1)).isoformat()]
@@ -91,8 +93,16 @@ def cmd_verify(a):
         cid = re.sub(r"\s+", "", cid).lower(); cd = re.sub(r"\s+", "", cd).upper(); hit = None
         for d in dates:
             e = expected(d)
-            if cid in e and e[cid][0] == cd: hit = (d, e[cid]); break
-        if hit: total += hit[1][1]["points"]; print(f"OK    {cid} {cd}  = {hit[0]} {hit[1][1]['word']} ({hit[1][2]['tr']}, {hit[1][2]['en']})  +{hit[1][1]['points']}")
+            if cid not in e: continue
+            ft = classify(e[cid][1]["key"], e[cid][2]["tr"], cd)
+            if ft: hit = (d, e[cid], ft); break
+        if hit:
+            d, rec, ft = hit
+            earned = points_for(rec[1]["points"], ft["tier"])
+            total += earned
+            extra = ""
+            if ft["also"]: extra = " (also matches " + ", ".join(TIER_LABEL[x] for x in ft["also"]) + "; counted lower tier)"
+            print(f"OK    {cid} {cd}  = {d} {rec[1]['word']} ({rec[2]['tr']}, {rec[2]['en']})  {TIER_LABEL[ft['tier']]}  +{earned}{extra}")
         else: print(f"WRONG {cid} {cd}  (not a valid code for {', '.join(dates)})")
     print(f"total +{total}")
 def cmd_list(a):
