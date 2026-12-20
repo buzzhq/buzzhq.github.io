@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-21",
+    "date": "Lunes, 21 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Victoria",
+        "title": "El Parlamento de Victoria vuelve a reunirse antes de Navidad",
+        "paragraphs": [
+          "El Parlamento de Victoria retoma hoy sus sesiones por primera vez desde las elecciones estatales y los diputados podrían debatir leyes hasta la víspera de Navidad. El nuevo gobierno de la primera ministra Jess Wilson, que cuenta con 74 de los 88 escaños de la cámara baja, quiere presentar cinco proyectos de ley sobre seguridad y orden público y uno sobre cambios en los impuestos.",
+          "El gobierno afirma que ya explicó estas propuestas a los otros partidos políticos. Sin embargo, algunos defensores de la transparencia advierten que aprobar leyes complejas con tanta rapidez podría crear problemas en el futuro."
+        ],
+        "source": {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-21/victorian-parliament-resumes-with-law-and-order-focus/107521008"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Vuelve el fenómeno de la «zarza ardiente» en el monte Karkom",
+        "paragraphs": [
+          "Hoy, en el solsticio de invierno, el día más corto del año en el hemisferio norte, vuelve uno de los espectáculos naturales más curiosos de Israel. Cuando el sol está muy bajo en el cielo, su luz entra en una pequeña cueva del monte Karkom, en el desierto del Néguev, y forma un brillo naranja intenso que recuerda a la historia bíblica de la zarza ardiente.",
+          "Como esta montaña está dentro de una zona militar cerrada durante casi todo el año, el ejército israelí abrirá hoy la carretera 10 durante ocho horas, de 8:30 a 16:30, para que los excursionistas puedan acercarse a ver el fenómeno."
+        ],
+        "source": {
+          "name": "Ynetnews",
+          "url": "https://www.ynetnews.com/travel/article/skaqqus11mx"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Miles de huellas fósiles muestran cómo volvió la vida tras los dinosaurios",
+        "paragraphs": [
+          "Un equipo de paleontólogos de la Universidad de Emory, en Estados Unidos, estudió miles de fósiles de huellas, túneles, nidos y marcas en el barro hallados en Colorado. Estas pistas tienen entre 63 y 68 millones de años y muestran cómo era la naturaleza justo antes y después del gran asteroide que acabó con los dinosaurios.",
+          "Entre los hallazgos destacan unos nidos subterráneos de al menos 68 centímetros de largo, probablemente cavados por tortugas antiguas, además de huecos donde descansaban cocodrilos y anfibios. Los científicos creen que poner huevos bajo tierra ayudó a muchos animales a sobrevivir en aquellos tiempos difíciles."
+        ],
+        "source": {
+          "name": "ScienceAlert",
+          "url": "https://www.sciencealert.com/thousands-of-unusual-fossils-reveal-how-life-recovered-from-the-worst-day-in-500-million-years"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Inkling: una inteligencia artificial que escucha y trabaja al mismo tiempo",
+        "paragraphs": [
+          "La empresa Thinking Machines Lab, fundada por la exdirectora de tecnología de OpenAI Mira Murati, presentó un nuevo modelo de inteligencia artificial en tiempo real llamado Inkling Interaction. A diferencia de otros asistentes de voz que te interrumpen o te hacen esperar, esta IA puede seguir hablando contigo mientras realiza tareas en segundo plano.",
+          "Por ejemplo, puedes pedirle que prepare una hoja de cálculo y seguir explicándole cambios mientras ves cómo la construye al instante. La compañía abrió además una prueba web gratuita en Estados Unidos para mostrar cómo funciona."
+        ],
+        "source": {
+          "name": "The Neuron",
+          "url": "https://www.theneuron.ai/news/inkling-ai-listen-and-work-at-the-same-time/"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Lunes, 21 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Día muy caluroso y mayormente soleado, con posibilidad de niebla temprano por la mañana. El viento será suave y soplará del norte y noroeste al mediodía antes de calmarse por la tarde. Hay muy poca probabilidad de lluvia (5 %) y el índice UV será extremo (12), así que conviene beber agua y usar protector solar.",
+      "min": 15,
+      "max": 36,
+      "rainChance": 5,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-20",
     "date": "Domingo, 20 de diciembre de 2026",
     "items": [
