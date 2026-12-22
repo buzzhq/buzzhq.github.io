@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-23",
+    "date": "Miércoles, 23 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Victoria",
+        "title": "Llega el alivio fresco a Victoria tras un solsticio de verano muy caluroso",
+        "paragraphs": [
+          "Este martes fue el día más largo del año en Victoria, con casi 15 horas de luz, y también uno de los más calurosos. En gran parte del estado, incluida Melbourne, las temperaturas superaron los 35 grados y llegaron cerca de los 40, mientras los bomberos trabajaban para controlar varios incendios de pasto y bosque.",
+          "Por suerte, el Servicio de Meteorología anunció un gran cambio de tiempo para la madrugada de este miércoles. El aire fresco trae lluvia y posibles tormentas, lo que hará que el día se sienta mucho más agradable que ayer."
+        ],
+        "source": {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-22/how-victoria-coped-with-the-solstice-heatwave/107527722"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Israel devuelve más de 20 millones de metros cúbicos de agua a la naturaleza",
+        "paragraphs": [
+          "La Autoridad de Naturaleza y Parques de Israel presentó su informe de 2026 y anunció que, entre enero y octubre, se enviaron unos 20,6 millones de metros cúbicos de agua a ríos, manantiales y reservas naturales. Este esfuerzo ayudó a recuperar lugares importantes como el río Yarkón, la reserva de Hula, el parque nacional Ein Hemed y Ein Afek.",
+          "Los responsables del proyecto explicaron que, con el cambio climático y las sequías, proteger el agua natural es fundamental. Su objetivo es encontrar un buen equilibrio entre el agua que necesitan las personas, la agricultura y los ecosistemas del país."
+        ],
+        "source": {
+          "name": "The Jerusalem Post",
+          "url": "https://www.jpost.com/environment-and-climate-change/article-918977"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Una anémona de mar sin cerebro tiene un «anillo» inteligente de neuronas",
+        "paragraphs": [
+          "Un equipo de científicos del Instituto Stowers, en Estados Unidos, descubrió algo sorprendente sobre una pequeña anémona de mar llamada Nematostella vectensis. Aunque este animal marino no tiene cerebro ni médula espinal, posee un anillo organizado de neuronas grandes alrededor de la boca que funciona como un pequeño centro de control.",
+          "Hasta ahora se pensaba que estos animales solo tenían una red simple de nervios repartidos por el cuerpo. El nuevo hallazgo, publicado en la revista Nature Communications, ayuda a explicar cómo la anémona coordina sus tentáculos para atrapar comida y da nuevas pistas sobre cómo evolucionaron los cerebros."
+        ],
+        "source": {
+          "name": "EurekAlert! / Stowers Institute",
+          "url": "https://www.eurekalert.org/news-releases/1156947"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Prueban robots humanoides con IA para trabajar en la construcción en Japón",
+        "paragraphs": [
+          "Las empresas japonesas SoftBank y Daiwa House empezaron a probar un robot humanoide en tareas de construcción, comenzando por poner pegamento y colocar los soportes de suelos elevados. Por ahora, el robot no trabaja en una obra real, sino en una simulación por ordenador en 3D y en una zona de pruebas.",
+          "Durante estas pruebas, unos operadores humanos controlan el robot a distancia para reunir datos y entrenar modelos de inteligencia artificial. Como en Japón cada vez hay menos trabajadores especializados en la construcción, las empresas esperan que en el futuro estos robots ayuden con los trabajos pesados y en altura."
+        ],
+        "source": {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/softbank-daiwa-house-humanoid-robot-construction-flooring"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Miércoles, 23 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Día nublado y mucho más fresco que ayer, con una probabilidad muy alta de lluvia (95 %, entre 7 y 35 mm) y posibilidad de tormenta por la mañana. El viento cambiará a del suroeste, más frío y fuerte (de 30 a 45 km/h), así que conviene llevar paraguas y una chaqueta. El índice UV seguirá siendo extremo (12).",
+      "min": 17,
+      "max": 22,
+      "rainChance": 95,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-22",
     "date": "Martes, 22 de diciembre de 2026",
     "items": [
