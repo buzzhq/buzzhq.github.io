@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-24",
+    "date": "Jueves, 24 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Australia",
+        "title": "Encuentran caballitos de mar en peligro en el puerto de Sídney",
+        "paragraphs": [
+          "Científicos del Instituto de Ciencias Marinas de Sídney descubrieron dos caballitos de mar de White, una especie en peligro de extinción, en la zona de Balmoral, en el puerto de Sídney. Lo más emocionante para el equipo fue ver que uno de ellos era una hembra y el otro era un macho embarazado.",
+          "El hallazgo ocurrió solo diez meses después de que los investigadores plantaran 800 brotes de pasto marino bajo amarres ecológicos para barcos, que no dañan el fondo del mar. Los expertos no esperaban resultados tan rápidos y esperan que más navegantes cuiden el océano."
+        ],
+        "source": {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-22/nsw-endangered-seahorse-discovery-sydney-harbour/107523430"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Identifican una lima de 750 años en el desierto de Judea",
+        "paragraphs": [
+          "Investigadores de la Universidad Bar-Ilan identificaron un fruto seco hallado en una cueva de Nahal Hever, en el desierto de Judea: se trata de una lima de hace unos 750 años. Aunque el fruto se excavó en 1953, permaneció guardado durante décadas hasta que un experto lo examinó en 2019.",
+          "A pesar del paso de los siglos, la lima todavía conserva once gajos y dos semillas, y es el único ejemplar arqueológico conocido de su especie. El descubrimiento ayuda a entender cómo llegaron los cítricos desde el sudeste asiático al Mediterráneo a través del comercio medieval."
+        ],
+        "source": {
+          "name": "Archaeology Newsroom",
+          "url": "https://www.archaeology.wiki/blog/2026/12/23/a-750-year-old-lime-from-the-judean-desert/"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Una ballena prehistórica de Perú revela un ecosistema marino muy antiguo",
+        "paragraphs": [
+          "Paleontólogos de Perú y Europa estudiaron el esqueleto fósil de Perucetus colossus, una enorme ballena que vivió hace unos 40 millones de años y cuyos restos aparecieron en el desierto de Ica, en el sur de Perú. En aquella época, esa región estaba cubierta por el mar.",
+          "El estudio muestra uno de los ecosistemas más antiguos conocidos creados cuando una ballena muere y cae al fondo del océano. En los huesos quedaron marcas de dientes de tiburón y pequeños huecos hechos por gusanos y algas que vivieron allí durante años."
+        ],
+        "source": {
+          "name": "ScienceAlert",
+          "url": "https://www.sciencealert.com/a-colossal-prehistoric-whale-reveals-one-of-the-oldest-known-whale-fall-ecosystems"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "SpaceX recupera por primera vez todo el cohete Starship en una misma misión",
+        "paragraphs": [
+          "SpaceX logró un gran avance espacial en el vuelo de prueba número 16 de Starship, que despegó desde Texas. Primero aterrizó el enorme propulsor del cohete en la base de lanzamiento, y al día siguiente la nave Starship volvió de su viaje alrededor de la Tierra y se posó suavemente en la misma torre.",
+          "Es la primera vez que la empresa recupera juntas las dos partes de este cohete gigante en una sola misión. El objetivo de SpaceX es crear cohetes totalmente reutilizables para que enviar satélites y futuras misiones al espacio sea mucho más rápido y barato."
+        ],
+        "source": {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Jueves, 24 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Día nublado y fresco, con probabilidad de lloviznas (70 %, entre 0 y 2 mm) que serán menos probables por la tarde. Soplará viento del sur de 25 a 40 km/h. El índice UV será extremo (12), con protección solar recomendada de 9:00 a 17:40.",
+      "min": 13,
+      "max": 20,
+      "rainChance": 70,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-23",
     "date": "Miércoles, 23 de diciembre de 2026",
     "items": [
