@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-25",
+    "date": "Viernes, 25 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Victoria",
+        "title": "Vientos fuertes dejan más de 600 pedidos de ayuda en Victoria",
+        "paragraphs": [
+          "El Servicio de Emergencias de Victoria (SES) recibió más de 600 pedidos de ayuda en solo 24 horas por el fuerte viento que golpeó al estado en Nochebuena. Casi 500 llamadas fueron por árboles caídos y cerca de 100 por daños en edificios.",
+          "La mayoría de los pedidos llegaron desde el sur de Melbourne, donde las ráfagas de viento se acercaron a los 60 kilómetros por hora. Además, los servicios de emergencia advirtieron sobre el riesgo de inundaciones este fin de semana en el este de Gippsland."
+        ],
+        "source": {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-24/wild-winds-whack-victoria-on-christmas-eve-gippsland-warning/107534098"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Israel registra un calor récord a finales de diciembre",
+        "paragraphs": [
+          "Aunque en Israel es invierno, el país vivió el jueves un día de calor inusual que rompió récords de temperatura para finales de diciembre. Según el Servicio Meteorológico de Israel, la temperatura más alta del país se registró en Tel Mond, con 30,8 grados.",
+          "El tiempo seco y caluroso llegó justo después de casi tres semanas con lluvia casi todos los días. Los meteorólogos esperan que las temperaturas bajen poco a poco durante el fin de semana y que vuelva la lluvia a principios de la próxima semana."
+        ],
+        "source": {
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/israel-bakes-under-record-setting-late-december-heat/"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "La nave BepiColombo tiene un problema con su escudo solar en Mercurio",
+        "paragraphs": [
+          "La Agencia Espacial Europea informó que su nave espacial BepiColombo no logró soltar su escudo solar tras entrar en órbita alrededor de Mercurio el mes pasado. La misión, creada por Europa y Japón, salió de la Tierra en octubre de 2018 y viajó ocho años hasta llegar al planeta más cercano al Sol.",
+          "Los ingenieros están estudiando el problema, pero tendrán que esperar varias semanas para tener respuestas claras. Mercurio está pasando detrás del Sol visto desde la Tierra, lo que interrumpe las comunicaciones por radio con la nave."
+        ],
+        "source": {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Prueban centros de datos flotantes en el mar para la inteligencia artificial",
+        "paragraphs": [
+          "Una empresa llamada Panthalassa está construyendo centros de datos flotantes en el océano para hacer funcionar sistemas de inteligencia artificial. A diferencia de los centros en tierra, que usan mucha agua dulce y electricidad, estas plataformas aprovechan la energía de las olas y se enfrían con agua de mar.",
+          "Su primer prototipo, llamado Ocean-3, terminó hace poco sus pruebas iniciales cerca de Seattle y envía los datos mediante satélites. Algunos científicos señalan que estos proyectos podrían afectar a ballenas y aves marinas, aunque contaminan menos que usar combustibles fósiles."
+        ],
+        "source": {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Viernes, 25 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Día parcialmente nublado y agradable, con muy poca probabilidad de lluvia (5 %). Soplará viento del sur de 20 a 30 km/h, con rachas de hasta 35 km/h, que cambiará a viento del sureste de 15 a 25 km/h durante el día. El índice UV será extremo (12), con protección solar recomendada de 9:00 a 17:40.",
+      "min": 13,
+      "max": 23,
+      "rainChance": 5,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-24",
     "date": "Jueves, 24 de diciembre de 2026",
     "items": [
