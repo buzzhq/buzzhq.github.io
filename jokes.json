@@ -807,6 +807,14 @@
       "emoji": "🏎️",
       "setup": "Why did the car apply for a job?",
       "punchline": "Because it wanted to get a better DRIVE!"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "pm",
+      "topic": "Racing",
+      "emoji": "🦖",
+      "setup": "What do you call a dinosaur that drives a supercar?",
+      "punchline": "A Tyranno-ZOOM-us Rex!"
     }
   ]
 }

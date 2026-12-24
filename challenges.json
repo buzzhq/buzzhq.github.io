@@ -6536,6 +6536,95 @@
       "title": "Read aloud",
       "text": "On Saturday afternoon, Franklin and Dad drove the red GT down to the beach for a summer swim. First, they raced across the hot sand and jumped straight into a cool blue wave! Although the water was chilly at first, they soon laughed and floated like sea otters. Afterwards, they grabbed cold icy poles and walked back to the car, making sure every wrapper went in the bin. Finally, Dad drove home at the speed limit while Franklin counted seagulls from the window.",
       "points": 10
+    },
+    {
+      "date": "2026-12-24",
+      "id": "mg1",
+      "type": "stepgame",
+      "title": "Maths Garage: long multiplication",
+      "mode": "mult",
+      "a": 537,
+      "b": 24,
+      "sum": "537 × 24",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "d2c3b53ab90346ca",
+      "points": 10
+    },
+    {
+      "date": "2026-12-24",
+      "id": "mg2",
+      "type": "stepgame",
+      "title": "Maths Garage: long division",
+      "mode": "div",
+      "a": 749,
+      "b": 6,
+      "sum": "749 ÷ 6",
+      "prompt": "Solve it step by step in Buzz's Maths Garage, then send Buzz your finish code!",
+      "key": "078741176972021e",
+      "points": 10
+    },
+    {
+      "date": "2026-12-24",
+      "id": "hb1",
+      "type": "hebword",
+      "title": "Hebrew word rally",
+      "word": "גלגל",
+      "prompt": "Sound out this Hebrew word letter by letter (right to left!), then find out what it means.",
+      "key": "bb91c5bd5d51866a",
+      "points": 10
+    },
+    {
+      "date": "2026-12-24",
+      "id": "gr1",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g41",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "c1bb8ac307ce9994",
+      "points": 5
+    },
+    {
+      "date": "2026-12-24",
+      "id": "gr2",
+      "type": "grammar",
+      "title": "Sentence Detective",
+      "qid": "g54",
+      "level": 2,
+      "prompt": "What job is the highlighted word doing? Solve it in Buzz's Sentence Detective!",
+      "key": "7b01d708c9dfeef6",
+      "points": 5
+    },
+    {
+      "date": "2026-12-24",
+      "id": "tt1",
+      "type": "timestables",
+      "title": "Times-tables warm-up",
+      "tables": [
+        "mixed"
+      ],
+      "n": 8,
+      "prompt": "Quick times-tables warm-up with pictures: tap the answer, then send Buzz your finish code!",
+      "key": "ab2ffe71c22364df",
+      "points": 10
+    },
+    {
+      "date": "2026-12-24",
+      "id": "hs1",
+      "type": "hebsentence",
+      "title": "Hebrew sentence rally",
+      "sentence": "הדגל שלי גדול",
+      "prompt": "Read this Hebrew sentence word by word, letter by letter (right to left!), then work out what it means.",
+      "key": "2e8eace3e368828d",
+      "points": 15
+    },
+    {
+      "date": "2026-12-24",
+      "id": "dc5",
+      "type": "reading",
+      "title": "Read aloud",
+      "text": "On Thursday afternoon, Franklin and Dad took the red GT to the park for a summer holiday hoop session. First, they checked the tyres and waved a big checkered flag to start their warm-up! Meanwhile, a cheeky magpie hopped onto the bench and watched every shot. Because Franklin took his time and used smooth backspin, he sank six free throws in a row. Finally, they packed up their water bottles, cleared every wrapper, and drove home at the speed limit for dinner.",
+      "points": 10
     }
   ],
   "notes": [
