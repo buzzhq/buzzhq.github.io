@@ -1,5 +1,82 @@
 [
   {
+    "id": "2026-12-26",
+    "date": "Sábado, 26 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Australia",
+        "title": "Pat Cummins vuelve como capitán para el Boxing Day Test en Melbourne",
+        "paragraphs": [
+          "Australia hizo cuatro cambios en su equipo de críquet para el famoso partido del Boxing Day Test contra Nueva Zelanda, que comienza hoy en Melbourne. El capitán Pat Cummins regresa tras recuperarse de una lesión en el hombro, y también vuelve el lanzador Josh Hazlewood.",
+          "Australia pierde la serie por 1-0 después de caer en Adelaida y empatar en Perth, por lo que necesita un buen resultado en el estadio MCG. Además, el joven lanzador Todd Murphy jugará su primer Test en suelo australiano, y Jake Weatherald entra en el equipo en lugar de Matt Renshaw, que está lesionado."
+        ],
+        "source": {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/sport/2026/dec/25/australia-make-four-changes-for-boxing-day-test-with-pat-cummins-back-as-captain"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Científicos israelíes usan ADN para crear materiales que se mueven solos",
+        "paragraphs": [
+          "Un equipo del Instituto Weizmann de Ciencias, en Israel, creó dos nuevos tipos de «materia activa» artificial, inspirados en cómo se mueven las células vivas. Sus pequeñas piezas funcionan como motores diminutos que convierten energía química en movimiento.",
+          "Uno de los materiales cambia de forma y realiza tareas siguiendo un código genético, mientras que el otro dirige su propio movimiento con hebras de ADN. Según los investigadores, este avance, publicado en Nature Materials y Nature Physics, podría ayudar en el futuro a crear robots blandos y nuevos tratamientos médicos."
+        ],
+        "source": {
+          "name": "Israel Science Info",
+          "url": "https://israelscienceinfo.com/en/weizmann-institute-dna-teaches-matter-some-new-moves/"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Astronautas hacen una caminata espacial de seis horas para reparar la Estación Espacial",
+        "paragraphs": [
+          "El astronauta de la NASA Anil Menon y el astronauta canadiense Joshua Kutryk salieron al espacio durante seis horas y veinte minutos para empezar a reparar una bomba de enfriamiento averiada en la Estación Espacial Internacional. Esa bomba mueve amoníaco para mantener los sistemas de la estación a una temperatura segura.",
+          "Durante la caminata espacial, lograron desconectar dos de los cuatro tubos de líquido de la bomba, pero una pieza atascada les impidió terminar el trabajo. La estación sigue funcionando con su segundo circuito de enfriamiento mientras la NASA prepara otra caminata espacial para completar la reparación."
+        ],
+        "source": {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Nvidia quiere crear sus propios modelos abiertos de inteligencia artificial",
+        "paragraphs": [
+          "Nvidia, la empresa más conocida por fabricar los chips que hacen funcionar la inteligencia artificial, anunció que también quiere crear modelos de IA de primera línea. Su director ejecutivo, Jensen Huang, explicó que la compañía trabaja en cinco familias de modelos abiertos: lenguaje, IA física, robots humanoides, conducción y biología.",
+          "En el área del lenguaje, la idea de Nvidia es construir un modelo central para que otras empresas puedan adaptarlo a sus propias necesidades. Así, la compañía busca tener un papel todavía más grande en el futuro de la inteligencia artificial."
+        ],
+        "source": {
+          "name": "AI Breaking Wire",
+          "url": "https://aibreakingwire.com/news/ai-brief-2026-12-25"
+        }
+      },
+      {
+        "section": "Parashá de la semana",
+        "title": "Vayejí",
+        "paragraphs": [
+          "Esta semana la parashá es Vayejí. Lee la historia en Parsha Stories."
+        ],
+        "source": {
+          "name": "Parsha Stories",
+          "url": "https://buzzhq.github.io/parsha-stories/parsha/vayechi.html"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Sábado, 26 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Día nublado con alta probabilidad de chubascos (0 a 5 mm, con un 50 % de probabilidad de al menos 2 mm), sobre todo por la mañana y por la tarde. Soplará viento del sur al sureste de 20 a 30 km/h. El índice UV será extremo (13), con protección solar recomendada de 8:50 a 17:40.",
+      "min": 16,
+      "max": 23,
+      "rainChance": 50,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-25",
     "date": "Viernes, 25 de diciembre de 2026",
     "items": [
