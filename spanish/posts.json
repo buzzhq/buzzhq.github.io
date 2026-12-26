@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-27",
+    "date": "Domingo, 27 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Victoria",
+        "title": "La regata de Melbourne a Hobart sigue adelante con una nueva ruta",
+        "paragraphs": [
+          "La famosa carrera de veleros Melbourne to Hobart Westcoaster finalmente sí se celebrará, pocas horas después de que los organizadores la cancelaran por el mal tiempo. Un fuerte sistema de bajas presiones en la costa oeste de Tasmania hacía que la ruta habitual fuera demasiado peligrosa por el viento.",
+          "El Ocean Racing Club of Victoria decidió cambiar el recorrido para que los barcos naveguen por la costa este de Tasmania y rodeen la isla Tasman antes de llegar a Hobart. La carrera sale hoy domingo por la mañana desde el muelle de Portsea y tendrá una distancia parecida, pero mucho más segura."
+        ],
+        "source": {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-westcoaster-yacht-race/107538050"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Visitas guiadas por solo 10 shékels en decenas de sitios históricos de Israel",
+        "paragraphs": [
+          "Israel puso en marcha este fin de semana una iniciativa llamada «Fin de semana del Patrimonio», que ofrece visitas guiadas en decenas de lugares históricos del país por solo 10 shékels por persona. El programa comenzó el viernes 25 de diciembre y durará seis fines de semana seguidos, hasta el 30 de enero.",
+          "Cada viernes y sábado hay tres recorridos de una hora entre las 10:00 y las 13:00 en lugares como Rosh Pina, el Instituto Ayalon en Rejovot y Mitzpé Revivim en el Néguev. El objetivo es acercar la historia del país a las familias a un precio muy bajo, con actividades pensadas también para quienes guardan el shabat."
+        ],
+        "source": {
+          "name": "The Jerusalem Post",
+          "url": "https://www.jpost.com/travel/article-919215"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "El telescopio espacial James Webb cumple cinco años explorando el universo",
+        "paragraphs": [
+          "El telescopio espacial James Webb celebró el día de Navidad su quinto aniversario en el espacio. Fue lanzado el 25 de diciembre de 2021 desde la Guayana Francesa en un cohete Ariane 5, tras 25 años de trabajo y una inversión cercana a los 10.000 millones de dólares.",
+          "En estos cinco años, su cámara infrarroja ha cambiado lo que los astrónomos sabían sobre el cosmos. El telescopio ha logrado observar galaxias que se formaron pocos cientos de millones de años después del Big Bang —cuando el universo tenía solo el 2 % de su edad actual— y también estudia planetas fuera de nuestro sistema solar."
+        ],
+        "source": {
+          "name": "BBC Sky at Night Magazine",
+          "url": "https://www.skyatnightmagazine.com/space-science/james-webb-space-telescope-first-five-years"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Un estudio detecta más de 100.000 citas inventadas por IA en artículos científicos",
+        "paragraphs": [
+          "Un nuevo estudio publicado en la revista Nature calcula que la inteligencia artificial generó más de 100.000 citas bibliográficas falsas en trabajos científicos solo durante 2025. Investigadores de las universidades de Cornell, UCLA y UC Berkeley analizaron 5,5 millones de artículos para detectar estas referencias inventadas.",
+          "Los modelos de lenguaje combinan nombres de autores y títulos que parecen reales, lo que dificulta revisarlos a mano. Según el estudio, casi la mitad de esas citas falsas (alrededor del 46 % en una muestra analizada) pasaron la revisión científica sin ser detectadas, sobre todo en informática y ciencias sociales."
+        ],
+        "source": {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Domingo, 27 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Día nublado con probabilidad media de chubascos (0 a 2 mm), sobre todo por la mañana y por la tarde, y posibilidad de tormenta por la tarde y la noche. Vientos suaves que pasarán al oeste-suroeste (15 a 20 km/h) al mediodía y luego al sur-suroeste (15 a 25 km/h) por la tarde. El índice UV será extremo (12), con protección solar recomendada de 9:00 a 17:40.",
+      "min": 17,
+      "max": 26,
+      "rainChance": 50,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-26",
     "date": "Sábado, 26 de diciembre de 2026",
     "items": [
