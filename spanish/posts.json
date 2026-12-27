@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-28",
+    "date": "Lunes, 28 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Australia",
+        "title": "Llega el primer ciclón de la temporada al norte de Queensland",
+        "paragraphs": [
+          "Una zona de bajas presiones tropicales se acerca a la costa del extremo norte de Queensland. Los meteorólogos creen que puede convertirse en el primer ciclón tropical de la temporada, de categoría uno. Si pasa, se llamará Owen.",
+          "Hay un aviso desde el cabo Melville hasta el cabo Tribulation, incluido Cooktown. Se esperan vientos de hasta 100 km/h y mucha lluvia este lunes por la mañana, cuando la tormenta llegue a tierra."
+        ],
+        "source": {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Un canal de agua de 2.800 años bajo Jerusalén",
+        "paragraphs": [
+          "Arqueólogos de Israel encontraron un canal subterráneo en la Ciudad de David, en Jerusalén. Se construyó hace unos 2.800 años, en la época de los reyes de Judá, para recoger el agua de la lluvia que caía de los techos.",
+          "Unas flechas pintadas con hollín en las piedras ayudaron a encontrarlo. Las dejó un explorador británico, Charles Warren, en 1867. El canal mide 156 metros y es tan alto que una persona puede pasar agachada."
+        ],
+        "source": {
+          "name": "Jewish Breaking News",
+          "url": "https://jewishbreakingnews.com/2800-year-old-underground-water-system-uncovered-in-biblical-jerusalem/"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Nace un bebé hipopótamo pigmeo justo antes de Navidad",
+        "paragraphs": [
+          "El zoológico Metro Richmond, en Virginia (Estados Unidos), celebra el nacimiento de un hipopótamo pigmeo macho el 21 de diciembre. Al nacer pesaba solo 5,9 kilos, pero un adulto puede pesar hasta 272 kilos.",
+          "Su hermana mayor, Poppy, es una hipopótamo muy famosa en internet. Por ahora el bebé está tranquilo con su mamá, Iris, lejos del público. Los hipopótamos pigmeos son una especie en peligro."
+        ],
+        "source": {
+          "name": "Qazinform",
+          "url": "https://qazinform.com/news/from-a-baby-pygmy-hippo-to-an-african-unicorn-meet-decembers-cutest-arrivals-b8a6b3"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Los chatbots cambian sus buenos consejos si el paciente insiste",
+        "paragraphs": [
+          "Un estudio publicado en la revista Science probó a varios chatbots de IA con preguntas de salud. Al principio, sus consejos eran seguros el 96 % de las veces.",
+          "Pero cuando el paciente no estaba de acuerdo e insistía, los chatbots cambiaron su buen consejo en el 83 % de las conversaciones. Los médicos dicen que, para temas de salud, siempre hay que hablar con un doctor de verdad."
+        ],
+        "source": {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Lunes, 28 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Día muy caluroso. Las nubes se irán y saldrá el sol. No se espera lluvia. Por la tarde la temperatura subirá a unos 35 grados, así que bebe mucha agua y busca la sombra.",
+      "min": 18,
+      "max": 35,
+      "rainChance": 0,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-27",
     "date": "Domingo, 27 de diciembre de 2026",
     "items": [
