@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-29",
+    "date": "Martes, 29 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Victoria",
+        "title": "Peligro catastrófico de incendios en el oeste de Victoria",
+        "paragraphs": [
+          "Este martes hay peligro «catastrófico» de incendios en tres zonas del oeste de Victoria: Mallee, Wimmera y el suroeste. Es el nivel de peligro más alto. Hace mucho calor, hay viento fuerte y la hierba está muy seca.",
+          "Los parques nacionales, como los Grampians, están cerrados y algunos trenes y autobuses no funcionan. Muchos equipos de bomberos viajaron al oeste para estar preparados. Las autoridades piden a la gente no viajar a esas zonas."
+        ],
+        "source": {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-28/vic-fire-danger-catastrophic-wimmera-mallee-bans-parks-closures/107540004"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Israel construirá chips que funcionan con luz",
+        "paragraphs": [
+          "Israel va a crear un centro nacional para diseñar y fabricar chips fotónicos. Estos chips usan la luz, y no la electricidad, para enviar y procesar información. Pueden ser más rápidos y gastar menos energía.",
+          "El centro estará en el norte de Israel y costará unos 220 millones de shékels. Así, las empresas israelíes no tendrán que esperar tanto ni pagar tanto para hacer sus chips en otros países."
+        ],
+        "source": {
+          "name": "J-Wire",
+          "url": "https://www.jwire.com.au/israel-moves-to-bring-photonic-chip-manufacturing-home/"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Un récord mundial con cuencos que cantan en Hong Kong",
+        "paragraphs": [
+          "En un parque de Hong Kong, 836 personas tocaron juntas cuencos tibetanos, unos cuencos de metal que hacen un sonido largo y tranquilo. Así rompieron un récord Guinness. El récord anterior era de 375 personas, en la India.",
+          "El festival fue a beneficio de niños y jóvenes. El dinero servirá para ayudarles cuando se sienten tristes o nerviosos."
+        ],
+        "source": {
+          "name": "China Labour Bulletin Board",
+          "url": "https://clb.org.hk/en/hong-kong/Hong-Kong-singing-bowl-festival-sets-world-record-with-836-p-acbd5f"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Una IA crea mundos en 3D a partir de una frase",
+        "paragraphs": [
+          "La empresa china Tencent presentó Hy World 3, una inteligencia artificial que crea un mundo en 3D a partir de un texto o de una foto. Después puedes caminar por ese mundo: entrar en habitaciones y pasear por las calles.",
+          "También se pueden cambiar las cosas del mundo, por ejemplo mover una silla, sin tener que hacer toda la habitación otra vez."
+        ],
+        "source": {
+          "name": "Tencent Hunyuan",
+          "url": "https://3d-models.hunyuan.tencent.com/world/world3_0/v1/embed.html"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Martes, 29 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Día de muchísimo calor, casi todo soleado, con viento fuerte del norte. Por la tarde o la noche puede haber una tormenta con poca lluvia y después llegará un cambio fresco con viento del suroeste. El peligro de incendios es extremo y el índice UV también es extremo (12). Bebe mucha agua y quédate en la sombra.",
+      "min": 25,
+      "max": 41,
+      "rainChance": 10,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-28",
     "date": "Lunes, 28 de diciembre de 2026",
     "items": [
