@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-30",
+    "date": "Miércoles, 30 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Australia",
+        "title": "Una doctora corrió 800 kilómetros para ayudar con la ropa limpia",
+        "paragraphs": [
+          "Tash Tile es una doctora que trabaja en Darwin, en el norte de Australia. Allí vio a muchos niños con sarna, una enfermedad de la piel. Se puede evitar con ropa y sábanas limpias, pero en muchas comunidades aborígenes lejanas es difícil lavar la ropa.",
+          "Para ayudar, Tash corrió 800 kilómetros por el Camino de Santiago, en España, en solo 14 días. Reunió más de 28.000 dólares para un proyecto que construye lavanderías gratis en esas comunidades. Hoy cuenta su historia en las noticias."
+        ],
+        "source": {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-30/tash-tile-running-800km-to-raise-funds-for-preventable-disease/107480694"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Un récord de 62 buitres en el monte Carmelo",
+        "paragraphs": [
+          "En una reserva natural del monte Carmelo, en el norte de Israel, se vieron 62 buitres leonados en un solo día. ¡Es un récord! Normalmente llegan unos 20. En Israel hay solo unos 220 de estos pájaros grandes, y están en peligro.",
+          "Lo curioso es que los contaron dos voluntarios de Polonia y Portugal que nunca visitaron Israel. Miran a los buitres por una cámara en internet. Las alas de un buitre leonado pueden medir casi 2,8 metros."
+        ],
+        "source": {
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/environment/article/rkmn5pefqe"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Los elefantes del bosque ayudan a cuidar el planeta",
+        "paragraphs": [
+          "Un nuevo estudio dice que los bosques de África central con muchos elefantes guardan un 27 % más de carbono en sus árboles. Así ayudan a luchar contra el cambio climático.",
+          "Los elefantes comen fruta y llevan las semillas lejos en su caca. También comen plantas pequeñas, y así los árboles grandes tienen más luz y agua. Los científicos midieron los árboles con un instrumento de la NASA en la Estación Espacial."
+        ],
+        "source": {
+          "name": "ThePrint",
+          "url": "https://theprint.in/science/african-forest-elephants-central-africa-forests-carbon/3138971/"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Granjeros de Tasmania usan la IA como ayudante",
+        "paragraphs": [
+          "En Tasmania, algunos granjeros usan la inteligencia artificial como un ayudante. La IA les ayuda a rellenar formularios, les da consejos y hasta les ayuda a ahorrar electricidad.",
+          "Richard Winspear cultiva fresas. Pasa una cámara por su granja y la IA cuenta las flores y las fresas verdes, blancas y rojas. Así sabe cuántas fresas podrá recoger y cuántas personas necesita para trabajar al día siguiente."
+        ],
+        "source": {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-30/tasmanian-farmers-using-ai-to-save-money-time/107543648"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Miércoles, 30 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Día nublado y mucho más fresco después del calor de ayer. Puede caer alguna lluvia ligera por la mañana y por la tarde. Viento del suroeste. El índice UV es extremo (12), así que usa protector solar.",
+      "min": 15,
+      "max": 20,
+      "rainChance": 50,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-29",
     "date": "Martes, 29 de diciembre de 2026",
     "items": [
