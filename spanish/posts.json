@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-31",
+    "date": "Jueves, 31 de diciembre de 2026",
+    "items": [
+      {
+        "section": "Noticias de Victoria",
+        "title": "Fuegos artificiales desde 31 edificios para despedir el año",
+        "paragraphs": [
+          "Esta noche es Nochevieja y Melbourne espera a unas 500.000 personas en el centro de la ciudad. A medianoche habrá fuegos artificiales desde un récord de 31 edificios altos, con más de 20.000 disparos, 14 toneladas de fuegos y un espectáculo de luces láser.",
+          "El alcalde, Nick Reece, dice que la gente tiene que elegir en qué lado del río Yarra quiere ver los fuegos. Desde las 10:30 de la noche, algunas calles y el puente Princes estarán cerrados para la gente nueva que llegue."
+        ],
+        "source": {
+          "name": "The Age",
+          "url": "https://www.theage.com.au/national/victoria/there-will-be-fireworks-new-year-s-eve-revellers-told-to-choose-a-side-of-the-yarra-20261231-p61p8j.html"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Más de 30.000 grullas pasan el invierno en Israel",
+        "paragraphs": [
+          "Las grullas son pájaros grandes que viajan muy lejos cada año. Este mes, la Autoridad de Naturaleza y Parques de Israel las contó en todo el país por primera vez. ¡Encontró unas 30.200 grullas!",
+          "Casi 8 de cada 10 están en el valle de Hula, en el norte. Pero más de 3.000 están en el oeste del desierto del Négev. Los científicos quieren saber dónde comen para proteger a las grullas y también ayudar a los granjeros con sus campos."
+        ],
+        "source": {
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/environment/article/hyc5dbjzxl"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Un zoológico estudia la caca de los animales para ayudarlos",
+        "paragraphs": [
+          "En el zoológico de Chester, en Inglaterra, unos científicos estudian la caca de animales raros, como rinocerontes y tigres. En la caca hay hormonas que dicen si una hembra puede tener crías o si ya está embarazada.",
+          "Es mejor que sacar sangre, porque los animales no sienten nada. A veces ponen purpurina comestible en la comida para saber qué caca es de cada animal. Así ya nacieron crías de rinoceronte negro y de okapi, que están en peligro."
+        ],
+        "source": {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crlyy8x7qk4vo"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "En Corea del Sur se puede colgar el teléfono a una IA",
+        "paragraphs": [
+          "En Corea del Sur mucha gente usa asistentes de IA que llaman por teléfono por ellos. A veces estas IA llaman muchas veces, repiten la misma pregunta o no quieren terminar la llamada.",
+          "Por eso, el gobierno dice que los trabajadores de los centros de llamadas públicos pueden colgar si una IA no dice quién es, llama tres veces por lo mismo o habla de mala manera. Las nuevas reglas empiezan a principios de enero."
+        ],
+        "source": {
+          "name": "The Korea Herald",
+          "url": "https://www.koreaherald.com/article/10984488"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Jueves, 31 de diciembre",
+      "place": "Bentleigh East",
+      "summary": "Día fresco y nublado, con posibilidad de algún chubasco. Para ver los fuegos artificiales de Nochevieja, ¡lleva una chaqueta!",
+      "min": 14,
+      "max": 19,
+      "rainChance": 40,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-30",
     "date": "Miércoles, 30 de diciembre de 2026",
     "items": [
