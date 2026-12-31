@@ -1,5 +1,71 @@
 [
   {
+    "id": "2027-01-01",
+    "date": "Viernes, 1 de enero de 2027",
+    "items": [
+      {
+        "section": "Noticias de Victoria",
+        "title": "Primer día de 2027: un día festivo con el zoológico gratis para los niños",
+        "paragraphs": [
+          "¡Feliz Año Nuevo! Anoche cientos de miles de personas vieron los fuegos artificiales en el centro de Melbourne. Hoy, 1 de enero, es día festivo en todo Victoria.",
+          "El zoológico de Melbourne abre de 9 a 17 horas, y los niños menores de 16 años entran gratis con un adulto. El Museo de Melbourne, el Jardín Botánico y Luna Park también están abiertos, pero el mercado Queen Victoria y la Biblioteca Estatal están cerrados."
+        ],
+        "source": {
+          "name": "Everything in Melbourne",
+          "url": "https://everythinginmelbourne.com.au/new-years-day-melbourne-2027-whats-open-events-transport/"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Israel vuelve al grupo que dirige UNICEF",
+        "paragraphs": [
+          "UNICEF es la parte de la ONU que ayuda a los niños de todo el mundo. Desde hoy, 1 de enero de 2027, Israel tiene un asiento en su junta, un grupo de 36 países que toma decisiones importantes.",
+          "La última vez que Israel estuvo en esta junta fue en 2013. Israel dice que quiere compartir lo que sabe sobre cómo ayudar a los niños que viven momentos muy difíciles y necesitan apoyo para su salud mental."
+        ],
+        "source": {
+          "name": "JNS",
+          "url": "https://www.jns.org/news/israel-news/israel-to-rejoin-unicef-executive-board-in-2027"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "Una pequeña isla del Pacífico fue la primera en llegar a 2027",
+        "paragraphs": [
+          "El Año Nuevo no llega a todo el mundo a la misma hora. El primer lugar con gente en celebrar 2027 fue Kiritimati, una isla de Kiribati, en el océano Pacífico.",
+          "Después llegó el turno de Auckland, en Nueva Zelanda, con fuegos artificiales en la torre Sky Tower. Dos horas más tarde, Sídney hizo el espectáculo de fuegos artificiales más grande de su historia. Luego, el Año Nuevo siguió su viaje por Asia, Europa y América."
+        ],
+        "source": {
+          "name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/new-year-world-celebration-2027-kiribati-island-b3110525.html"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Dos robots doblan más de 3.000 cajas en 20 horas",
+        "paragraphs": [
+          "La empresa china Xiaomi presentó el 30 de diciembre un nuevo «cerebro» de IA para robots, llamado Xiaomi-Robotics-2. Con él, los robots pueden aprender tareas nuevas con menos práctica.",
+          "Para probarlo, dos robots trabajaron 20 horas seguidas en una fábrica de coches eléctricos de Xiaomi. ¡Doblaron 3.294 cajas! La empresa dice que la IA puede hacer más de 200 tareas distintas, en fábricas y también en casa."
+        ],
+        "source": {
+          "name": "LavX News",
+          "url": "https://news.lavx.hu/article/xiaomi-releases-robotics-2-after-robots-fold-3-294-bins-in-20-hours"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Viernes, 1 de enero",
+      "place": "Bentleigh East",
+      "summary": "Día nublado y fresco. Puede caer algún chubasco por la mañana y al principio de la tarde. Viento del oeste y suroeste que por la tarde cambia al sur y sureste.",
+      "min": 13,
+      "max": 22,
+      "rainChance": 20,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2026-12-31",
     "date": "Jueves, 31 de diciembre de 2026",
     "items": [
