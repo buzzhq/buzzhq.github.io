@@ -1,5 +1,82 @@
 [
   {
+    "id": "2027-01-02",
+    "date": "Sábado, 2 de enero de 2027",
+    "items": [
+      {
+        "section": "Noticias de Australia",
+        "title": "Alex de Minaur empieza el año 2027 en Brisbane",
+        "paragraphs": [
+          "El tenista australiano Alex de Minaur va a jugar el torneo Brisbane International, del 3 al 10 de enero. Es la primera vez desde 2019 que juega allí para prepararse para el Abierto de Australia.",
+          "En su primer partido juega contra Thiago Agustín Tirante, de Argentina. Alex es el número 11 del mundo y quiere volver a estar entre los diez mejores."
+        ],
+        "source": {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2027-01-01/alex-de-minaur-begins-2027-against-argentine-in-brisbane/107550442"
+        }
+      },
+      {
+        "section": "Noticias de Israel",
+        "title": "Sellos antiguos con el nombre de Jerusalén",
+        "paragraphs": [
+          "Arqueólogos de Israel estudiaron cuatro asas de jarras de hace unos 2.160 años. Las encontraron en un antiguo taller de cerámica, cerca del centro de convenciones de Jerusalén.",
+          "Dos asas tienen un sello con el nombre de Jerusalén en letras hebreas muy antiguas, dentro de una estrella de cinco puntas. Otra tiene el dibujo de una red de pescar. Los sellos servían para marcar las jarras, por ejemplo para pagar impuestos."
+        ],
+        "source": {
+          "name": "The Jerusalem Post",
+          "url": "https://www.jpost.com/archaeology/article-919916"
+        }
+      },
+      {
+        "section": "Noticias del mundo",
+        "title": "¡Más de 2.000 especies viven en nuestras casas!",
+        "paragraphs": [
+          "Científicos de Norteamérica estudiaron los animales y otros seres vivos que entran en las casas y edificios. Con la ayuda de muchas personas que enviaron fotos, encontraron casi 2.100 especies diferentes.",
+          "Hay mariquitas, arañas, escarabajos y moscas. ¡Y una vez encontraron hasta un caimán dentro de un edificio!"
+        ],
+        "source": {
+          "name": "ZME Science",
+          "url": "https://www.zmescience.com/ecology/animals-ecology/hidden-ecosystem-inside-your-home/"
+        }
+      },
+      {
+        "section": "Tecnología e IA",
+        "title": "Permiso para poner centros de datos en el espacio",
+        "paragraphs": [
+          "En Estados Unidos, la agencia FCC dio permiso a la empresa Starcloud para lanzar hasta 88.000 satélites. Estos satélites van a funcionar como centros de datos para la inteligencia artificial, en órbita alrededor de la Tierra.",
+          "Es el segundo permiso de este tipo. Starcloud tiene que empezar a lanzar los satélites antes del final de 2033."
+        ],
+        "source": {
+          "name": "SpaceNews",
+          "url": "https://spacenews.com/fcc-approves-starclouds-orbital-data-center-constellation/"
+        }
+      },
+      {
+        "section": "Parashá de la semana",
+        "title": "Shemot",
+        "paragraphs": [
+          "Esta semana la parashá es Shemot. Lee la historia en Parsha Stories."
+        ],
+        "source": {
+          "name": "Parsha Stories",
+          "url": "https://buzzhq.github.io/parsha-stories/parsha/shemot.html"
+        }
+      }
+    ],
+    "weather": {
+      "day": "Sábado, 2 de enero",
+      "place": "Bentleigh East",
+      "summary": "Día parcialmente nublado y después soleado. Por la mañana hace fresco y por la tarde llega a unos 25 grados. No se espera lluvia.",
+      "min": 14,
+      "max": 25,
+      "rainChance": 0,
+      "source": {
+        "name": "Bureau of Meteorology",
+        "url": "https://www.bom.gov.au/location/australia/victoria/central/bvic_pt042-melbourne"
+      }
+    }
+  },
+  {
     "id": "2027-01-01",
     "date": "Viernes, 1 de enero de 2027",
     "items": [
